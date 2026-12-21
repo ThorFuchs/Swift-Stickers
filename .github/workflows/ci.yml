@@ -1,0 +1,75 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  linux:
+    name: Linux / Swift 6.4.2
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    container:
+      # Official swift:6.4.2-noble image, as in Swift-ZIP and Swift-DocStudio.
+      image: swift@sha256:23d9b28ad97fb1cf1999edc3a0cb265ee915ed42299a9344e7173d5a6d2b05f4
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: apt-get update && apt-get install -y --no-install-recommends zlib1g-dev python3 git ca-certificates
+      - run: swift format lint --strict --recursive Sources Tests Package.swift Clients/*/Sources Clients/*/Package.swift
+      - run: swift test
+      - name: Model client (catalogue only)
+        run: swift run --package-path Clients/ModelClient
+      - name: Offline test client (sample pack)
+        run: swift run --package-path Clients/OfflineTestClient
+      - name: DocumentMedia integration client (Swift-Styles at a fixed revision)
+        run: swift run --package-path Clients/DocumentMediaClient
+      - name: Catalogue matches its pinned design source
+        run: |
+          git init -q "$RUNNER_TEMP/design"
+          git -C "$RUNNER_TEMP/design" remote add origin https://github.com/ThorFuchs/Swift-Graphics-Design
+          git -C "$RUNNER_TEMP/design" fetch -q --depth 1 --filter=blob:none origin f37d13760d7980f4716add0dc89656b4e5244676
+          python3 Tools/import_catalog.py --design "$RUNNER_TEMP/design" \
+            --commit f37d13760d7980f4716add0dc89656b4e5244676 --evidence Tools/p01-evidence.json
+          git diff --exit-code Sources/StickerCatalog/Resources/catalog.json
+
+  linux-minimum:
+    name: Linux / Swift 6.0 (tools version)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    container:
+      image: swift:6.0-noble
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: apt-get update && apt-get install -y --no-install-recommends zlib1g-dev
+      - run: swift test
+
+  macos:
+    name: macOS / Xcode 27.2
+    runs-on: xcode-27
+    timeout-minutes: 30
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: swift test
+      - name: Model client (catalogue only)
+        run: swift run --package-path Clients/ModelClient
+      - name: Offline test client (sample pack)
+        run: swift run --package-path Clients/OfflineTestClient
+      - name: DocumentMedia integration client (Swift-Styles at a fixed revision)
+        run: swift run --package-path Clients/DocumentMediaClient
+      - name: Build for iOS
+        run: |
+          xcodebuild build -scheme Swift-Stickers-Package -destination 'generic/platform=iOS' \
+            -derivedDataPath "$RUNNER_TEMP/ios" -quiet

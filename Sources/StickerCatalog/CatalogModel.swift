@@ -1,0 +1,411 @@
+// SPDX-License-Identifier: Apache-2.0
+// The small sticker model: identities, search vocabulary and one record per artwork variant.
+// It names files and their digests but never carries image bytes.
+import Foundation
+
+/// Where a catalogue or a variant comes from.
+public struct StickerSource: Codable, Hashable, Sendable {
+    public var repository: String
+    public var commit: String
+    /// Path of the source file inside the repository.
+    public var file: String
+    /// The file's Git blob ID at `commit`.
+    public var gitBlob: String?
+
+    public init(repository: String, commit: String, file: String, gitBlob: String? = nil) {
+        self.repository = repository
+        self.commit = commit
+        self.file = file
+        self.gitBlob = gitBlob
+    }
+}
+
+public struct StickerDomain: Codable, Hashable, Sendable {
+    public var id: String
+    public var label: String
+    public var packs: [String]
+
+    public init(id: String, label: String, packs: [String]) {
+        self.id = id
+        self.label = label
+        self.packs = packs
+    }
+}
+
+/// A semantic group with one primary purpose. A pack is not a style.
+public struct StickerPack: Codable, Hashable, Sendable {
+    public var id: String
+    public var domain: String
+    public var label: String
+    public var scope: String
+    public var defaultCollection: StickerCollectionID
+    public var motifs: [StickerMotifID]
+
+    public init(
+        id: String, domain: String, label: String, scope: String, defaultCollection: StickerCollectionID,
+        motifs: [StickerMotifID]
+    ) {
+        self.id = id
+        self.domain = domain
+        self.label = label
+        self.scope = scope
+        self.defaultCollection = defaultCollection
+        self.motifs = motifs
+    }
+}
+
+/// The visual axis: one look across many motifs.
+public struct StickerCollection: Codable, Hashable, Sendable {
+    public var id: StickerCollectionID
+    public var label: String
+    public var description: String
+
+    public init(id: StickerCollectionID, label: String, description: String) {
+        self.id = id
+        self.label = label
+        self.description = description
+    }
+}
+
+/// A stable semantic identity. Search terms may match several motifs; they are not aliases.
+public struct StickerMotif: Codable, Hashable, Sendable {
+    public var id: StickerMotifID
+    public var pack: String
+    public var label: String
+    public var visualBrief: String
+    public var defaultCollection: StickerCollectionID
+    public var searchTerms: [String]
+
+    public init(
+        id: StickerMotifID, pack: String, label: String, visualBrief: String,
+        defaultCollection: StickerCollectionID, searchTerms: [String]
+    ) {
+        self.id = id
+        self.pack = pack
+        self.label = label
+        self.visualBrief = visualBrief
+        self.defaultCollection = defaultCollection
+        self.searchTerms = searchTerms
+    }
+}
+
+/// Where a variant stands. Only `admitted` can ever be usable in production.
+public enum StickerVariantStatus: String, Codable, Hashable, Sendable {
+    /// Review material: may be exercised by an explicit test provider, never offered as usable.
+    case testData
+    /// Every review gate passed; may ship in an optional pack.
+    case admitted
+    /// Was admitted or reviewed and must no longer be offered. Stored references stay intact.
+    case withdrawn
+}
+
+/// The outcome of one review step.
+public enum StickerReviewResult: String, Codable, Hashable, Sendable {
+    case pending
+    case passed
+    /// Measured, and a person must look before it can pass.
+    case needsReview
+    case failed
+}
+
+/// A reviewer's decision on rights, a label or the artwork itself.
+public enum StickerReviewDecision: String, Codable, Hashable, Sendable {
+    case pending
+    case approved
+    case rejected
+}
+
+/// Rights and notice for one variant.
+public struct StickerRights: Codable, Hashable, Sendable {
+    /// SPDX expression or a short licence name; `nil` while unknown.
+    public var license: String?
+    /// The notice that must travel with the artwork.
+    public var notice: String
+    public var review: StickerReviewDecision
+
+    public init(license: String?, notice: String, review: StickerReviewDecision) {
+        self.license = license
+        self.notice = notice
+        self.review = review
+    }
+}
+
+/// The accessible label for assistive technology and text exports.
+public struct StickerLabel: Codable, Hashable, Sendable {
+    public var locale: String
+    public var text: String
+    public var review: StickerReviewDecision
+
+    public init(locale: String, text: String, review: StickerReviewDecision) {
+        self.locale = locale
+        self.text = text
+        self.review = review
+    }
+}
+
+/// How the artwork was made and where its review material lives.
+public struct StickerProvenance: Codable, Hashable, Sendable {
+    /// For example `ChatGPT ImageGen`, or `generated by code`.
+    public var tool: String
+    /// ISO 8601 date the artwork was produced.
+    public var date: String
+    /// The manifest that first recorded the variant.
+    public var manifest: StickerSource
+    /// The artwork it was derived from, such as a source sheet.
+    public var derivedFrom: String?
+    public var derivedFromSHA256: String?
+    /// Pixel size of the source region the file was derived from, when smaller than the file.
+    public var sourceArtworkPx: [Int]?
+
+    public init(
+        tool: String, date: String, manifest: StickerSource, derivedFrom: String? = nil,
+        derivedFromSHA256: String? = nil, sourceArtworkPx: [Int]? = nil
+    ) {
+        self.tool = tool
+        self.date = date
+        self.manifest = manifest
+        self.derivedFrom = derivedFrom
+        self.derivedFromSHA256 = derivedFromSHA256
+        self.sourceArtworkPx = sourceArtworkPx
+    }
+}
+
+/// The exact file a pack must deliver for a variant.
+public struct StickerFileRecord: Codable, Hashable, Sendable {
+    /// Path inside a pack, relative and without `..`.
+    public var path: String
+    public var mediaType: String
+    public var width: Int
+    public var height: Int
+    public var byteCount: Int
+    /// Lowercase hex SHA-256 of the file.
+    public var sha256: String
+
+    public init(path: String, mediaType: String, width: Int, height: Int, byteCount: Int, sha256: String) {
+        self.path = path
+        self.mediaType = mediaType
+        self.width = width
+        self.height = height
+        self.byteCount = byteCount
+        self.sha256 = sha256
+    }
+}
+
+/// One measured or reviewed check.
+public struct StickerCheck: Codable, Hashable, Sendable {
+    public var result: StickerReviewResult
+    public var note: String
+
+    public init(result: StickerReviewResult, note: String) {
+        self.result = result
+        self.note = note
+    }
+
+    public static let pending = StickerCheck(result: .pending, note: "Not checked yet.")
+}
+
+/// The review state of a variant's artwork.
+public struct StickerArtworkReview: Codable, Hashable, Sendable {
+    public var decision: StickerReviewDecision
+    /// Transparent margin, clean edges and a fully opaque body.
+    public var alpha: StickerCheck
+    /// Print resolution and appearance on paper.
+    public var print: StickerCheck
+    /// Contrast at calendar sizes on light and dark surfaces, 24 px first.
+    public var smallSize: StickerCheck
+    /// Backgrounds on which small-size contrast is too low, such as `dark`. A picker warns there.
+    public var lowContrastBackgrounds: [String]
+
+    public init(
+        decision: StickerReviewDecision, alpha: StickerCheck, print: StickerCheck, smallSize: StickerCheck,
+        lowContrastBackgrounds: [String] = []
+    ) {
+        self.decision = decision
+        self.alpha = alpha
+        self.print = print
+        self.smallSize = smallSize
+        self.lowContrastBackgrounds = lowContrastBackgrounds
+    }
+
+    public static let pending = StickerArtworkReview(
+        decision: .pending, alpha: .pending, print: .pending, smallSize: .pending
+    )
+}
+
+/// One artwork variant of a motif in one collection at one asset revision.
+public struct StickerVariant: Codable, Hashable, Sendable {
+    public var asset: StickerAssetID
+    public var status: StickerVariantStatus
+    public var label: StickerLabel
+    public var rights: StickerRights
+    public var provenance: StickerProvenance
+    public var file: StickerFileRecord
+    public var review: StickerArtworkReview
+
+    public init(
+        asset: StickerAssetID, status: StickerVariantStatus, label: StickerLabel, rights: StickerRights,
+        provenance: StickerProvenance, file: StickerFileRecord, review: StickerArtworkReview
+    ) {
+        self.asset = asset
+        self.status = status
+        self.label = label
+        self.rights = rights
+        self.provenance = provenance
+        self.file = file
+        self.review = review
+    }
+
+    /// The gates that keep this variant from being usable; empty only for a fully admitted one.
+    public var openGates: [String] {
+        var gates: [String] = []
+        if status != .admitted { gates.append("status \(status.rawValue)") }
+        if review.decision != .approved { gates.append("artwork decision \(review.decision.rawValue)") }
+        if rights.review != .approved || rights.license == nil { gates.append("rights \(rights.review.rawValue)") }
+        if label.review != .approved { gates.append("label \(label.review.rawValue)") }
+        if review.alpha.result != .passed { gates.append("alpha \(review.alpha.result.rawValue)") }
+        if review.print.result != .passed { gates.append("print \(review.print.result.rawValue)") }
+        if review.smallSize.result != .passed { gates.append("small size \(review.smallSize.result.rawValue)") }
+        return gates
+    }
+
+    /// True only when every gate passed. Test data and pending reviews are never usable.
+    public var isUsable: Bool { openGates.isEmpty }
+}
+
+/// A frozen catalogue snapshot.
+public struct StickerCatalogModel: Codable, Hashable, Sendable {
+    public static let format = "swift-stickers.catalog/1"
+
+    public var format: String
+    public var catalogID: String
+    public var revision: Int
+    public var description: String
+    public var sources: [StickerSource]
+    public var collections: [StickerCollection]
+    public var domains: [StickerDomain]
+    public var packs: [StickerPack]
+    public var motifs: [StickerMotif]
+    public var variants: [StickerVariant]
+
+    public init(
+        catalogID: String, revision: Int, description: String, sources: [StickerSource],
+        collections: [StickerCollection], domains: [StickerDomain], packs: [StickerPack], motifs: [StickerMotif],
+        variants: [StickerVariant]
+    ) {
+        format = Self.format
+        self.catalogID = catalogID
+        self.revision = revision
+        self.description = description
+        self.sources = sources
+        self.collections = collections
+        self.domains = domains
+        self.packs = packs
+        self.motifs = motifs
+        self.variants = variants
+    }
+
+    public enum Failure: Error, Equatable, Sendable {
+        case unreadable(String)
+        case invalidFormat(String)
+        case invalid(String)
+        case duplicateKey(String)
+    }
+
+    /// Reads and validates a catalogue.
+    public static func load(_ data: Data) throws -> StickerCatalogModel {
+        if let pointer = StickerJSON.duplicateKey(in: data) { throw Failure.duplicateKey(pointer) }
+        let model: StickerCatalogModel
+        do { model = try JSONDecoder().decode(StickerCatalogModel.self, from: data) } catch {
+            throw Failure.unreadable("\(error)")
+        }
+        guard model.format == format else { throw Failure.invalidFormat(model.format) }
+        try model.validate()
+        return model
+    }
+
+    /// The catalogue that ships with this package: the 360-motif plan and the nine P01 variants,
+    /// all of them test data.
+    public static func bundled() throws -> StickerCatalogModel {
+        guard let url = Bundle.module.url(forResource: "catalog", withExtension: "json") else {
+            throw Failure.unreadable("catalog.json")
+        }
+        return try load(Data(contentsOf: url))
+    }
+
+    /// Checks uniqueness of every identity, references between records, file paths and digests,
+    /// and that no variant claims `admitted` with an open gate.
+    public func validate() throws {
+        func unique<T: Hashable>(_ values: [T], _ what: String) throws {
+            var seen = Set<T>()
+            for value in values where !seen.insert(value).inserted {
+                throw Failure.invalid("duplicate \(what) \(value)")
+            }
+        }
+        try unique(collections.map(\.id), "collection")
+        try unique(domains.map(\.id), "domain")
+        try unique(packs.map(\.id), "pack")
+        try unique(motifs.map(\.id), "motif")
+        try unique(variants.map(\.asset), "variant")
+        try unique(variants.map(\.file.path), "file path")
+        let collectionIDs = Set(collections.map(\.id))
+        let packIDs = Set(packs.map(\.id))
+        let motifsByID = Dictionary(uniqueKeysWithValues: motifs.map { ($0.id, $0) })
+        for domain in domains {
+            for pack in domain.packs where !packIDs.contains(pack) {
+                throw Failure.invalid("domain \(domain.id) names unknown pack \(pack)")
+            }
+        }
+        for pack in packs {
+            guard collectionIDs.contains(pack.defaultCollection) else {
+                throw Failure.invalid("pack \(pack.id) has unknown default collection")
+            }
+            for motif in pack.motifs where motifsByID[motif]?.pack != pack.id {
+                throw Failure.invalid("pack \(pack.id) lists \(motif), whose primary pack differs")
+            }
+        }
+        for motif in motifs {
+            guard packIDs.contains(motif.pack), motif.id.prefix == motif.pack else {
+                throw Failure.invalid("motif \(motif.id) is outside its pack \(motif.pack)")
+            }
+            guard collectionIDs.contains(motif.defaultCollection) else {
+                throw Failure.invalid("motif \(motif.id) has unknown default collection")
+            }
+        }
+        for variant in variants {
+            let name = variant.asset.description
+            guard motifsByID[variant.asset.motif] != nil else {
+                throw Failure.invalid("variant \(name) has unknown motif")
+            }
+            guard collectionIDs.contains(variant.asset.collection) else {
+                throw Failure.invalid("variant \(name) has unknown collection")
+            }
+            let file = variant.file
+            guard !file.path.isEmpty, !file.path.hasPrefix("/"), !file.path.split(separator: "/").contains("..") else {
+                throw Failure.invalid("variant \(name) has unsafe path \(file.path)")
+            }
+            guard file.sha256.count == 64, file.sha256.allSatisfy({ $0.isHexDigit && !$0.isUppercase }) else {
+                throw Failure.invalid("variant \(name) has malformed digest")
+            }
+            guard file.byteCount > 0, file.width > 0, file.height > 0 else {
+                throw Failure.invalid("variant \(name) has empty file record")
+            }
+            guard !variant.label.text.isEmpty, !variant.rights.notice.isEmpty else {
+                throw Failure.invalid("variant \(name) lacks label or notice")
+            }
+            if variant.status == .admitted, !variant.isUsable {
+                throw Failure.invalid(
+                    "variant \(name) is admitted with open gates: \(variant.openGates.joined(separator: ", "))")
+            }
+        }
+    }
+
+    public func motif(_ id: StickerMotifID) -> StickerMotif? { motifs.first { $0.id == id } }
+
+    public func pack(_ id: String) -> StickerPack? { packs.first { $0.id == id } }
+
+    public func variants(of motif: StickerMotifID) -> [StickerVariant] {
+        variants.filter { $0.asset.motif == motif }.sorted { $0.asset < $1.asset }
+    }
+
+    public func variant(_ asset: StickerAssetID) -> StickerVariant? { variants.first { $0.asset == asset } }
+}
