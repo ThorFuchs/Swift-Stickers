@@ -1,7 +1,7 @@
 {
   "meetings.board-meeting@business-studio@1" : {
     "alpha" : {
-      "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+      "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
       "result" : "failed"
     },
     "lowContrastBackgrounds" : [
@@ -9,7 +9,7 @@
     ],
     "measured" : {
       "alpha" : {
-        "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+        "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
         "result" : "failed"
       },
       "alphaBounds" : [
@@ -27,7 +27,7 @@
 
       ],
       "minimumMarginPx" : 43,
-      "opaqueBodyShare" : 0.010074370478153672,
+      "opaqueBodyShare" : 8.631199628858416e-05,
       "print" : {
         "note" : "Profile RGB \"sRGB built-in\". 364 px of source artwork reach 30.8 mm at 300 dpi. Translucent body would tint with the paper and needs flattening.",
         "result" : "failed"
@@ -104,9 +104,114 @@
       "result" : "needsReview"
     }
   },
+  "meetings.board-meeting@business-studio@2" : {
+    "alpha" : {
+      "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+      "result" : "passed"
+    },
+    "lowContrastBackgrounds" : [
+
+    ],
+    "measured" : {
+      "alpha" : {
+        "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+        "result" : "passed"
+      },
+      "alphaBounds" : [
+        43,
+        87,
+        469,
+        425
+      ],
+      "colorProfile" : "RGB \"sRGB built-in\"",
+      "cornersTransparent" : true,
+      "effectiveWidthPx" : 364,
+      "height" : 512,
+      "highestAlpha" : 255,
+      "lowContrastBackgrounds" : [
+
+      ],
+      "minimumMarginPx" : 43,
+      "opaqueBodyShare" : 0.9998597762892492,
+      "print" : {
+        "note" : "Profile RGB \"sRGB built-in\". 364 px of source artwork reach 30.8 mm at 300 dpi. A printed proof is still required.",
+        "result" : "needsReview"
+      },
+      "printWidthMillimetresAtDPI" : 30.818666666666665,
+      "sizes" : [
+        {
+          "coveredPixels" : 216,
+          "legibleShare" : 0.6759259259259259,
+          "sizePx" : 24,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 216,
+          "legibleShare" : 0.4861111111111111,
+          "sizePx" : 24,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 216,
+          "legibleShare" : 0.6851851851851852,
+          "sizePx" : 24,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 388,
+          "legibleShare" : 0.6855670103092784,
+          "sizePx" : 32,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 388,
+          "legibleShare" : 0.48711340206185566,
+          "sizePx" : 32,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 388,
+          "legibleShare" : 0.6932989690721649,
+          "sizePx" : 32,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 867,
+          "legibleShare" : 0.6562860438292965,
+          "sizePx" : 48,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 867,
+          "legibleShare" : 0.4405997693194925,
+          "sizePx" : 48,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 867,
+          "legibleShare" : 0.6678200692041523,
+          "sizePx" : 48,
+          "surface" : "print"
+        }
+      ],
+      "smallSize" : {
+        "note" : "Legible share at 24 px: light 68 %, dark 49 %, print 69 %. A reviewer must still confirm the details.",
+        "result" : "needsReview"
+      },
+      "width" : 512
+    },
+    "print" : {
+      "note" : "Profile RGB \"sRGB built-in\". 364 px of source artwork reach 30.8 mm at 300 dpi. A printed proof is still required.",
+      "result" : "needsReview"
+    },
+    "smallSize" : {
+      "note" : "Legible share at 24 px: light 68 %, dark 49 %, print 69 %. A reviewer must still confirm the details.",
+      "result" : "needsReview"
+    }
+  },
   "meetings.conference@business-studio@1" : {
     "alpha" : {
-      "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+      "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
       "result" : "failed"
     },
     "lowContrastBackgrounds" : [
@@ -114,7 +219,7 @@
     ],
     "measured" : {
       "alpha" : {
-        "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+        "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
         "result" : "failed"
       },
       "alphaBounds" : [
@@ -132,7 +237,7 @@
 
       ],
       "minimumMarginPx" : 43,
-      "opaqueBodyShare" : 0.010740042960171841,
+      "opaqueBodyShare" : 0.0008905294132830851,
       "print" : {
         "note" : "Profile RGB \"sRGB built-in\". 311 px of source artwork reach 26.3 mm at 300 dpi. Translucent body would tint with the paper and needs flattening.",
         "result" : "failed"
@@ -209,9 +314,114 @@
       "result" : "needsReview"
     }
   },
+  "meetings.conference@business-studio@2" : {
+    "alpha" : {
+      "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+      "result" : "passed"
+    },
+    "lowContrastBackgrounds" : [
+
+    ],
+    "measured" : {
+      "alpha" : {
+        "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+        "result" : "passed"
+      },
+      "alphaBounds" : [
+        76,
+        43,
+        435,
+        469
+      ],
+      "colorProfile" : "RGB \"sRGB built-in\"",
+      "cornersTransparent" : true,
+      "effectiveWidthPx" : 311,
+      "height" : 512,
+      "highestAlpha" : 255,
+      "lowContrastBackgrounds" : [
+
+      ],
+      "minimumMarginPx" : 43,
+      "opaqueBodyShare" : 0.9999483817684406,
+      "print" : {
+        "note" : "Profile RGB \"sRGB built-in\". 311 px of source artwork reach 26.3 mm at 300 dpi. A printed proof is still required.",
+        "result" : "needsReview"
+      },
+      "printWidthMillimetresAtDPI" : 26.33133333333333,
+      "sizes" : [
+        {
+          "coveredPixels" : 182,
+          "legibleShare" : 0.510989010989011,
+          "sizePx" : 24,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 182,
+          "legibleShare" : 0.521978021978022,
+          "sizePx" : 24,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 182,
+          "legibleShare" : 0.5164835164835165,
+          "sizePx" : 24,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 331,
+          "legibleShare" : 0.486404833836858,
+          "sizePx" : 32,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 331,
+          "legibleShare" : 0.5015105740181269,
+          "sizePx" : 32,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 331,
+          "legibleShare" : 0.4984894259818731,
+          "sizePx" : 32,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 742,
+          "legibleShare" : 0.5202156334231806,
+          "sizePx" : 48,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 742,
+          "legibleShare" : 0.522911051212938,
+          "sizePx" : 48,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 742,
+          "legibleShare" : 0.5256064690026954,
+          "sizePx" : 48,
+          "surface" : "print"
+        }
+      ],
+      "smallSize" : {
+        "note" : "Legible share at 24 px: light 51 %, dark 52 %, print 52 %. A reviewer must still confirm the details.",
+        "result" : "needsReview"
+      },
+      "width" : 512
+    },
+    "print" : {
+      "note" : "Profile RGB \"sRGB built-in\". 311 px of source artwork reach 26.3 mm at 300 dpi. A printed proof is still required.",
+      "result" : "needsReview"
+    },
+    "smallSize" : {
+      "note" : "Legible share at 24 px: light 51 %, dark 52 %, print 52 %. A reviewer must still confirm the details.",
+      "result" : "needsReview"
+    }
+  },
   "meetings.offsite@business-studio@1" : {
     "alpha" : {
-      "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+      "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
       "result" : "failed"
     },
     "lowContrastBackgrounds" : [
@@ -219,7 +429,7 @@
     ],
     "measured" : {
       "alpha" : {
-        "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+        "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
         "result" : "failed"
       },
       "alphaBounds" : [
@@ -237,7 +447,7 @@
 
       ],
       "minimumMarginPx" : 43,
-      "opaqueBodyShare" : 0.005883004764830914,
+      "opaqueBodyShare" : 2.0826391202932357e-05,
       "print" : {
         "note" : "Profile RGB \"sRGB built-in\". 398 px of source artwork reach 33.7 mm at 300 dpi. Translucent body would tint with the paper and needs flattening.",
         "result" : "failed"
@@ -314,9 +524,114 @@
       "result" : "needsReview"
     }
   },
+  "meetings.offsite@business-studio@2" : {
+    "alpha" : {
+      "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+      "result" : "passed"
+    },
+    "lowContrastBackgrounds" : [
+
+    ],
+    "measured" : {
+      "alpha" : {
+        "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+        "result" : "passed"
+      },
+      "alphaBounds" : [
+        43,
+        92,
+        469,
+        420
+      ],
+      "colorProfile" : "RGB \"sRGB built-in\"",
+      "cornersTransparent" : true,
+      "effectiveWidthPx" : 398,
+      "height" : 512,
+      "highestAlpha" : 255,
+      "lowContrastBackgrounds" : [
+
+      ],
+      "minimumMarginPx" : 43,
+      "opaqueBodyShare" : 0.9999479405272583,
+      "print" : {
+        "note" : "Profile RGB \"sRGB built-in\". 398 px of source artwork reach 33.7 mm at 300 dpi. A printed proof is still required.",
+        "result" : "needsReview"
+      },
+      "printWidthMillimetresAtDPI" : 33.69733333333333,
+      "sizes" : [
+        {
+          "coveredPixels" : 214,
+          "legibleShare" : 0.794392523364486,
+          "sizePx" : 24,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 214,
+          "legibleShare" : 0.43457943925233644,
+          "sizePx" : 24,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 214,
+          "legibleShare" : 0.8037383177570093,
+          "sizePx" : 24,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 388,
+          "legibleShare" : 0.7860824742268041,
+          "sizePx" : 32,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 388,
+          "legibleShare" : 0.40463917525773196,
+          "sizePx" : 32,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 388,
+          "legibleShare" : 0.8015463917525774,
+          "sizePx" : 32,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 880,
+          "legibleShare" : 0.7886363636363637,
+          "sizePx" : 48,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 880,
+          "legibleShare" : 0.42727272727272725,
+          "sizePx" : 48,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 880,
+          "legibleShare" : 0.8,
+          "sizePx" : 48,
+          "surface" : "print"
+        }
+      ],
+      "smallSize" : {
+        "note" : "Legible share at 24 px: light 79 %, dark 43 %, print 80 %. A reviewer must still confirm the details.",
+        "result" : "needsReview"
+      },
+      "width" : 512
+    },
+    "print" : {
+      "note" : "Profile RGB \"sRGB built-in\". 398 px of source artwork reach 33.7 mm at 300 dpi. A printed proof is still required.",
+      "result" : "needsReview"
+    },
+    "smallSize" : {
+      "note" : "Legible share at 24 px: light 79 %, dark 43 %, print 80 %. A reviewer must still confirm the details.",
+      "result" : "needsReview"
+    }
+  },
   "meetings.one-to-one@business-studio@1" : {
     "alpha" : {
-      "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+      "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
       "result" : "failed"
     },
     "lowContrastBackgrounds" : [
@@ -324,7 +639,7 @@
     ],
     "measured" : {
       "alpha" : {
-        "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+        "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
         "result" : "failed"
       },
       "alphaBounds" : [
@@ -342,7 +657,7 @@
         "dark"
       ],
       "minimumMarginPx" : 43,
-      "opaqueBodyShare" : 0.014346791649523264,
+      "opaqueBodyShare" : 0.0005871530903824324,
       "print" : {
         "note" : "Profile RGB \"sRGB built-in\". 365 px of source artwork reach 30.9 mm at 300 dpi. Translucent body would tint with the paper and needs flattening.",
         "result" : "failed"
@@ -419,9 +734,114 @@
       "result" : "failed"
     }
   },
+  "meetings.one-to-one@business-studio@2" : {
+    "alpha" : {
+      "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+      "result" : "passed"
+    },
+    "lowContrastBackgrounds" : [
+      "dark"
+    ],
+    "measured" : {
+      "alpha" : {
+        "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+        "result" : "passed"
+      },
+      "alphaBounds" : [
+        43,
+        134,
+        469,
+        378
+      ],
+      "colorProfile" : "RGB \"sRGB built-in\"",
+      "cornersTransparent" : true,
+      "effectiveWidthPx" : 365,
+      "height" : 512,
+      "highestAlpha" : 255,
+      "lowContrastBackgrounds" : [
+        "dark"
+      ],
+      "minimumMarginPx" : 43,
+      "opaqueBodyShare" : 0.9998826084404532,
+      "print" : {
+        "note" : "Profile RGB \"sRGB built-in\". 365 px of source artwork reach 30.9 mm at 300 dpi. A printed proof is still required.",
+        "result" : "needsReview"
+      },
+      "printWidthMillimetresAtDPI" : 30.90333333333333,
+      "sizes" : [
+        {
+          "coveredPixels" : 126,
+          "legibleShare" : 0.873015873015873,
+          "sizePx" : 24,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 126,
+          "legibleShare" : 0.10317460317460317,
+          "sizePx" : 24,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 126,
+          "legibleShare" : 0.873015873015873,
+          "sizePx" : 24,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 215,
+          "legibleShare" : 0.9116279069767442,
+          "sizePx" : 32,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 215,
+          "legibleShare" : 0.09302325581395349,
+          "sizePx" : 32,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 215,
+          "legibleShare" : 0.9116279069767442,
+          "sizePx" : 32,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 489,
+          "legibleShare" : 0.9284253578732107,
+          "sizePx" : 48,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 489,
+          "legibleShare" : 0.15337423312883436,
+          "sizePx" : 48,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 489,
+          "legibleShare" : 0.9325153374233128,
+          "sizePx" : 48,
+          "surface" : "print"
+        }
+      ],
+      "smallSize" : {
+        "note" : "Low contrast at 24 px on dark (legible share light 87 %, dark 10 %, print 87 %, need 25 %).",
+        "result" : "failed"
+      },
+      "width" : 512
+    },
+    "print" : {
+      "note" : "Profile RGB \"sRGB built-in\". 365 px of source artwork reach 30.9 mm at 300 dpi. A printed proof is still required.",
+      "result" : "needsReview"
+    },
+    "smallSize" : {
+      "note" : "Low contrast at 24 px on dark (legible share light 87 %, dark 10 %, print 87 %, need 25 %).",
+      "result" : "failed"
+    }
+  },
   "meetings.presentation@business-studio@1" : {
     "alpha" : {
-      "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+      "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
       "result" : "failed"
     },
     "lowContrastBackgrounds" : [
@@ -429,7 +849,7 @@
     ],
     "measured" : {
       "alpha" : {
-        "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+        "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
         "result" : "failed"
       },
       "alphaBounds" : [
@@ -447,7 +867,7 @@
 
       ],
       "minimumMarginPx" : 43,
-      "opaqueBodyShare" : 0.005415127357573401,
+      "opaqueBodyShare" : 0.00019339209738818884,
       "print" : {
         "note" : "Profile RGB \"sRGB built-in\". 310 px of source artwork reach 26.2 mm at 300 dpi. Translucent body would tint with the paper and needs flattening.",
         "result" : "failed"
@@ -524,9 +944,114 @@
       "result" : "needsReview"
     }
   },
+  "meetings.presentation@business-studio@2" : {
+    "alpha" : {
+      "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+      "result" : "passed"
+    },
+    "lowContrastBackgrounds" : [
+
+    ],
+    "measured" : {
+      "alpha" : {
+        "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+        "result" : "passed"
+      },
+      "alphaBounds" : [
+        70,
+        43,
+        442,
+        469
+      ],
+      "colorProfile" : "RGB \"sRGB built-in\"",
+      "cornersTransparent" : true,
+      "effectiveWidthPx" : 310,
+      "height" : 512,
+      "highestAlpha" : 255,
+      "lowContrastBackgrounds" : [
+
+      ],
+      "minimumMarginPx" : 43,
+      "opaqueBodyShare" : 0.9998982436860208,
+      "print" : {
+        "note" : "Profile RGB \"sRGB built-in\". 310 px of source artwork reach 26.2 mm at 300 dpi. A printed proof is still required.",
+        "result" : "needsReview"
+      },
+      "printWidthMillimetresAtDPI" : 26.246666666666666,
+      "sizes" : [
+        {
+          "coveredPixels" : 217,
+          "legibleShare" : 0.4055299539170507,
+          "sizePx" : 24,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 217,
+          "legibleShare" : 0.7603686635944701,
+          "sizePx" : 24,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 217,
+          "legibleShare" : 0.4147465437788018,
+          "sizePx" : 24,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 408,
+          "legibleShare" : 0.41421568627450983,
+          "sizePx" : 32,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 408,
+          "legibleShare" : 0.6715686274509803,
+          "sizePx" : 32,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 408,
+          "legibleShare" : 0.4338235294117647,
+          "sizePx" : 32,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 900,
+          "legibleShare" : 0.41333333333333333,
+          "sizePx" : 48,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 900,
+          "legibleShare" : 0.6644444444444444,
+          "sizePx" : 48,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 900,
+          "legibleShare" : 0.42,
+          "sizePx" : 48,
+          "surface" : "print"
+        }
+      ],
+      "smallSize" : {
+        "note" : "Legible share at 24 px: light 41 %, dark 76 %, print 41 %. A reviewer must still confirm the details.",
+        "result" : "needsReview"
+      },
+      "width" : 512
+    },
+    "print" : {
+      "note" : "Profile RGB \"sRGB built-in\". 310 px of source artwork reach 26.2 mm at 300 dpi. A printed proof is still required.",
+      "result" : "needsReview"
+    },
+    "smallSize" : {
+      "note" : "Legible share at 24 px: light 41 %, dark 76 %, print 41 %. A reviewer must still confirm the details.",
+      "result" : "needsReview"
+    }
+  },
   "meetings.retrospective@business-studio@1" : {
     "alpha" : {
-      "note" : "clear margin 43 px, but the body is not opaque: 0 % of body pixels have alpha 255, highest alpha 255.",
+      "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
       "result" : "failed"
     },
     "lowContrastBackgrounds" : [
@@ -534,7 +1059,7 @@
     ],
     "measured" : {
       "alpha" : {
-        "note" : "clear margin 43 px, but the body is not opaque: 0 % of body pixels have alpha 255, highest alpha 255.",
+        "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
         "result" : "failed"
       },
       "alphaBounds" : [
@@ -552,7 +1077,7 @@
 
       ],
       "minimumMarginPx" : 43,
-      "opaqueBodyShare" : 0.004595714744521082,
+      "opaqueBodyShare" : 0.0003770472487333569,
       "print" : {
         "note" : "Profile RGB \"sRGB built-in\". 364 px of source artwork reach 30.8 mm at 300 dpi. Translucent body would tint with the paper and needs flattening.",
         "result" : "failed"
@@ -629,9 +1154,114 @@
       "result" : "needsReview"
     }
   },
+  "meetings.retrospective@business-studio@2" : {
+    "alpha" : {
+      "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+      "result" : "passed"
+    },
+    "lowContrastBackgrounds" : [
+
+    ],
+    "measured" : {
+      "alpha" : {
+        "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+        "result" : "passed"
+      },
+      "alphaBounds" : [
+        43,
+        67,
+        469,
+        445
+      ],
+      "colorProfile" : "RGB \"sRGB built-in\"",
+      "cornersTransparent" : true,
+      "effectiveWidthPx" : 364,
+      "height" : 512,
+      "highestAlpha" : 255,
+      "lowContrastBackgrounds" : [
+
+      ],
+      "minimumMarginPx" : 43,
+      "opaqueBodyShare" : 0.9999607285636865,
+      "print" : {
+        "note" : "Profile RGB \"sRGB built-in\". 364 px of source artwork reach 30.8 mm at 300 dpi. A printed proof is still required.",
+        "result" : "needsReview"
+      },
+      "printWidthMillimetresAtDPI" : 30.818666666666665,
+      "sizes" : [
+        {
+          "coveredPixels" : 287,
+          "legibleShare" : 0.30662020905923343,
+          "sizePx" : 24,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 287,
+          "legibleShare" : 0.8362369337979094,
+          "sizePx" : 24,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 287,
+          "legibleShare" : 0.3205574912891986,
+          "sizePx" : 24,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 506,
+          "legibleShare" : 0.3201581027667984,
+          "sizePx" : 32,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 506,
+          "legibleShare" : 0.8162055335968379,
+          "sizePx" : 32,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 506,
+          "legibleShare" : 0.3241106719367589,
+          "sizePx" : 32,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 1152,
+          "legibleShare" : 0.3480902777777778,
+          "sizePx" : 48,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 1152,
+          "legibleShare" : 0.7821180555555556,
+          "sizePx" : 48,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 1152,
+          "legibleShare" : 0.3611111111111111,
+          "sizePx" : 48,
+          "surface" : "print"
+        }
+      ],
+      "smallSize" : {
+        "note" : "Legible share at 24 px: light 31 %, dark 84 %, print 32 %. A reviewer must still confirm the details.",
+        "result" : "needsReview"
+      },
+      "width" : 512
+    },
+    "print" : {
+      "note" : "Profile RGB \"sRGB built-in\". 364 px of source artwork reach 30.8 mm at 300 dpi. A printed proof is still required.",
+      "result" : "needsReview"
+    },
+    "smallSize" : {
+      "note" : "Legible share at 24 px: light 31 %, dark 84 %, print 32 %. A reviewer must still confirm the details.",
+      "result" : "needsReview"
+    }
+  },
   "meetings.stand-up@business-studio@1" : {
     "alpha" : {
-      "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+      "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
       "result" : "failed"
     },
     "lowContrastBackgrounds" : [
@@ -639,7 +1269,7 @@
     ],
     "measured" : {
       "alpha" : {
-        "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+        "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
         "result" : "failed"
       },
       "alphaBounds" : [
@@ -657,7 +1287,7 @@
 
       ],
       "minimumMarginPx" : 43,
-      "opaqueBodyShare" : 0.01272322185906063,
+      "opaqueBodyShare" : 0.0007289338128097969,
       "print" : {
         "note" : "Profile RGB \"sRGB built-in\". 370 px of source artwork reach 31.3 mm at 300 dpi. Translucent body would tint with the paper and needs flattening.",
         "result" : "failed"
@@ -734,9 +1364,114 @@
       "result" : "needsReview"
     }
   },
+  "meetings.stand-up@business-studio@2" : {
+    "alpha" : {
+      "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+      "result" : "passed"
+    },
+    "lowContrastBackgrounds" : [
+
+    ],
+    "measured" : {
+      "alpha" : {
+        "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+        "result" : "passed"
+      },
+      "alphaBounds" : [
+        43,
+        97,
+        469,
+        415
+      ],
+      "colorProfile" : "RGB \"sRGB built-in\"",
+      "cornersTransparent" : true,
+      "effectiveWidthPx" : 370,
+      "height" : 512,
+      "highestAlpha" : 255,
+      "lowContrastBackgrounds" : [
+
+      ],
+      "minimumMarginPx" : 43,
+      "opaqueBodyShare" : 0.999927122555569,
+      "print" : {
+        "note" : "Profile RGB \"sRGB built-in\". 370 px of source artwork reach 31.3 mm at 300 dpi. A printed proof is still required.",
+        "result" : "needsReview"
+      },
+      "printWidthMillimetresAtDPI" : 31.326666666666668,
+      "sizes" : [
+        {
+          "coveredPixels" : 198,
+          "legibleShare" : 0.48484848484848486,
+          "sizePx" : 24,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 198,
+          "legibleShare" : 0.5252525252525253,
+          "sizePx" : 24,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 198,
+          "legibleShare" : 0.4898989898989899,
+          "sizePx" : 24,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 349,
+          "legibleShare" : 0.5214899713467048,
+          "sizePx" : 32,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 349,
+          "legibleShare" : 0.5214899713467048,
+          "sizePx" : 32,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 349,
+          "legibleShare" : 0.5358166189111748,
+          "sizePx" : 32,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 783,
+          "legibleShare" : 0.5568326947637292,
+          "sizePx" : 48,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 783,
+          "legibleShare" : 0.5159642401021711,
+          "sizePx" : 48,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 783,
+          "legibleShare" : 0.5632183908045977,
+          "sizePx" : 48,
+          "surface" : "print"
+        }
+      ],
+      "smallSize" : {
+        "note" : "Legible share at 24 px: light 48 %, dark 53 %, print 49 %. A reviewer must still confirm the details.",
+        "result" : "needsReview"
+      },
+      "width" : 512
+    },
+    "print" : {
+      "note" : "Profile RGB \"sRGB built-in\". 370 px of source artwork reach 31.3 mm at 300 dpi. A printed proof is still required.",
+      "result" : "needsReview"
+    },
+    "smallSize" : {
+      "note" : "Legible share at 24 px: light 48 %, dark 53 %, print 49 %. A reviewer must still confirm the details.",
+      "result" : "needsReview"
+    }
+  },
   "meetings.team-sync@business-studio@1" : {
     "alpha" : {
-      "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+      "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
       "result" : "failed"
     },
     "lowContrastBackgrounds" : [
@@ -744,7 +1479,7 @@
     ],
     "measured" : {
       "alpha" : {
-        "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+        "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
         "result" : "failed"
       },
       "alphaBounds" : [
@@ -762,7 +1497,7 @@
 
       ],
       "minimumMarginPx" : 43,
-      "opaqueBodyShare" : 0.005864807801870036,
+      "opaqueBodyShare" : 0.00073629410185113,
       "print" : {
         "note" : "Profile RGB \"sRGB built-in\". 313 px of source artwork reach 26.5 mm at 300 dpi. Translucent body would tint with the paper and needs flattening.",
         "result" : "failed"
@@ -839,9 +1574,114 @@
       "result" : "needsReview"
     }
   },
+  "meetings.team-sync@business-studio@2" : {
+    "alpha" : {
+      "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+      "result" : "passed"
+    },
+    "lowContrastBackgrounds" : [
+
+    ],
+    "measured" : {
+      "alpha" : {
+        "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+        "result" : "passed"
+      },
+      "alphaBounds" : [
+        43,
+        46,
+        469,
+        465
+      ],
+      "colorProfile" : "RGB \"sRGB built-in\"",
+      "cornersTransparent" : true,
+      "effectiveWidthPx" : 313,
+      "height" : 512,
+      "highestAlpha" : 255,
+      "lowContrastBackgrounds" : [
+
+      ],
+      "minimumMarginPx" : 43,
+      "opaqueBodyShare" : 0.9999047297355818,
+      "print" : {
+        "note" : "Profile RGB \"sRGB built-in\". 313 px of source artwork reach 26.5 mm at 300 dpi. A printed proof is still required.",
+        "result" : "needsReview"
+      },
+      "printWidthMillimetresAtDPI" : 26.500666666666664,
+      "sizes" : [
+        {
+          "coveredPixels" : 260,
+          "legibleShare" : 0.36153846153846153,
+          "sizePx" : 24,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 260,
+          "legibleShare" : 0.7769230769230769,
+          "sizePx" : 24,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 260,
+          "legibleShare" : 0.38461538461538464,
+          "sizePx" : 24,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 470,
+          "legibleShare" : 0.35319148936170214,
+          "sizePx" : 32,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 470,
+          "legibleShare" : 0.7702127659574468,
+          "sizePx" : 32,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 470,
+          "legibleShare" : 0.35319148936170214,
+          "sizePx" : 32,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 1051,
+          "legibleShare" : 0.3691722169362512,
+          "sizePx" : 48,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 1051,
+          "legibleShare" : 0.7592768791627021,
+          "sizePx" : 48,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 1051,
+          "legibleShare" : 0.3758325404376784,
+          "sizePx" : 48,
+          "surface" : "print"
+        }
+      ],
+      "smallSize" : {
+        "note" : "Legible share at 24 px: light 36 %, dark 78 %, print 38 %. A reviewer must still confirm the details.",
+        "result" : "needsReview"
+      },
+      "width" : 512
+    },
+    "print" : {
+      "note" : "Profile RGB \"sRGB built-in\". 313 px of source artwork reach 26.5 mm at 300 dpi. A printed proof is still required.",
+      "result" : "needsReview"
+    },
+    "smallSize" : {
+      "note" : "Legible share at 24 px: light 36 %, dark 78 %, print 38 %. A reviewer must still confirm the details.",
+      "result" : "needsReview"
+    }
+  },
   "meetings.workshop@business-studio@1" : {
     "alpha" : {
-      "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+      "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
       "result" : "failed"
     },
     "lowContrastBackgrounds" : [
@@ -849,7 +1689,7 @@
     ],
     "measured" : {
       "alpha" : {
-        "note" : "clear margin 43 px, but the body is not opaque: 1 % of body pixels have alpha 255, highest alpha 255.",
+        "note" : "clear margin 43 px, but the body is not opaque: 0 % of interior body pixels have alpha 255, highest alpha 255.",
         "result" : "failed"
       },
       "alphaBounds" : [
@@ -867,7 +1707,7 @@
 
       ],
       "minimumMarginPx" : 43,
-      "opaqueBodyShare" : 0.013524334036403405,
+      "opaqueBodyShare" : 0.0012095273539263118,
       "print" : {
         "note" : "Profile RGB \"sRGB built-in\". 321 px of source artwork reach 27.2 mm at 300 dpi. Translucent body would tint with the paper and needs flattening.",
         "result" : "failed"
@@ -941,6 +1781,111 @@
     },
     "smallSize" : {
       "note" : "Legible share at 24 px: light 29 %, dark 75 %, print 31 %. A reviewer must still confirm the details.",
+      "result" : "needsReview"
+    }
+  },
+  "meetings.workshop@business-studio@2" : {
+    "alpha" : {
+      "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+      "result" : "passed"
+    },
+    "lowContrastBackgrounds" : [
+
+    ],
+    "measured" : {
+      "alpha" : {
+        "note" : "Clear margin 43 px, transparent corners, 100 % of the interior body opaque.",
+        "result" : "passed"
+      },
+      "alphaBounds" : [
+        62,
+        43,
+        449,
+        469
+      ],
+      "colorProfile" : "RGB \"sRGB built-in\"",
+      "cornersTransparent" : true,
+      "effectiveWidthPx" : 321,
+      "height" : 512,
+      "highestAlpha" : 255,
+      "lowContrastBackgrounds" : [
+
+      ],
+      "minimumMarginPx" : 43,
+      "opaqueBodyShare" : 0.9999276523177096,
+      "print" : {
+        "note" : "Profile RGB \"sRGB built-in\". 321 px of source artwork reach 27.2 mm at 300 dpi. A printed proof is still required.",
+        "result" : "needsReview"
+      },
+      "printWidthMillimetresAtDPI" : 27.178,
+      "sizes" : [
+        {
+          "coveredPixels" : 228,
+          "legibleShare" : 0.2894736842105263,
+          "sizePx" : 24,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 228,
+          "legibleShare" : 0.7587719298245614,
+          "sizePx" : 24,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 228,
+          "legibleShare" : 0.3157894736842105,
+          "sizePx" : 24,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 404,
+          "legibleShare" : 0.33910891089108913,
+          "sizePx" : 32,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 404,
+          "legibleShare" : 0.7376237623762376,
+          "sizePx" : 32,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 404,
+          "legibleShare" : 0.3564356435643564,
+          "sizePx" : 32,
+          "surface" : "print"
+        },
+        {
+          "coveredPixels" : 903,
+          "legibleShare" : 0.3610188261351052,
+          "sizePx" : 48,
+          "surface" : "light"
+        },
+        {
+          "coveredPixels" : 903,
+          "legibleShare" : 0.7264673311184939,
+          "sizePx" : 48,
+          "surface" : "dark"
+        },
+        {
+          "coveredPixels" : 903,
+          "legibleShare" : 0.3698781838316722,
+          "sizePx" : 48,
+          "surface" : "print"
+        }
+      ],
+      "smallSize" : {
+        "note" : "Legible share at 24 px: light 29 %, dark 76 %, print 32 %. A reviewer must still confirm the details.",
+        "result" : "needsReview"
+      },
+      "width" : 512
+    },
+    "print" : {
+      "note" : "Profile RGB \"sRGB built-in\". 321 px of source artwork reach 27.2 mm at 300 dpi. A printed proof is still required.",
+      "result" : "needsReview"
+    },
+    "smallSize" : {
+      "note" : "Legible share at 24 px: light 29 %, dark 76 %, print 32 %. A reviewer must still confirm the details.",
       "result" : "needsReview"
     }
   }

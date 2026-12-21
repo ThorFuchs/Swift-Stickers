@@ -18,8 +18,12 @@ import Testing
             "meetings.board-meeting", "meetings.conference", "meetings.offsite", "meetings.one-to-one",
             "meetings.presentation", "meetings.retrospective", "meetings.stand-up", "meetings.team-sync",
             "meetings.workshop",
-        ].map { "\($0)@business-studio@1" }
-        #expect(catalog.variants.map(\.asset.description).sorted() == expected)
+        ]
+        let revisionOne = expected.map { "\($0)@business-studio@1" }
+        let revisionTwo = expected.map { "\($0)@business-studio@2" }
+        #expect(catalog.variants.filter { $0.asset.revision == 1 }.map(\.asset.description).sorted() == revisionOne)
+        #expect(catalog.variants.filter { $0.asset.revision == 2 }.map(\.asset.description).sorted() == revisionTwo)
+        #expect(catalog.variants.count == 18)
         let teamSync = try #require(catalog.variant(StickerAssetID("meetings.team-sync@business-studio@1")!))
         #expect(teamSync.file.sha256 == "0c435f9d84847746248ae93fe55bb1297de15a5ee4b4a9b9fdccdf82b7d0c86f")
         #expect(teamSync.file.byteCount == 186_685)
@@ -40,6 +44,24 @@ import Testing
         }
     }
 
+    @Test func revisionTwoHasAnOpaqueBodyAndTracesRevisionOne() throws {
+        for original in catalog.variants where original.asset.revision == 1 {
+            let next = StickerAssetID(motif: original.asset.motif, collection: original.asset.collection, revision: 2)!
+            let repaired = try #require(catalog.variant(next))
+            #expect(original.review.alpha.result == .failed)
+            #expect(original.review.print.result == .failed)
+            #expect(repaired.review.alpha.result == .passed)
+            #expect(repaired.review.print.result == .needsReview)
+            #expect(repaired.status == .testData && !repaired.isUsable)
+            #expect(repaired.provenance.derivedFrom == original.file.path)
+            #expect(repaired.provenance.derivedFromSHA256 == original.file.sha256)
+            #expect(repaired.provenance.tool.hasPrefix("sticker-review repair-alpha"))
+            #expect(repaired.label == original.label && repaired.rights == original.rights)
+            #expect(repaired.file.sha256 != original.file.sha256)
+            #expect(repaired.review.lowContrastBackgrounds == original.review.lowContrastBackgrounds)
+        }
+    }
+
     @Test func chairsAndLanyardAreFlaggedOnDark() throws {
         let oneToOne = try #require(catalog.variant(StickerAssetID("meetings.one-to-one@business-studio@1")!))
         let conference = try #require(catalog.variant(StickerAssetID("meetings.conference@business-studio@1")!))
@@ -57,7 +79,7 @@ import Testing
         let teamSync = try #require(catalog.search("team sync").first)
         #expect(teamSync.motif.id.rawValue == "meetings.team-sync")
         #expect(teamSync.availability == .inReview)
-        #expect(teamSync.variantsInReview == 1)
+        #expect(teamSync.variantsInReview == 2)
         let panel = try #require(catalog.search("meetings.panel").first)
         #expect(panel.availability == .planned)
         #expect(catalog.search("", onlyUsable: true).isEmpty)
@@ -84,7 +106,9 @@ import Testing
     @Test func fillsCollectionAndRevisionFromTheSnapshot() throws {
         let short = StickerSelector(motif: "meetings.team-sync")
         let match = try catalog.resolve(short, admission: .testing).get()
-        #expect(match.variant.asset.description == "meetings.team-sync@business-studio@1")
+        #expect(match.variant.asset.description == "meetings.team-sync@business-studio@2")
+        let pinned = StickerSelector(motif: "meetings.team-sync", revision: 1)
+        #expect(try catalog.resolve(pinned, admission: .testing).get().variant.asset.revision == 1)
     }
 
     @Test func distinguishesEveryRefusal() {
@@ -109,7 +133,7 @@ import Testing
             issue(StickerSelector(motif: "meetings.team-sync", collection: "editorial"))
                 == .noArtwork(teamSync, editorial))
         #expect(
-            issue(StickerSelector(motif: "meetings.team-sync", revision: 2)) == .unknownRevision(teamSync, business, 2)
+            issue(StickerSelector(motif: "meetings.team-sync", revision: 3)) == .unknownRevision(teamSync, business, 3)
         )
     }
 }

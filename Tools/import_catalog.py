@@ -8,7 +8,8 @@ design checkout does not matter. Copies identities, labels, search terms and per
 No image is copied. Every P01 variant stays test data.
 
     python3 Tools/import_catalog.py --design ../Swift-Graphics-Design \
-        --commit f37d13760d7980f4716add0dc89656b4e5244676 --evidence Tools/p01-evidence.json
+        --commit f37d13760d7980f4716add0dc89656b4e5244676 --evidence Tools/p01-evidence.json \
+        --extra Tools/p01-r2.json
 """
 import argparse
 import json
@@ -41,6 +42,8 @@ def main():
     parser.add_argument("--design", required=True, type=pathlib.Path)
     parser.add_argument("--commit", required=True)
     parser.add_argument("--evidence", type=pathlib.Path)
+    parser.add_argument("--extra", type=pathlib.Path, action="append", default=[],
+                        help="variant records written by `sticker-review repair-alpha`, appended as test data")
     parser.add_argument(
         "--output", type=pathlib.Path,
         default=pathlib.Path(__file__).resolve().parent.parent / "Sources/StickerCatalog/Resources/catalog.json",
@@ -110,12 +113,30 @@ def main():
             },
         })
 
+    for path in args.extra:
+        for record in json.loads(path.read_text()):
+            if record["status"] != "testData":
+                sys.exit(f"{path}: extra records must be test data")
+            measured = evidence.get(record["asset"], {})
+            motif = record["asset"].split("@")[0]
+            for name in ("alpha", "print", "smallSize"):
+                if measured.get(name):
+                    record["review"][name] = measured[name]
+            if motif in FOCUS:
+                small = record["review"]["smallSize"]
+                record["review"]["smallSize"] = {
+                    "result": small["result"] if small["result"] == "failed" else "needsReview",
+                    "note": (small["note"] + " " if small["result"] != "pending" else "") + FOCUS[motif]}
+            record["review"]["lowContrastBackgrounds"] = sorted(
+                set(measured.get("lowContrastBackgrounds", [])) | set(KNOWN_LOW_CONTRAST.get(motif, [])))
+            variants.append(record)
+
     catalog = {
         "format": "swift-stickers.catalog/1",
         "catalogID": "swift-stickers",
         "revision": 1,
-        "description": "GD-R4 motif plan with the nine P01 Executive Meetings variants as test data. "
-                       "No variant is admitted.",
+        "description": "GD-R4 motif plan with the nine P01 Executive Meetings variants as test data, "
+                       "revision 1 from the design source and revision 2 with an opaque body. No variant is admitted.",
         "sources": [source(PLAN), source(P01)],
         "collections": [{"id": c["id"], "label": c["label"], "description": c["description"]}
                         for c in plan["collections"]],

@@ -1,0 +1,497 @@
+[
+  {
+    "asset" : "meetings.board-meeting@business-studio@2",
+    "file" : {
+      "byteCount" : 195483,
+      "height" : 512,
+      "mediaType" : "image/png",
+      "path" : "business-studio/meetings/board-meeting@2.png",
+      "sha256" : "bf7eb9c68c1cdeedd12072d828f3a766aa9b2fb3b95a2ab54ffaf9e1f6a27c16",
+      "width" : 512
+    },
+    "label" : {
+      "locale" : "en",
+      "review" : "pending",
+      "text" : "Board meeting"
+    },
+    "provenance" : {
+      "date" : "2026-12-21",
+      "derivedFrom" : "business-studio/meetings/board-meeting.png",
+      "derivedFromSHA256" : "7378981495cdcf1e799912d037754d78567e3e3095a5cad9d1a0dd0d43be0063",
+      "manifest" : {
+        "commit" : "f37d13760d7980f4716add0dc89656b4e5244676",
+        "file" : "Design/Stickers/Production/R1/P01/manifest.json",
+        "gitBlob" : "a9b73de9b13584e3875ff634fdede8d8af6c731e",
+        "repository" : "ThorFuchs/Swift-Graphics-Design"
+      },
+      "sourceArtworkPx" : [
+        364,
+        289
+      ],
+      "tool" : "sticker-review repair-alpha (alpha ≥ 250 and 2 px interior → 255, other edge × 255/253)"
+    },
+    "review" : {
+      "alpha" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "decision" : "pending",
+      "lowContrastBackgrounds" : [
+
+      ],
+      "print" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "smallSize" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      }
+    },
+    "rights" : {
+      "notice" : "Generated with ChatGPT ImageGen on 2026-12-16 (brief revision 2). Rights and notice review pending.",
+      "review" : "pending"
+    },
+    "status" : "testData"
+  },
+  {
+    "asset" : "meetings.conference@business-studio@2",
+    "file" : {
+      "byteCount" : 158729,
+      "height" : 512,
+      "mediaType" : "image/png",
+      "path" : "business-studio/meetings/conference@2.png",
+      "sha256" : "cede7fae46fc3c3bdad6e5c2750f4fb307dd8e857cb70d5c2cc3cddd183555b5",
+      "width" : 512
+    },
+    "label" : {
+      "locale" : "en",
+      "review" : "pending",
+      "text" : "Conference"
+    },
+    "provenance" : {
+      "date" : "2026-12-21",
+      "derivedFrom" : "business-studio/meetings/conference.png",
+      "derivedFromSHA256" : "3a8260f28af9232ef281ee893d8c92fdbc728b36f14bd5658f7be93ed1e84fc4",
+      "manifest" : {
+        "commit" : "f37d13760d7980f4716add0dc89656b4e5244676",
+        "file" : "Design/Stickers/Production/R1/P01/manifest.json",
+        "gitBlob" : "a9b73de9b13584e3875ff634fdede8d8af6c731e",
+        "repository" : "ThorFuchs/Swift-Graphics-Design"
+      },
+      "sourceArtworkPx" : [
+        311,
+        369
+      ],
+      "tool" : "sticker-review repair-alpha (alpha ≥ 250 and 2 px interior → 255, other edge × 255/253)"
+    },
+    "review" : {
+      "alpha" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "decision" : "pending",
+      "lowContrastBackgrounds" : [
+
+      ],
+      "print" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "smallSize" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      }
+    },
+    "rights" : {
+      "notice" : "Generated with ChatGPT ImageGen on 2026-12-16 (brief revision 2). Rights and notice review pending.",
+      "review" : "pending"
+    },
+    "status" : "testData"
+  },
+  {
+    "asset" : "meetings.offsite@business-studio@2",
+    "file" : {
+      "byteCount" : 158493,
+      "height" : 512,
+      "mediaType" : "image/png",
+      "path" : "business-studio/meetings/offsite@2.png",
+      "sha256" : "625ea00fc7f971e29a9bcf689fbfc1dfb52994935f13be8dbc7d246c8b3cbda0",
+      "width" : 512
+    },
+    "label" : {
+      "locale" : "en",
+      "review" : "pending",
+      "text" : "Offsite"
+    },
+    "provenance" : {
+      "date" : "2026-12-21",
+      "derivedFrom" : "business-studio/meetings/offsite.png",
+      "derivedFromSHA256" : "0e328e62076ba2627f9b27005d8d38be6861757077a5197f586e68573f552427",
+      "manifest" : {
+        "commit" : "f37d13760d7980f4716add0dc89656b4e5244676",
+        "file" : "Design/Stickers/Production/R1/P01/manifest.json",
+        "gitBlob" : "a9b73de9b13584e3875ff634fdede8d8af6c731e",
+        "repository" : "ThorFuchs/Swift-Graphics-Design"
+      },
+      "sourceArtworkPx" : [
+        398,
+        306
+      ],
+      "tool" : "sticker-review repair-alpha (alpha ≥ 250 and 2 px interior → 255, other edge × 255/253)"
+    },
+    "review" : {
+      "alpha" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "decision" : "pending",
+      "lowContrastBackgrounds" : [
+
+      ],
+      "print" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "smallSize" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      }
+    },
+    "rights" : {
+      "notice" : "Generated with ChatGPT ImageGen on 2026-12-16 (brief revision 2). Rights and notice review pending.",
+      "review" : "pending"
+    },
+    "status" : "testData"
+  },
+  {
+    "asset" : "meetings.one-to-one@business-studio@2",
+    "file" : {
+      "byteCount" : 106268,
+      "height" : 512,
+      "mediaType" : "image/png",
+      "path" : "business-studio/meetings/one-to-one@2.png",
+      "sha256" : "869a1d1847b7b3c08084c17f5aa395180ea545d300e989d102311417d4595cd5",
+      "width" : 512
+    },
+    "label" : {
+      "locale" : "en",
+      "review" : "pending",
+      "text" : "One-to-one"
+    },
+    "provenance" : {
+      "date" : "2026-12-21",
+      "derivedFrom" : "business-studio/meetings/one-to-one.png",
+      "derivedFromSHA256" : "2fd3362a738257e30a53f5c231dae1171d52d39504e675927d627c9da1e958d9",
+      "manifest" : {
+        "commit" : "f37d13760d7980f4716add0dc89656b4e5244676",
+        "file" : "Design/Stickers/Production/R1/P01/manifest.json",
+        "gitBlob" : "a9b73de9b13584e3875ff634fdede8d8af6c731e",
+        "repository" : "ThorFuchs/Swift-Graphics-Design"
+      },
+      "sourceArtworkPx" : [
+        365,
+        209
+      ],
+      "tool" : "sticker-review repair-alpha (alpha ≥ 250 and 2 px interior → 255, other edge × 255/253)"
+    },
+    "review" : {
+      "alpha" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "decision" : "pending",
+      "lowContrastBackgrounds" : [
+
+      ],
+      "print" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "smallSize" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      }
+    },
+    "rights" : {
+      "notice" : "Generated with ChatGPT ImageGen on 2026-12-16 (brief revision 2). Rights and notice review pending.",
+      "review" : "pending"
+    },
+    "status" : "testData"
+  },
+  {
+    "asset" : "meetings.presentation@business-studio@2",
+    "file" : {
+      "byteCount" : 131220,
+      "height" : 512,
+      "mediaType" : "image/png",
+      "path" : "business-studio/meetings/presentation@2.png",
+      "sha256" : "2969ec14d8690f3b2ccef0343815e6a0540ba01f0fc7abdf2983ee3bd2d3c52b",
+      "width" : 512
+    },
+    "label" : {
+      "locale" : "en",
+      "review" : "pending",
+      "text" : "Presentation"
+    },
+    "provenance" : {
+      "date" : "2026-12-21",
+      "derivedFrom" : "business-studio/meetings/presentation.png",
+      "derivedFromSHA256" : "385a318bdefb6b82dfb51de50d66801aa0a241fd7b33870e5dfa8ceb6d95862e",
+      "manifest" : {
+        "commit" : "f37d13760d7980f4716add0dc89656b4e5244676",
+        "file" : "Design/Stickers/Production/R1/P01/manifest.json",
+        "gitBlob" : "a9b73de9b13584e3875ff634fdede8d8af6c731e",
+        "repository" : "ThorFuchs/Swift-Graphics-Design"
+      },
+      "sourceArtworkPx" : [
+        310,
+        355
+      ],
+      "tool" : "sticker-review repair-alpha (alpha ≥ 250 and 2 px interior → 255, other edge × 255/253)"
+    },
+    "review" : {
+      "alpha" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "decision" : "pending",
+      "lowContrastBackgrounds" : [
+
+      ],
+      "print" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "smallSize" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      }
+    },
+    "rights" : {
+      "notice" : "Generated with ChatGPT ImageGen on 2026-12-16 (brief revision 2). Rights and notice review pending.",
+      "review" : "pending"
+    },
+    "status" : "testData"
+  },
+  {
+    "asset" : "meetings.retrospective@business-studio@2",
+    "file" : {
+      "byteCount" : 174369,
+      "height" : 512,
+      "mediaType" : "image/png",
+      "path" : "business-studio/meetings/retrospective@2.png",
+      "sha256" : "7de155cb3655e50b89b118958d47206d73dbba5747e014f2765934a30aed0ab2",
+      "width" : 512
+    },
+    "label" : {
+      "locale" : "en",
+      "review" : "pending",
+      "text" : "Retrospective"
+    },
+    "provenance" : {
+      "date" : "2026-12-21",
+      "derivedFrom" : "business-studio/meetings/retrospective.png",
+      "derivedFromSHA256" : "35c577300c6fde1a4b1706133557c34749259922f8b8f485307c52ca1f4ee038",
+      "manifest" : {
+        "commit" : "f37d13760d7980f4716add0dc89656b4e5244676",
+        "file" : "Design/Stickers/Production/R1/P01/manifest.json",
+        "gitBlob" : "a9b73de9b13584e3875ff634fdede8d8af6c731e",
+        "repository" : "ThorFuchs/Swift-Graphics-Design"
+      },
+      "sourceArtworkPx" : [
+        364,
+        323
+      ],
+      "tool" : "sticker-review repair-alpha (alpha ≥ 250 and 2 px interior → 255, other edge × 255/253)"
+    },
+    "review" : {
+      "alpha" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "decision" : "pending",
+      "lowContrastBackgrounds" : [
+
+      ],
+      "print" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "smallSize" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      }
+    },
+    "rights" : {
+      "notice" : "Generated with ChatGPT ImageGen on 2026-12-16 (brief revision 2). Rights and notice review pending.",
+      "review" : "pending"
+    },
+    "status" : "testData"
+  },
+  {
+    "asset" : "meetings.stand-up@business-studio@2",
+    "file" : {
+      "byteCount" : 144515,
+      "height" : 512,
+      "mediaType" : "image/png",
+      "path" : "business-studio/meetings/stand-up@2.png",
+      "sha256" : "4df127524815e8c6ffc072e8f84f5e1b8f22d8f1c3c84bc00cafbbaf2ce5fb73",
+      "width" : 512
+    },
+    "label" : {
+      "locale" : "en",
+      "review" : "pending",
+      "text" : "Daily stand-up"
+    },
+    "provenance" : {
+      "date" : "2026-12-21",
+      "derivedFrom" : "business-studio/meetings/stand-up.png",
+      "derivedFromSHA256" : "121e059a2adf7869ad5fea3a370588223f88d165dd52dd5219cf410ff114d036",
+      "manifest" : {
+        "commit" : "f37d13760d7980f4716add0dc89656b4e5244676",
+        "file" : "Design/Stickers/Production/R1/P01/manifest.json",
+        "gitBlob" : "a9b73de9b13584e3875ff634fdede8d8af6c731e",
+        "repository" : "ThorFuchs/Swift-Graphics-Design"
+      },
+      "sourceArtworkPx" : [
+        370,
+        276
+      ],
+      "tool" : "sticker-review repair-alpha (alpha ≥ 250 and 2 px interior → 255, other edge × 255/253)"
+    },
+    "review" : {
+      "alpha" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "decision" : "pending",
+      "lowContrastBackgrounds" : [
+
+      ],
+      "print" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "smallSize" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      }
+    },
+    "rights" : {
+      "notice" : "Generated with ChatGPT ImageGen on 2026-12-16 (brief revision 2). Rights and notice review pending.",
+      "review" : "pending"
+    },
+    "status" : "testData"
+  },
+  {
+    "asset" : "meetings.team-sync@business-studio@2",
+    "file" : {
+      "byteCount" : 185856,
+      "height" : 512,
+      "mediaType" : "image/png",
+      "path" : "business-studio/meetings/team-sync@2.png",
+      "sha256" : "6e866dd379917a4bc0d181e1d592c28beb264232a0694289c4fe79bf3e4132e1",
+      "width" : 512
+    },
+    "label" : {
+      "locale" : "en",
+      "review" : "pending",
+      "text" : "Team sync"
+    },
+    "provenance" : {
+      "date" : "2026-12-21",
+      "derivedFrom" : "business-studio/meetings/team-sync.png",
+      "derivedFromSHA256" : "0c435f9d84847746248ae93fe55bb1297de15a5ee4b4a9b9fdccdf82b7d0c86f",
+      "manifest" : {
+        "commit" : "f37d13760d7980f4716add0dc89656b4e5244676",
+        "file" : "Design/Stickers/Production/R1/P01/manifest.json",
+        "gitBlob" : "a9b73de9b13584e3875ff634fdede8d8af6c731e",
+        "repository" : "ThorFuchs/Swift-Graphics-Design"
+      },
+      "sourceArtworkPx" : [
+        313,
+        308
+      ],
+      "tool" : "sticker-review repair-alpha (alpha ≥ 250 and 2 px interior → 255, other edge × 255/253)"
+    },
+    "review" : {
+      "alpha" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "decision" : "pending",
+      "lowContrastBackgrounds" : [
+
+      ],
+      "print" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "smallSize" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      }
+    },
+    "rights" : {
+      "notice" : "Generated with ChatGPT ImageGen on 2026-12-16 (brief revision 2). Rights and notice review pending.",
+      "review" : "pending"
+    },
+    "status" : "testData"
+  },
+  {
+    "asset" : "meetings.workshop@business-studio@2",
+    "file" : {
+      "byteCount" : 159614,
+      "height" : 512,
+      "mediaType" : "image/png",
+      "path" : "business-studio/meetings/workshop@2.png",
+      "sha256" : "25cd97560fc74085fa86764fab70e8713e7cb5073aa0bec153abef1095caf189",
+      "width" : 512
+    },
+    "label" : {
+      "locale" : "en",
+      "review" : "pending",
+      "text" : "Workshop"
+    },
+    "provenance" : {
+      "date" : "2026-12-21",
+      "derivedFrom" : "business-studio/meetings/workshop.png",
+      "derivedFromSHA256" : "e9444dd40b98bfe2316df0a3e9154d9297419d5e0f35a815564f989df4c530c2",
+      "manifest" : {
+        "commit" : "f37d13760d7980f4716add0dc89656b4e5244676",
+        "file" : "Design/Stickers/Production/R1/P01/manifest.json",
+        "gitBlob" : "a9b73de9b13584e3875ff634fdede8d8af6c731e",
+        "repository" : "ThorFuchs/Swift-Graphics-Design"
+      },
+      "sourceArtworkPx" : [
+        321,
+        353
+      ],
+      "tool" : "sticker-review repair-alpha (alpha ≥ 250 and 2 px interior → 255, other edge × 255/253)"
+    },
+    "review" : {
+      "alpha" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "decision" : "pending",
+      "lowContrastBackgrounds" : [
+
+      ],
+      "print" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      },
+      "smallSize" : {
+        "note" : "Not checked yet.",
+        "result" : "pending"
+      }
+    },
+    "rights" : {
+      "notice" : "Generated with ChatGPT ImageGen on 2026-12-16 (brief revision 2). Rights and notice review pending.",
+      "review" : "pending"
+    },
+    "status" : "testData"
+  }
+]

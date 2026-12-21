@@ -3,10 +3,13 @@
 //
 //   sticker-review pack --from <folder> --to <folder> [--id <pack>] [--revision <r>] [--catalog <file>]
 //   sticker-review check --pack <folder> [--testing] [--catalog <file>] [--evidence <file>]
+//   sticker-review repair-alpha --pack <folder> --to <folder> --records <file> [--date <yyyy-mm-dd>]
 //
 // `pack` copies the catalogue's variant files found below --from into a new pack folder and
 // refuses any file whose digest differs. `check` resolves every entry through StickerLibrary and
-// prints the alpha, print and small-size evidence. Nothing here admits a variant.
+// prints the alpha, print and small-size evidence. `repair-alpha` makes each body fully opaque,
+// writes the files as the next asset revision and records them as test data for the catalogue
+// import. Nothing here admits a variant.
 import Foundation
 import StickerCatalog
 import StickerMedia
@@ -95,6 +98,59 @@ case "check":
         encoder.outputFormatting = [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
         do { try encoder.encode(report).write(to: URL(fileURLWithPath: path)) } catch { fail("evidence: \(error)") }
     }
+
+case "repair-alpha":
+    guard let packPath = option("--pack"), let to = option("--to"), let recordsPath = option("--records") else {
+        fail("repair-alpha needs --pack, --to and --records")
+    }
+    let pack: OfflineStickerPack
+    do { pack = try OfflineStickerPack(directory: URL(fileURLWithPath: packPath)) } catch { fail("pack: \(error)") }
+    let library = StickerLibrary(catalog: catalog, admission: .testing, packs: [pack])
+    let date = option("--date") ?? ISO8601DateFormatter().string(from: Date()).prefix(10).description
+    var records: [StickerVariant] = []
+    for entry in pack.manifest.entries.sorted(by: { $0.asset < $1.asset }) {
+        guard let asset = library.resolve(entry.asset.selector).asset else { fail("\(entry.asset) does not resolve") }
+        let source = asset.variant
+        guard
+            let next = StickerAssetID(
+                motif: source.asset.motif, collection: source.asset.collection, revision: source.asset.revision + 1),
+            catalog.variant(next) == nil
+        else { fail("\(source.asset): next revision exists already") }
+        do {
+            let bitmap = try StickerPNGDecoder.decode(asset.data)
+            let (repaired, report) = StickerAlphaRepair.opaqueBody(bitmap)
+            let data = try StickerPNGEncoder.encode(
+                repaired, iccpChunkBody: StickerPNGEncoder.iccpChunkBody(in: asset.data))
+            let base = (source.file.path as NSString).deletingPathExtension
+            let path = "\(base)@\(next.revision).png"
+            let url = URL(fileURLWithPath: to).appendingPathComponent(path)
+            try FileManager.default.createDirectory(
+                at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
+            try data.write(to: url)
+            var record = source
+            record.asset = next
+            record.status = .testData
+            record.provenance = StickerProvenance(
+                tool:
+                    "sticker-review repair-alpha (alpha ≥ \(report.plateau - report.tolerance) and \(report.erosion) px interior → 255, other edge × 255/\(report.plateau))",
+                date: date, manifest: source.provenance.manifest, derivedFrom: source.file.path,
+                derivedFromSHA256: source.file.sha256, sourceArtworkPx: source.provenance.sourceArtworkPx
+            )
+            record.file = StickerFileRecord(
+                path: path, mediaType: "image/png", width: repaired.width, height: repaired.height,
+                byteCount: data.count,
+                sha256: StickerDigest.sha256Hex(data)
+            )
+            record.review = .pending
+            records.append(record)
+            print(
+                "\(next)  \(path)  plateau \(report.plateau), \(report.interiorPixels) interior, \(report.nearPlateauPixels) near plateau, \(report.edgePixels) scaled"
+            )
+        } catch { fail("\(entry.asset): \(error)") }
+    }
+    let encoder = JSONEncoder()
+    encoder.outputFormatting = [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
+    do { try encoder.encode(records).write(to: URL(fileURLWithPath: recordsPath)) } catch { fail("records: \(error)") }
 
 default:
     fail("unknown command \(command)")

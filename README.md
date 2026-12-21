@@ -13,17 +13,18 @@ consumer, for example [Swift-Temporal-Graphics](https://github.com/ThorFuchs/Swi
 | `StickerMedia` | Optional versioned packs (`sticker-pack.json`), digest and budget checks, static RGBA PNG structure, `StickerLibrary` resolver, export for Swift-Styles' `media-provider.json`. | reads packs |
 | `StickerReview` | PNG decoding through zlib, ICC profile reading, alpha, print and small-size contrast evidence. | review only |
 | `StickerSamples` | Sample artwork drawn by code, with clear rights, for tests and demos. | generated |
-| `sticker-review` | Builds a local pack from review material and prints its evidence. | local |
+| `sticker-review` | Builds a local pack from review material, prints its evidence and repairs translucent bodies. | local |
 
 ## Current catalogue
 
 The bundled catalogue (`swift-stickers` revision 1) holds the GD-R4 plan of 360 motifs in 30 packs
-and four collections, and the nine P01 *Executive Meetings* variants. Identities, labels, search
+and four collections, and the nine P01 *Executive Meetings* variants in two asset revisions:
+revision 1 from the design source and revision 2 with a fully opaque body. Identities, labels, search
 terms, digests and provenance come from
 [Swift-Graphics-Design at f37d137](https://github.com/ThorFuchs/Swift-Graphics-Design/blob/f37d13760d7980f4716add0dc89656b4e5244676/Design/Stickers/Production/R1/P01/manifest.json).
 `Tools/import_catalog.py` rebuilds it, and CI checks that it still matches that commit.
 
-**No variant is admitted.** All nine P01 variants are test data: rights, notice, labels and the
+**No variant is admitted.** All P01 variants are test data: rights, notice, labels and the
 artwork decision are pending, and the measured checks found open problems (see
 [Docs/Review.md](Docs/Review.md)). Search lists them as `inReview` and never offers them as usable.
 This repository contains no P01 image.
@@ -85,6 +86,7 @@ repository and check it:
 swift run sticker-review pack --from <Swift-Graphics-Design>/Design/Stickers/Production/R1/P01/assets \
     --to /tmp/p01-pack --id p01-executive-meetings
 swift run sticker-review check --pack /tmp/p01-pack --testing --evidence /tmp/evidence.json
+swift run sticker-review repair-alpha --pack /tmp/p01-pack --to /tmp/p01-r2 --records /tmp/p01-r2.json
 ```
 
 ## Requirements
