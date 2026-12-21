@@ -27,7 +27,8 @@ public struct StickerBackground: Hashable, Sendable {
 public struct StickerReviewThresholds: Hashable, Sendable {
     /// Minimum clear margin on every side, as a share of the shorter edge.
     public var minimumMarginShare = 0.04
-    /// Share of body pixels (alpha ≥ 128) that must be fully opaque.
+    /// Share of interior body pixels (alpha ≥ 128, at least 2 px inside the silhouette) that must
+    /// be fully opaque. The antialiased rim is excluded.
     public var minimumOpaqueBodyShare = 0.95
     /// Calendar sizes to measure; the first is the decisive one.
     public var sizes = [24, 32, 48]
@@ -101,6 +102,7 @@ public enum StickerImageReview {
         var maxX = -1
         var maxY = -1
         var highest = 0
+        let interior = StickerAlphaRepair.interiorMask(bitmap)
         var body = 0
         var opaque = 0
         for y in 0..<h {
@@ -112,7 +114,7 @@ public enum StickerImageReview {
                 maxX = max(maxX, x)
                 maxY = max(maxY, y)
                 highest = max(highest, a)
-                if a >= 128 {
+                if interior[y * w + x] {
                     body += 1
                     if a == 255 { opaque += 1 }
                 }
@@ -130,13 +132,13 @@ public enum StickerImageReview {
         if margin < requiredMargin { alphaProblems.append("clear margin \(margin) px is below \(requiredMargin) px") }
         if opaqueShare < thresholds.minimumOpaqueBodyShare {
             alphaProblems.append(
-                "clear margin \(margin) px, but the body is not opaque: \(percent(opaqueShare)) of body pixels have alpha 255, highest alpha \(highest)"
+                "clear margin \(margin) px, but the body is not opaque: \(percent(opaqueShare)) of interior body pixels have alpha 255, highest alpha \(highest)"
             )
         }
         let alpha = StickerCheck(
             result: alphaProblems.isEmpty ? .passed : .failed,
             note: alphaProblems.isEmpty
-                ? "Clear margin \(margin) px, transparent corners, \(percent(opaqueShare)) of the body opaque."
+                ? "Clear margin \(margin) px, transparent corners, \(percent(opaqueShare)) of the interior body opaque."
                 : alphaProblems.joined(separator: "; ") + "."
         )
 

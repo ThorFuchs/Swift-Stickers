@@ -182,3 +182,46 @@ import Testing
         return nil
     }
 }
+
+@Suite struct AlphaRepairTests {
+    /// A body at alpha 253 with a soft rim, like the P01 exports.
+    func translucent() -> StickerBitmap {
+        var canvas = Canvas(size: 64)
+        canvas.rect(x: 11, y: 11, w: 42, h: 42, rgb: [120, 90, 60], alpha: 120)
+        canvas.rect(x: 12, y: 12, w: 40, h: 40, rgb: [20, 40, 80], alpha: 251)
+        canvas.rect(x: 14, y: 14, w: 36, h: 36, rgb: [20, 40, 80], alpha: 253)
+        return StickerBitmap(width: 64, height: 64, rgba: canvas.rgba)
+    }
+
+    @Test func makesTheBodyOpaqueAndKeepsColoursAndRim() throws {
+        let source = translucent()
+        let (repaired, report) = StickerAlphaRepair.opaqueBody(source)
+        #expect(report.plateau == 253)
+        for index in 0..<(64 * 64) {
+            let before = source.rgba[index * 4 + 3]
+            let after = repaired.rgba[index * 4 + 3]
+            #expect(
+                Array(source.rgba[(index * 4)..<(index * 4 + 3)]) == Array(repaired.rgba[(index * 4)..<(index * 4 + 3)])
+            )
+            if before == 0 { #expect(after == 0) }
+            if before >= 250 { #expect(after == 255) }
+        }
+        // The rim at alpha 120 scales to 121 and stays translucent.
+        #expect(repaired.alpha(11, 30) == 121)
+        let evidence = StickerImageReview.evaluate(repaired, sourceArtworkPx: [400, 400])
+        #expect(evidence.alpha.result == .passed)
+        #expect(StickerImageReview.evaluate(source, sourceArtworkPx: [400, 400]).alpha.result == .failed)
+    }
+
+    @Test func encoderRoundTripsAndCarriesTheProfile() throws {
+        let (repaired, _) = StickerAlphaRepair.opaqueBody(translucent())
+        let plain = try StickerPNGEncoder.encode(repaired)
+        #expect(try StickerPNGDecoder.decode(plain) == repaired)
+        #expect(try StickerPNGStructure.inspect(plain).colorProfile == "sRGB")
+        // A synthetic iCCP chunk body is copied byte for byte.
+        let body: [UInt8] = Array("Test sRGB".utf8) + [0, 0] + [0x78, 0x9C, 0x03, 0x00, 0x00, 0x00, 0x00, 0x01]
+        let withProfile = try StickerPNGEncoder.encode(repaired, iccpChunkBody: body)
+        #expect(StickerPNGEncoder.iccpChunkBody(in: withProfile) == body)
+        #expect(try StickerPNGDecoder.decode(withProfile) == repaired)
+    }
+}
