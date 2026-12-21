@@ -36,8 +36,10 @@ jobs:
           git -C "$RUNNER_TEMP/design" remote add origin https://github.com/ThorFuchs/Swift-Graphics-Design
           git -C "$RUNNER_TEMP/design" fetch -q --depth 1 --filter=blob:none origin f37d13760d7980f4716add0dc89656b4e5244676
           python3 Tools/import_catalog.py --design "$RUNNER_TEMP/design" \
-            --commit f37d13760d7980f4716add0dc89656b4e5244676 --evidence Tools/p01-evidence.json
-          git diff --exit-code Sources/StickerCatalog/Resources/catalog.json
+            --commit f37d13760d7980f4716add0dc89656b4e5244676 --evidence Tools/p01-evidence.json \
+            --output "$RUNNER_TEMP/catalog.json"
+          # The checkout has no .git (git is installed after it), so compare the files directly.
+          cmp Sources/StickerCatalog/Resources/catalog.json "$RUNNER_TEMP/catalog.json"
 
   linux-minimum:
     name: Linux / Swift 6.0 (tools version)
