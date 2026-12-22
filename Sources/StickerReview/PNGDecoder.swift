@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 // Decodes static, non-interlaced 8-bit RGBA PNGs: the only kind a sticker pack may carry.
-import CZlib
+import CStickerReviewZlib
 import Foundation
 import StickerMedia
 
@@ -33,7 +33,8 @@ public enum StickerPNGDecoder {
     {
         let info: StickerPNGInfo
         do { info = try StickerPNGStructure.inspect(data) } catch { throw Failure.structure(error) }
-        guard info.width > 0, info.height > 0, info.width * info.height * 4 <= maximumDecodedBytes else {
+        // Divide instead of multiplying: a header may claim 2^32 × 2^32 pixels, which overflows Int.
+        guard info.width > 0, info.height > 0, info.width <= maximumDecodedBytes / 4 / info.height else {
             throw Failure.structure(.overBudget("decoded \(info.width)×\(info.height)"))
         }
         let compressed = idat(data)
@@ -74,7 +75,7 @@ public enum StickerPNGDecoder {
                 stream.avail_in = uInt(inBuffer.count)
                 stream.next_out = outBuffer.baseAddress
                 stream.avail_out = uInt(outBuffer.count)
-                status = CZlib.inflate(&stream, Z_FINISH)
+                status = CStickerReviewZlib.inflate(&stream, Z_FINISH)
                 return outBuffer.count - Int(stream.avail_out)
             }
         }
@@ -129,6 +130,7 @@ public enum StickerColorProfile {
             let length =
                 Int(bytes[offset]) << 24 | Int(bytes[offset + 1]) << 16 | Int(bytes[offset + 2]) << 8
                 | Int(bytes[offset + 3])
+            guard length <= bytes.count - offset - 12 else { return ("?", "malformed") }
             if bytes[(offset + 4)..<(offset + 8)].elementsEqual(Array("iCCP".utf8)) {
                 let body = Array(bytes[(offset + 8)..<(offset + 8 + length)])
                 guard let zero = body.firstIndex(of: 0), zero + 2 <= body.count else { return ("?", "malformed") }
@@ -155,8 +157,9 @@ public enum StickerColorProfile {
             Int(profile[at]) << 24 | Int(profile[at + 1]) << 16 | Int(profile[at + 2]) << 8 | Int(profile[at + 3])
         }
         let space = String(decoding: profile[16..<20], as: UTF8.self).trimmingCharacters(in: .whitespaces)
-        let count = be32(128)
-        for index in 0..<count where 132 + index * 12 + 12 <= profile.count {
+        // The tag count is untrusted: never look past the bytes that are there.
+        let count = min(be32(128), (profile.count - 132) / 12)
+        for index in 0..<count {
             let entry = 132 + index * 12
             guard profile[entry..<(entry + 4)].elementsEqual(Array("desc".utf8)) else { continue }
             let start = be32(entry + 4)

@@ -1,15 +1,16 @@
 // swift-tools-version: 6.1
 import PackageDescription
 
-// Isolated integration with Swift-Styles' DocumentMedia candidate (Swift-Styles PR #1). The core
-// Swift-Stickers package never depends on Swift-Styles; only this client does, at a fixed revision.
+// Isolated integration with Swift-Styles' DocumentMedia. The core Swift-Stickers package never depends
+// on Swift-Styles; only this client does. Swift-Styles has no tag yet, so the client pins the merged
+// main commit 0943f07 (Swift-Color 0.2.0). Replace it with a version range once a tag exists.
 let package = Package(
     name: "DocumentMediaClient",
     platforms: [.macOS(.v15)],
     dependencies: [
         .package(name: "Swift-Stickers", path: "../.."),
         .package(
-            url: "https://github.com/ThorFuchs/Swift-Styles.git", revision: "44bff36ce5a94d65b93cd2ccc84f9ced8907da44"),
+            url: "https://github.com/ThorFuchs/Swift-Styles.git", revision: "0943f077de7a445ade621cc8d240355e854bcd0a"),
     ],
     targets: [
         .executableTarget(

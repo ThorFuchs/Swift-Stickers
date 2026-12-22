@@ -1,13 +1,13 @@
 {
-  "originHash" : "881da2c9edb8f9963545101006b21747b2903b8ec5f5b9c6b947b689081d6727",
+  "originHash" : "e3d8ae748659df85188020e5a1aca8e3a6248720139ae54073d2b47532ec6473",
   "pins" : [
     {
       "identity" : "swift-color",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ThorFuchs/Swift-Color.git",
       "state" : {
-        "revision" : "ecd39842dc2a859a720fcafe2ed3c910b4c0d585",
-        "version" : "0.1.1"
+        "revision" : "e2a41ddb06c46e7d96a5ddfcf3b45c03d72781ef",
+        "version" : "0.2.0"
       }
     },
     {
@@ -15,7 +15,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ThorFuchs/Swift-Styles.git",
       "state" : {
-        "revision" : "44bff36ce5a94d65b93cd2ccc84f9ced8907da44"
+        "revision" : "0943f077de7a445ade621cc8d240355e854bcd0a"
       }
     }
   ],

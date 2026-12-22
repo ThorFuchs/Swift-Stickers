@@ -33,6 +33,18 @@ import Testing
         #expect(catalog.sources.allSatisfy { $0.gitBlob?.count == 40 })
     }
 
+    /// Motif, pack and collection IDs are stored in documents. This list may grow, but an ID never
+    /// disappears or moves to another pack.
+    @Test func thePlanKeepsEveryMotifInItsPack() {
+        #expect(Set(catalog.motifs.map(\.id)).count == 360)
+        #expect(catalog.packs.allSatisfy { $0.motifs.count == 12 })
+        #expect(catalog.packs.flatMap(\.motifs).sorted() == catalog.motifs.map(\.id).sorted())
+        #expect(catalog.domains.flatMap(\.packs).sorted() == catalog.packs.map(\.id).sorted())
+        let known = Set(catalog.collections.map(\.id))
+        #expect(catalog.motifs.allSatisfy { known.contains($0.defaultCollection) })
+        #expect(Set(catalog.variants.map(\.asset.motif)).count == 9)
+    }
+
     @Test func everyP01VariantIsTestDataAndNeverUsable() {
         for variant in catalog.variants {
             #expect(variant.status == .testData)

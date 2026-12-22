@@ -51,6 +51,55 @@ import Testing
         }
     }
 
+    /// Every truncation and every flipped byte is an error, never a trap or a picture.
+    @Test func everyDamagedFileIsRefused() throws {
+        var canvas = Canvas(size: 8)
+        canvas.rect(x: 1, y: 1, w: 4, h: 4, rgb: [200, 0, 40], alpha: 90)
+        let good = try StickerPNGEncoder.encode(StickerBitmap(width: 8, height: 8, rgba: canvas.rgba))
+        #expect(try StickerPNGDecoder.decode(good).rgba == canvas.rgba)
+        for count in 0..<good.count {
+            #expect(throws: StickerPNGDecoder.Failure.self, "first \(count) bytes") {
+                try StickerPNGDecoder.decode(Data(good.prefix(count)))
+            }
+        }
+        for index in good.indices {
+            var damaged = good
+            damaged[index] ^= 0x55
+            #expect(throws: StickerPNGDecoder.Failure.self, "byte \(index)") {
+                try StickerPNGDecoder.decode(damaged)
+            }
+        }
+    }
+
+    /// A valid chunk can still claim 2^32 − 1 pixels per side; the budget check must not overflow.
+    @Test func hugeDimensionsAreOverBudget() {
+        var header = [UInt8](repeating: 0xFF, count: 8)
+        header += [8, 6, 0, 0, 0]
+        var bytes: [UInt8] = [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]
+        bytes += PNGWriter.chunk("IHDR", header) + PNGWriter.chunk("IDAT", [0]) + PNGWriter.chunk("IEND", [])
+        do {
+            _ = try StickerPNGDecoder.decode(Data(bytes))
+            Issue.record("expected overBudget")
+        } catch StickerPNGDecoder.Failure.structure(.overBudget) {
+        } catch {
+            Issue.record("unexpected \(error)")
+        }
+    }
+
+    @Test func damagedProfilesAreReportedWithoutReadingPastTheEnd() throws {
+        // The chunk claims more bytes than the file has.
+        var bytes: [UInt8] = [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A]
+        bytes += [0x00, 0x00, 0xFF, 0xFF] + Array("iCCP".utf8) + [1, 2, 3, 4, 5, 6]
+        #expect(try StickerColorProfile.embedded(in: Data(bytes))?.description == "malformed")
+        #expect(StickerPNGEncoder.iccpChunkBody(in: Data(bytes)) == nil)
+        // A profile that claims 2^32 − 1 tags but holds none.
+        var profile = [UInt8](repeating: 0, count: 132)
+        profile.replaceSubrange(16..<20, with: Array("RGB ".utf8))
+        profile.replaceSubrange(128..<132, with: [0xFF, 0xFF, 0xFF, 0xFF])
+        #expect(StickerColorProfile.describe(profile).colorSpace == "RGB")
+        #expect(StickerColorProfile.describe(profile).description.isEmpty)
+    }
+
     @Test func samplesHaveNoEmbeddedProfile() throws {
         #expect(try StickerColorProfile.embedded(in: StickerSamples.teamSyncPNG()) == nil)
     }
