@@ -67,15 +67,42 @@ Use it only in an explicit test provider.
   generated sample pack. With `--pack <folder> --selector <motif>` it checks a local pack against
   the bundled catalogue under the testing policy. It also checks unknown motif, collection and
   revision, and saves the selection to a document file, reopens it and verifies the same digest.
-- `Clients/DocumentMediaClient` is the only place that depends on Swift-Styles (its DocumentMedia
-  candidate at a fixed revision). It writes `media-provider.json` for an installed pack, resolves a
-  `MediaReference` through `OfflineMediaProvider`, switches the document theme and reopens it.
+- `Clients/DocumentMediaClient` is the only place that depends on Swift-Styles (main at
+  [`0943f07`](https://github.com/ThorFuchs/Swift-Styles/commit/0943f077de7a445ade621cc8d240355e854bcd0a),
+  Swift-Color 0.2.0). It writes `media-provider.json` for an installed pack and pins a
+  `MediaReference` to the file's digest. It then changes the theme without a file read, reopens the
+  document in a second process, and checks a missing provider, a missing and a changed file, a
+  reinstalled pack and an unapproved variant.
+- `Clients/ZlibNeighbor` links Swift-Stickers next to a package with its own `CZlib` target.
 
 ```sh
 swift run --package-path Clients/ModelClient
 swift run --package-path Clients/OfflineTestClient
 swift run --package-path Clients/DocumentMediaClient
+swift run --package-path Clients/ZlibNeighbor catalog-host
+swift run --package-path Clients/ZlibNeighbor review-host
 ```
+
+## Using the catalogue alone
+
+A host that only needs identities and search links one product. There is no release yet, so pin a
+commit; see [Docs/Release.md](Docs/Release.md) for what a tag still needs.
+
+```swift
+.package(url: "https://github.com/ThorFuchs/Swift-Stickers.git", revision: "<commit>")
+// target: .product(name: "StickerCatalog", package: "Swift-Stickers")
+```
+
+```swift
+import StickerCatalog
+
+let catalog = try StickerCatalogModel.bundled()
+let hit = catalog.search("team sync").first     // hit.availability == .inReview
+catalog.search("", onlyUsable: true)             // [] : an empty offer is the correct state today
+```
+
+Media are an optional installation: without a pack every selector still resolves to a named reason,
+and the stored selector or `StickerUsageRecord` stays as it is until a pack arrives.
 
 ## Review material stays local
 

@@ -175,7 +175,7 @@ public struct StickerLibrary: Sendable {
             )
             return .failure(.rejectedBytes(variant.asset, pack: name, issue))
         }
-        guard png.width * png.height * 4 <= budget.maximumDecodedBytes else {
+        guard png.height > 0, png.width <= budget.maximumDecodedBytes / 4 / png.height else {
             return .failure(
                 .rejectedBytes(variant.asset, pack: name, .overBudget("decoded \(png.width)×\(png.height)")))
         }

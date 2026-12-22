@@ -72,10 +72,19 @@ under the library's policy are listed, so a production export of the current cat
 | `MediaReference.id` | Motif ID, such as `meetings.team-sync` |
 | `MediaReference.variant` | `collection@revision`, such as `business-studio@1` |
 | `MediaReference.revision` | Pack revision (`StickerPackManifest.revision`) |
-| `MediaVariant.file`, `sha256`, `mediaType` | Variant file record |
+| `MediaReference.catalogRevision` | `catalogID@revision`, such as `swift-stickers@1` |
+| `MediaReference.sha256` | Digest of the chosen file, stored by `MediaRegistry.select` |
+| `MediaVariant.file`, `sha256`, `mediaType`, `width`, `height`, `bytes` | Variant file record |
 | `MediaItem.license`, `provenance` | Variant rights and provenance |
+| `MediaItem.status` | `admitted`; `testOnly` as soon as one listed variant is test data |
+| `MediaItem.keywords`, `accessibilityLabel` | Motif search terms, variant label |
+
+`MediaItem.collection` and `version` stay unset. They hold one value for the whole motif, while a
+motif can have several collections and revisions; the variant name carries both.
 
 The provider revision changes with every pack release; the asset revision and digest identify the
 artwork. A document therefore stores the `MediaReference` and the `StickerUsageRecord` side by side.
-`Clients/DocumentMediaClient` shows the round trip, including a theme change and a missing provider.
+`Clients/DocumentMediaClient` shows the round trip: a theme change without a file read, a restart in a
+second process, a missing provider, a missing or changed file, a reinstalled pack and a refused
+unapproved variant.
 Swift-Styles stays out of the core package.

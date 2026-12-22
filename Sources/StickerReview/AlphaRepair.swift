@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 // Makes a translucent sticker body fully opaque without touching colours or the antialiased
 // silhouette, and writes the result as a PNG through zlib.
-import CZlib
+import CStickerReviewZlib
 import Foundation
 import StickerMedia
 
@@ -158,6 +158,7 @@ public enum StickerPNGEncoder {
             let length =
                 Int(bytes[offset]) << 24 | Int(bytes[offset + 1]) << 16 | Int(bytes[offset + 2]) << 8
                 | Int(bytes[offset + 3])
+            guard length <= bytes.count - offset - 12 else { return nil }
             if bytes[(offset + 4)..<(offset + 8)].elementsEqual(Array("iCCP".utf8)) {
                 return Array(bytes[(offset + 8)..<(offset + 8 + length)])
             }

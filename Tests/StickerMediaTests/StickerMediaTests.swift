@@ -151,6 +151,44 @@ import Testing
     }
 }
 
+@Suite struct AdmissionTests {
+    /// Installed files never stand in for a review: every P01 record is given matching bytes, and
+    /// production still refuses all 18.
+    @Test func productionRefusesEveryUnapprovedVariantWithItsFileInstalled() throws {
+        var catalog = try StickerCatalogModel.bundled()
+        let data = StickerSamples.teamSyncPNG()
+        var files: [String: Data] = [:]
+        var entries: [StickerPackEntry] = []
+        for index in catalog.variants.indices {
+            catalog.variants[index].file.sha256 = StickerDigest.sha256Hex(data)
+            catalog.variants[index].file.byteCount = data.count
+            catalog.variants[index].file.width = StickerSamples.size
+            catalog.variants[index].file.height = StickerSamples.size
+            let variant = catalog.variants[index]
+            files[variant.file.path] = data
+            entries.append(
+                StickerPackEntry(
+                    asset: variant.asset, path: variant.file.path, sha256: variant.file.sha256, byteCount: data.count))
+        }
+        let pack = InMemoryStickerPack(
+            manifest: StickerPackManifest(
+                pack: "p01", revision: "1", catalogID: catalog.catalogID, catalogRevision: catalog.revision,
+                entries: entries), files: files)
+        let production = StickerLibrary(catalog: catalog, packs: [pack])
+        let testing = StickerLibrary(catalog: catalog, admission: .testing, packs: [pack])
+        #expect(catalog.variants.count == 18)
+        for variant in catalog.variants {
+            guard case .failure(.catalog(.notAdmitted)) = production.resolve(variant.asset.selector).outcome else {
+                Issue.record("\(variant.asset) resolved in production")
+                continue
+            }
+            #expect(testing.resolve(variant.asset.selector).asset?.usage.isTestData == true)
+        }
+        let manifest = String(decoding: try production.mediaProviderManifest(pack: "p01"), as: UTF8.self)
+        #expect(!manifest.contains("meetings."))
+    }
+}
+
 @Suite struct OfflinePackTests {
     func temporaryDirectory() throws -> URL {
         let url = FileManager.default.temporaryDirectory.appendingPathComponent("stickers-\(UUID().uuidString)")
@@ -266,6 +304,13 @@ import Testing
         let all = try #require(
             try JSONSerialization.jsonObject(with: testing.mediaProviderManifest(pack: "samples")) as? [String: Any])
         #expect((all["items"] as? [[String: Any]])?.count == 2)
+        // A reader takes a missing status for `admitted`, so test data must name its own.
+        let statuses = try #require(all["items"] as? [[String: Any]]).map { $0["status"] as? String }
+        #expect(statuses == ["testOnly", "admitted"])
+        #expect(items.first?["status"] as? String == "admitted")
+        #expect(json["catalogRevision"] as? String == "swift-stickers-samples@1")
+        #expect(variants.first?["bytes"] as? Int == StickerSamples.teamSyncPNG().count)
+        #expect(variants.first?["width"] as? Int == StickerSamples.size)
         #expect(throws: StickerExportFailure.unknownPack("none")) { try production.mediaProviderManifest(pack: "none") }
     }
 }

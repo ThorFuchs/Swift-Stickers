@@ -30,6 +30,14 @@ jobs:
         run: swift run --package-path Clients/OfflineTestClient
       - name: DocumentMedia integration client (Swift-Styles at a fixed revision)
         run: swift run --package-path Clients/DocumentMediaClient
+      - name: Host with another package's CZlib target
+        run: |
+          swift run --package-path Clients/ZlibNeighbor catalog-host
+          swift run --package-path Clients/ZlibNeighbor review-host
+      - name: Host with ZIPDeflate and ProjectArchive (merged main commits)
+        run: >-
+          Scripts/check-archive-host.sh 453ea39f1ce49b4f8d0ea9e8a085e52c5116b001
+          91af967115606fdc369b9fd2fe97dbdec560ac0e
       - name: Catalogue matches its pinned design source
         run: |
           git init -q "$RUNNER_TEMP/design"
@@ -53,6 +61,10 @@ jobs:
           persist-credentials: false
       - run: apt-get update && apt-get install -y --no-install-recommends zlib1g-dev
       - run: swift test
+      - name: Host with another package's CZlib target
+        run: |
+          swift run --package-path Clients/ZlibNeighbor catalog-host
+          swift run --package-path Clients/ZlibNeighbor review-host
 
   macos:
     name: macOS / Xcode 27.2
@@ -71,6 +83,14 @@ jobs:
         run: swift run --package-path Clients/OfflineTestClient
       - name: DocumentMedia integration client (Swift-Styles at a fixed revision)
         run: swift run --package-path Clients/DocumentMediaClient
+      - name: Host with another package's CZlib target
+        run: |
+          swift run --package-path Clients/ZlibNeighbor catalog-host
+          swift run --package-path Clients/ZlibNeighbor review-host
+      - name: Host with ZIPDeflate and ProjectArchive (merged main commits)
+        run: >-
+          Scripts/check-archive-host.sh 453ea39f1ce49b4f8d0ea9e8a085e52c5116b001
+          91af967115606fdc369b9fd2fe97dbdec560ac0e
       - name: Build for iOS
         run: |
           xcodebuild build -scheme Swift-Stickers-Package -destination 'generic/platform=iOS' \

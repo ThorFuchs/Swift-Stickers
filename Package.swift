@@ -21,9 +21,11 @@ let package = Package(
     targets: [
         .target(name: "StickerCatalog", resources: [.copy("Resources/catalog.json")]),
         .target(name: "StickerMedia", dependencies: ["StickerCatalog"]),
-        // zlib ships with every Apple platform and Linux distribution.
-        .systemLibrary(name: "CZlib", providers: [.apt(["zlib1g-dev"]), .yum(["zlib-devel"])]),
-        .target(name: "StickerReview", dependencies: ["StickerCatalog", "StickerMedia", "CZlib"]),
+        // The system zlib, which ships with every Apple platform and Linux distribution. Target names
+        // must be unique across a whole package graph, also for products a host does not use, so the
+        // bridge carries this package's name. Clients/ZlibNeighbor guards it.
+        .systemLibrary(name: "CStickerReviewZlib", providers: [.apt(["zlib1g-dev"]), .yum(["zlib-devel"])]),
+        .target(name: "StickerReview", dependencies: ["StickerCatalog", "StickerMedia", "CStickerReviewZlib"]),
         .target(name: "StickerSamples", dependencies: ["StickerCatalog", "StickerMedia"]),
         .executableTarget(name: "sticker-review", dependencies: ["StickerCatalog", "StickerMedia", "StickerReview"]),
         .testTarget(name: "StickerCatalogTests", dependencies: ["StickerCatalog"]),
