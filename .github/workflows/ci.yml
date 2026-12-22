@@ -28,7 +28,7 @@ jobs:
         run: swift run --package-path Clients/ModelClient
       - name: Offline test client (sample pack)
         run: swift run --package-path Clients/OfflineTestClient
-      - name: DocumentMedia integration client (Swift-Styles at a fixed revision)
+      - name: DocumentMedia integration client (Swift-Styles 0.1.x)
         run: swift run --package-path Clients/DocumentMediaClient
       - name: Host with another package's CZlib target
         run: |
@@ -81,7 +81,7 @@ jobs:
         run: swift run --package-path Clients/ModelClient
       - name: Offline test client (sample pack)
         run: swift run --package-path Clients/OfflineTestClient
-      - name: DocumentMedia integration client (Swift-Styles at a fixed revision)
+      - name: DocumentMedia integration client (Swift-Styles 0.1.x)
         run: swift run --package-path Clients/DocumentMediaClient
       - name: Host with another package's CZlib target
         run: |
