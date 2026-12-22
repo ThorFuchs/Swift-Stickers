@@ -67,8 +67,7 @@ Use it only in an explicit test provider.
   generated sample pack. With `--pack <folder> --selector <motif>` it checks a local pack against
   the bundled catalogue under the testing policy. It also checks unknown motif, collection and
   revision, and saves the selection to a document file, reopens it and verifies the same digest.
-- `Clients/DocumentMediaClient` is the only place that depends on Swift-Styles (main at
-  [`0943f07`](https://github.com/ThorFuchs/Swift-Styles/commit/0943f077de7a445ade621cc8d240355e854bcd0a),
+- `Clients/DocumentMediaClient` is the only place that depends on Swift-Styles ([0.1.x](https://github.com/ThorFuchs/Swift-Styles/tree/0.1.0),
   Swift-Color 0.2.0). It writes `media-provider.json` for an installed pack and pins a
   `MediaReference` to the file's digest. It then changes the theme without a file read, reopens the
   document in a second process, and checks a missing provider, a missing and a changed file, a

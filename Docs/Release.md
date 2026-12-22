@@ -18,7 +18,7 @@ catalogue of `StickerSamples`, for tests.
 
 | With | Commit | Result |
 | --- | --- | --- |
-| Swift-Styles DocumentMedia | `0943f07` (main, successor of `1607c11`), Swift-Color 0.2.0 | `Clients/DocumentMediaClient` |
+| Swift-Styles DocumentMedia | 0.1.0 (`0943f07`), Swift-Color 0.2.0 | `Clients/DocumentMediaClient` |
 | Another package with a `CZlib` target | fixture in `Clients/ZlibNeighbor` | builds and runs |
 | Swift-ZIP before its own rename | `2a82ad0` | `Scripts/check-archive-host.sh` |
 | Swift-ZIP candidate with `CZIPDeflateZlib` (Swift-ZIP #6) | `eb2a298` | `Scripts/check-archive-host.sh` |
@@ -27,7 +27,4 @@ catalogue of `StickerSamples`, for tests.
 
 ## Before a tag
 
-- Swift-Styles has no tag. When it has one, `Clients/DocumentMediaClient` moves from the commit to a
-  version range and its `Package.resolved` is refreshed. The products do not depend on Swift-Styles,
-  so this blocks the adapter's qualification, not `StickerCatalog`.
 - Repeat `Scripts/check-archive-host.sh` once Swift-DocumentKit itself requires the repaired Swift-ZIP.
