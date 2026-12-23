@@ -1,12 +1,11 @@
 #!/bin/sh
 # SPDX-License-Identifier: Apache-2.0
 # Builds and runs a fresh host outside this checkout that links StickerCatalog, ZIPDeflate (Swift-ZIP)
-# and, when a Swift-DocumentKit commit is given, ProjectArchive. One graph holds one Swift-ZIP
-# revision, so if Swift-DocumentKit pins another one, a disposable copy of it is pointed at the given
-# commit and the output says so. That shows the sources fit, not that Swift-DocumentKit ships it.
-# Usage: Scripts/check-archive-host.sh <Swift-ZIP commit> [<Swift-DocumentKit commit>]
+# and, when a Swift-DocumentKit commit is given, ProjectArchive. Both packages are used as published,
+# so Swift-DocumentKit's own Swift-ZIP requirement has to accept the given Swift-ZIP.
+# Usage: Scripts/check-archive-host.sh <Swift-ZIP version or commit> [<Swift-DocumentKit commit>]
 set -eu
-zip=${1:?Swift-ZIP commit}
+zip=${1:?Swift-ZIP version or commit}
 kit=${2:-}
 stickers=$(cd "$(dirname "$0")/.." && pwd)
 work=$(mktemp -d)
@@ -14,21 +13,14 @@ trap 'rm -rf "$work"' EXIT
 mkdir -p "$work/Sources/Host"
 # SwiftPM names a path dependency after its folder, whatever the checkout is called.
 ln -s "$stickers" "$work/Swift-Stickers"
+case $zip in
+    *.*.*) zip_requirement="exact: \"$zip\"" ;;
+    *) zip_requirement="revision: \"$zip\"" ;;
+esac
 kit_package=""
 kit_product=""
 if [ -n "$kit" ]; then
-    git init -q "$work/Swift-DocumentKit"
-    git -C "$work/Swift-DocumentKit" fetch -q --depth 1 https://github.com/ThorFuchs/Swift-DocumentKit.git "$kit"
-    git -C "$work/Swift-DocumentKit" checkout -q FETCH_HEAD
-    if ! grep -q "$zip" "$work/Swift-DocumentKit/Package.swift"; then
-        sed -E "s/revision: \"[0-9a-f]{40}\"/revision: \"$zip\"/" "$work/Swift-DocumentKit/Package.swift" \
-            > "$work/manifest"
-        mv "$work/manifest" "$work/Swift-DocumentKit/Package.swift"
-        rm -f "$work/Swift-DocumentKit/Package.resolved"
-        grep -q "$zip" "$work/Swift-DocumentKit/Package.swift" || { echo "no Swift-ZIP commit to replace" >&2; exit 1; }
-        echo "Swift-DocumentKit pins another Swift-ZIP commit: using a copy that points at $zip"
-    fi
-    kit_package='.package(path: "Swift-DocumentKit"),'
+    kit_package=".package(url: \"https://github.com/ThorFuchs/Swift-DocumentKit.git\", revision: \"$kit\"),"
     kit_product='.product(name: "ProjectArchive", package: "Swift-DocumentKit"),'
 fi
 cat > "$work/Package.swift" <<EOF
@@ -39,7 +31,7 @@ let package = Package(
     platforms: [.macOS(.v15)],
     dependencies: [
         .package(path: "Swift-Stickers"),
-        .package(url: "https://github.com/ThorFuchs/Swift-ZIP.git", revision: "$zip"),
+        .package(url: "https://github.com/ThorFuchs/Swift-ZIP.git", $zip_requirement),
         $kit_package
     ],
     targets: [

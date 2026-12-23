@@ -34,10 +34,8 @@ jobs:
         run: |
           swift run --package-path Clients/ZlibNeighbor catalog-host
           swift run --package-path Clients/ZlibNeighbor review-host
-      - name: Host with ZIPDeflate and ProjectArchive (merged main commits)
-        run: >-
-          Scripts/check-archive-host.sh 453ea39f1ce49b4f8d0ea9e8a085e52c5116b001
-          91af967115606fdc369b9fd2fe97dbdec560ac0e
+      - name: Host with ZIPDeflate and ProjectArchive (Swift-ZIP 0.1.0)
+        run: Scripts/check-archive-host.sh 0.1.0 a09ae27b6ee2fdf6079ed7770bc1fbf6c9bdb32c
       - name: Catalogue matches its pinned design source
         run: |
           git init -q "$RUNNER_TEMP/design"
@@ -87,10 +85,8 @@ jobs:
         run: |
           swift run --package-path Clients/ZlibNeighbor catalog-host
           swift run --package-path Clients/ZlibNeighbor review-host
-      - name: Host with ZIPDeflate and ProjectArchive (merged main commits)
-        run: >-
-          Scripts/check-archive-host.sh 453ea39f1ce49b4f8d0ea9e8a085e52c5116b001
-          91af967115606fdc369b9fd2fe97dbdec560ac0e
+      - name: Host with ZIPDeflate and ProjectArchive (Swift-ZIP 0.1.0)
+        run: Scripts/check-archive-host.sh 0.1.0 a09ae27b6ee2fdf6079ed7770bc1fbf6c9bdb32c
       - name: Build for iOS
         run: |
           xcodebuild build -scheme Swift-Stickers-Package -destination 'generic/platform=iOS' \
