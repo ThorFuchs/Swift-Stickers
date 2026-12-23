@@ -84,11 +84,11 @@ swift run --package-path Clients/ZlibNeighbor review-host
 
 ## Using the catalogue alone
 
-A host that only needs identities and search links one product. There is no release yet, so pin a
-commit; see [Docs/Release.md](Docs/Release.md) for what a tag still needs.
+A host that only needs identities and search links one product. The release approves the
+package, not any artwork; see [Docs/Release.md](Docs/Release.md).
 
 ```swift
-.package(url: "https://github.com/ThorFuchs/Swift-Stickers.git", revision: "<commit>")
+.package(url: "https://github.com/ThorFuchs/Swift-Stickers.git", .upToNextMinor(from: "0.1.0"))
 // target: .product(name: "StickerCatalog", package: "Swift-Stickers")
 ```
 
