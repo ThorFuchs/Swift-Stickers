@@ -14,6 +14,9 @@ offered as usable, and hosts keep their stored selectors. The repository ships n
 only admitted artwork anywhere is one generated picture in the separate `swift-stickers-samples`
 catalogue of `StickerSamples`, for tests.
 
+The delivery index follows the same decision: it lists admitted variants only, see
+[Delivery.md](Delivery.md).
+
 ## Tested combinations
 
 | With | Version or commit | Checked by |

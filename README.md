@@ -67,17 +67,20 @@ Use it only in an explicit test provider.
   generated sample pack. With `--pack <folder> --selector <motif>` it checks a local pack against
   the bundled catalogue under the testing policy. It also checks unknown motif, collection and
   revision, and saves the selection to a document file, reopens it and verifies the same digest.
-- `Clients/DocumentMediaClient` is the only place that depends on Swift-Styles ([0.1.x](https://github.com/ThorFuchs/Swift-Styles/tree/0.1.0),
+- `Clients/DocumentMediaClient` is the integration with Swift-Styles' `DocumentMedia` ([0.1.x](https://github.com/ThorFuchs/Swift-Styles/tree/0.1.0),
   Swift-Color 0.2.0). It writes `media-provider.json` for an installed pack and pins a
   `MediaReference` to the file's digest. It then changes the theme without a file read, reopens the
   document in a second process, and checks a missing provider, a missing and a changed file, a
   reinstalled pack and an unapproved variant.
+- `Clients/ResourceDeliveryClient` installs a pack on request with Swift-Styles' `ResourceDelivery`,
+  run by `Scripts/check-delivery.sh`. See [Docs/Delivery.md](Docs/Delivery.md).
 - `Clients/ZlibNeighbor` links Swift-Stickers next to a package with its own `CZlib` target.
 
 ```sh
 swift run --package-path Clients/ModelClient
 swift run --package-path Clients/OfflineTestClient
 swift run --package-path Clients/DocumentMediaClient
+Scripts/check-delivery.sh
 swift run --package-path Clients/ZlibNeighbor catalog-host
 swift run --package-path Clients/ZlibNeighbor review-host
 ```

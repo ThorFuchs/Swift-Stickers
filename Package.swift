@@ -19,7 +19,10 @@ let package = Package(
         .executable(name: "sticker-review", targets: ["sticker-review"]),
     ],
     targets: [
-        .target(name: "StickerCatalog", resources: [.copy("Resources/catalog.json")]),
+        .target(
+            name: "StickerCatalog",
+            resources: [.copy("Resources/catalog.json"), .copy("Resources/delivery-index.json")]
+        ),
         .target(name: "StickerMedia", dependencies: ["StickerCatalog"]),
         // The system zlib, which ships with every Apple platform and Linux distribution. Target names
         // must be unique across a whole package graph, also for products a host does not use, so the

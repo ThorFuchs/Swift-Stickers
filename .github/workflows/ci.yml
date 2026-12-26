@@ -30,6 +30,8 @@ jobs:
         run: swift run --package-path Clients/OfflineTestClient
       - name: DocumentMedia integration client (Swift-Styles 0.1.x)
         run: swift run --package-path Clients/DocumentMediaClient
+      - name: Delivery index and loading a pack (sample pack)
+        run: Scripts/check-delivery.sh
       - name: Host with another package's CZlib target
         run: |
           swift run --package-path Clients/ZlibNeighbor catalog-host
@@ -81,6 +83,8 @@ jobs:
         run: swift run --package-path Clients/OfflineTestClient
       - name: DocumentMedia integration client (Swift-Styles 0.1.x)
         run: swift run --package-path Clients/DocumentMediaClient
+      - name: Delivery index and loading a pack (sample pack)
+        run: Scripts/check-delivery.sh
       - name: Host with another package's CZlib target
         run: |
           swift run --package-path Clients/ZlibNeighbor catalog-host
