@@ -1,0 +1,5165 @@
+{
+  "schemaVersion": 1,
+  "catalogID": "graphics-design-stickers",
+  "revision": 1,
+  "status": "motif-plan-only",
+  "description": "Original curated semantic sticker motif library. All motifs are planned; no artwork has been generated or admitted.",
+  "domains": [
+    {
+      "id": "business",
+      "label": "Business & Leadership",
+      "packIDs": [
+        "meetings",
+        "strategy",
+        "delivery",
+        "finance",
+        "customers"
+      ]
+    },
+    {
+      "id": "workcraft",
+      "label": "Knowledge & Craft",
+      "packIDs": [
+        "productivity",
+        "learning",
+        "research",
+        "engineering",
+        "creative"
+      ]
+    },
+    {
+      "id": "everyday",
+      "label": "Everyday Life",
+      "packIDs": [
+        "home",
+        "errands",
+        "food",
+        "people",
+        "care"
+      ]
+    },
+    {
+      "id": "activities",
+      "label": "Activities & Mobility",
+      "packIDs": [
+        "travel",
+        "outdoors",
+        "fitness",
+        "leisure",
+        "rest"
+      ]
+    },
+    {
+      "id": "seasons",
+      "label": "Seasons & Festivities",
+      "packIDs": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter",
+        "festivities"
+      ]
+    },
+    {
+      "id": "expression",
+      "label": "Celebration & Expression",
+      "packIDs": [
+        "celebrations",
+        "emotions",
+        "little-joys",
+        "animals",
+        "stationery"
+      ]
+    }
+  ],
+  "packs": [
+    {
+      "id": "meetings",
+      "domain": "business",
+      "label": "Meetings & Collaboration",
+      "scope": "Scheduled professional gathering or meeting format; not a deliverable or relationship stage.",
+      "defaultCollection": "business-studio",
+      "motifIDs": [
+        "meetings.one-to-one",
+        "meetings.team-sync",
+        "meetings.workshop",
+        "meetings.board-meeting",
+        "meetings.all-hands",
+        "meetings.stand-up",
+        "meetings.panel",
+        "meetings.presentation",
+        "meetings.conference",
+        "meetings.roundtable",
+        "meetings.offsite",
+        "meetings.retrospective"
+      ]
+    },
+    {
+      "id": "strategy",
+      "domain": "business",
+      "label": "Strategy & Leadership",
+      "scope": "Direction-setting and executive decisions; excludes personal task management and accounting.",
+      "defaultCollection": "business-studio",
+      "motifIDs": [
+        "strategy.vision",
+        "strategy.goal-setting",
+        "strategy.roadmap",
+        "strategy.prioritization",
+        "strategy.decision",
+        "strategy.scenario-planning",
+        "strategy.risk-review",
+        "strategy.alignment",
+        "strategy.market-assessment",
+        "strategy.competitive-review",
+        "strategy.objective-review",
+        "strategy.governance"
+      ]
+    },
+    {
+      "id": "delivery",
+      "domain": "business",
+      "label": "Projects & Delivery",
+      "scope": "Project lifecycle, delivery gates and operational project states; not individual tasks.",
+      "defaultCollection": "business-studio",
+      "motifIDs": [
+        "delivery.kickoff",
+        "delivery.milestone",
+        "delivery.deadline",
+        "delivery.handover",
+        "delivery.release",
+        "delivery.quality-gate",
+        "delivery.blocked",
+        "delivery.signoff",
+        "delivery.dependency",
+        "delivery.sprint-start",
+        "delivery.testing-complete",
+        "delivery.scope-change"
+      ]
+    },
+    {
+      "id": "finance",
+      "domain": "business",
+      "label": "Finance & Administration",
+      "scope": "Business financial processes and formal administrative transactions.",
+      "defaultCollection": "business-studio",
+      "motifIDs": [
+        "finance.budget",
+        "finance.forecast",
+        "finance.invoice",
+        "finance.payroll",
+        "finance.expense",
+        "finance.month-close",
+        "finance.audit",
+        "finance.tax-filing",
+        "finance.procurement",
+        "finance.payment",
+        "finance.fundraising",
+        "finance.financial-review"
+      ]
+    },
+    {
+      "id": "customers",
+      "domain": "business",
+      "label": "Customers & Partnerships",
+      "scope": "External commercial or customer lifecycle; not generic internal meetings.",
+      "defaultCollection": "business-studio",
+      "motifIDs": [
+        "customers.prospecting",
+        "customers.discovery",
+        "customers.proposal",
+        "customers.negotiation",
+        "customers.contract",
+        "customers.onboarding",
+        "customers.demonstration",
+        "customers.service-review",
+        "customers.renewal",
+        "customers.support",
+        "customers.feedback",
+        "customers.partnership"
+      ]
+    },
+    {
+      "id": "productivity",
+      "domain": "workcraft",
+      "label": "Personal Productivity",
+      "scope": "Personal planning and task habits; not project governance.",
+      "defaultCollection": "editorial",
+      "motifIDs": [
+        "productivity.task",
+        "productivity.task-done",
+        "productivity.focus",
+        "productivity.reminder",
+        "productivity.daily-plan",
+        "productivity.weekly-plan",
+        "productivity.habit",
+        "productivity.note-taking",
+        "productivity.inbox-zero",
+        "productivity.file-organizing",
+        "productivity.follow-up",
+        "productivity.waiting"
+      ]
+    },
+    {
+      "id": "learning",
+      "domain": "workcraft",
+      "label": "Learning & Education",
+      "scope": "Deliberate study, instruction and academic milestones.",
+      "defaultCollection": "editorial",
+      "motifIDs": [
+        "learning.course",
+        "learning.lecture",
+        "learning.exam",
+        "learning.study",
+        "learning.homework",
+        "learning.language-practice",
+        "learning.certification",
+        "learning.tutoring",
+        "learning.skills-practice",
+        "learning.graduation",
+        "learning.library",
+        "learning.study-group"
+      ]
+    },
+    {
+      "id": "research",
+      "domain": "workcraft",
+      "label": "Research & Discovery",
+      "scope": "Evidence generation and scientific work, not general strategy.",
+      "defaultCollection": "business-studio",
+      "motifIDs": [
+        "research.hypothesis",
+        "research.experiment",
+        "research.data-collection",
+        "research.analysis",
+        "research.literature-review",
+        "research.peer-review",
+        "research.lab-session",
+        "research.fieldwork",
+        "research.survey",
+        "research.prototype-test",
+        "research.dataset",
+        "research.publication"
+      ]
+    },
+    {
+      "id": "engineering",
+      "domain": "workcraft",
+      "label": "Engineering & Technology",
+      "scope": "Technical implementation, systems work and incident operations.",
+      "defaultCollection": "business-studio",
+      "motifIDs": [
+        "engineering.coding",
+        "engineering.build",
+        "engineering.debug",
+        "engineering.code-review",
+        "engineering.deploy",
+        "engineering.maintenance",
+        "engineering.outage",
+        "engineering.incident-resolved",
+        "engineering.security-check",
+        "engineering.backup",
+        "engineering.architecture",
+        "engineering.infrastructure"
+      ]
+    },
+    {
+      "id": "creative",
+      "domain": "workcraft",
+      "label": "Creative Studio",
+      "scope": "Creative production processes; leisure activity is classified separately.",
+      "defaultCollection": "editorial",
+      "motifIDs": [
+        "creative.brainstorm",
+        "creative.concept-sketch",
+        "creative.design-review",
+        "creative.writing",
+        "creative.editing",
+        "creative.illustration",
+        "creative.typography",
+        "creative.composition",
+        "creative.recording",
+        "creative.rehearsal",
+        "creative.prototyping",
+        "creative.portfolio"
+      ]
+    },
+    {
+      "id": "home",
+      "domain": "everyday",
+      "label": "Home & Household",
+      "scope": "Household care, upkeep and routines at home.",
+      "defaultCollection": "editorial",
+      "motifIDs": [
+        "home.laundry",
+        "home.cleaning",
+        "home.repair",
+        "home.gardening",
+        "home.plant-watering",
+        "home.cooking",
+        "home.moving",
+        "home.decluttering",
+        "home.pet-care",
+        "home.recycling",
+        "home.home-improvement",
+        "home.bed-linen"
+      ]
+    },
+    {
+      "id": "errands",
+      "domain": "everyday",
+      "label": "Errands & Personal Admin",
+      "scope": "Out-of-home errands or personal administrative appointments.",
+      "defaultCollection": "editorial",
+      "motifIDs": [
+        "errands.groceries",
+        "errands.pharmacy",
+        "errands.bank",
+        "errands.appointment",
+        "errands.post-office",
+        "errands.parcel-pickup",
+        "errands.car-service",
+        "errands.fuel",
+        "errands.haircut",
+        "errands.shopping",
+        "errands.paperwork",
+        "errands.donation"
+      ]
+    },
+    {
+      "id": "food",
+      "domain": "everyday",
+      "label": "Food & Drinks",
+      "scope": "Meal and refreshment occasions, not seasonal ingredients or cooking processes.",
+      "defaultCollection": "editorial",
+      "motifIDs": [
+        "food.coffee",
+        "food.tea",
+        "food.breakfast",
+        "food.lunch",
+        "food.dinner",
+        "food.restaurant",
+        "food.picnic",
+        "food.baking",
+        "food.dessert",
+        "food.ice-cream",
+        "food.smoothie",
+        "food.water"
+      ]
+    },
+    {
+      "id": "people",
+      "domain": "everyday",
+      "label": "Family & Social Life",
+      "scope": "Personal relationship occasions and social commitments, excluding formal celebrations.",
+      "defaultCollection": "editorial",
+      "motifIDs": [
+        "people.family-time",
+        "people.friends",
+        "people.date-night",
+        "people.catch-up",
+        "people.visit",
+        "people.playdate",
+        "people.school-pickup",
+        "people.childcare",
+        "people.reunion",
+        "people.volunteering",
+        "people.community",
+        "people.guest"
+      ]
+    },
+    {
+      "id": "care",
+      "domain": "everyday",
+      "label": "Health & Personal Care",
+      "scope": "Healthcare and personal care appointments; not status inference or medical advice.",
+      "defaultCollection": "editorial",
+      "motifIDs": [
+        "care.doctor",
+        "care.dentist",
+        "care.eye-exam",
+        "care.vaccination",
+        "care.therapy",
+        "care.medication",
+        "care.physiotherapy",
+        "care.health-screening",
+        "care.blood-test",
+        "care.hearing-check",
+        "care.personal-care",
+        "care.optician"
+      ]
+    },
+    {
+      "id": "travel",
+      "domain": "activities",
+      "label": "Travel & Transport",
+      "scope": "Journeys, transport bookings and logistics; not activities at destinations.",
+      "defaultCollection": "illustrated",
+      "motifIDs": [
+        "travel.flight",
+        "travel.train",
+        "travel.road-trip",
+        "travel.ferry",
+        "travel.bus",
+        "travel.hotel",
+        "travel.packing",
+        "travel.passport",
+        "travel.arrival",
+        "travel.departure",
+        "travel.connection",
+        "travel.car-rental"
+      ]
+    },
+    {
+      "id": "outdoors",
+      "domain": "activities",
+      "label": "Outdoor Adventures",
+      "scope": "Specific outdoor recreation activities and experiences.",
+      "defaultCollection": "illustrated",
+      "motifIDs": [
+        "outdoors.hiking",
+        "outdoors.camping",
+        "outdoors.beach-day",
+        "outdoors.park-visit",
+        "outdoors.mountain-trip",
+        "outdoors.fishing",
+        "outdoors.sailing",
+        "outdoors.kayaking",
+        "outdoors.stargazing",
+        "outdoors.birdwatching",
+        "outdoors.nature-walk",
+        "outdoors.campfire"
+      ]
+    },
+    {
+      "id": "fitness",
+      "domain": "activities",
+      "label": "Sports & Fitness",
+      "scope": "Exercise or sport sessions, not general wellness.",
+      "defaultCollection": "illustrated",
+      "motifIDs": [
+        "fitness.running",
+        "fitness.cycling",
+        "fitness.swimming",
+        "fitness.strength",
+        "fitness.yoga",
+        "fitness.pilates",
+        "fitness.tennis",
+        "fitness.football",
+        "fitness.basketball",
+        "fitness.dance",
+        "fitness.climbing",
+        "fitness.skating"
+      ]
+    },
+    {
+      "id": "leisure",
+      "domain": "activities",
+      "label": "Culture & Leisure",
+      "scope": "Recreational sessions, not creative production work.",
+      "defaultCollection": "illustrated",
+      "motifIDs": [
+        "leisure.board-game",
+        "leisure.puzzle",
+        "leisure.gaming",
+        "leisure.movie-night",
+        "leisure.concert",
+        "leisure.theatre",
+        "leisure.museum",
+        "leisure.exhibition",
+        "leisure.reading",
+        "leisure.crafts",
+        "leisure.knitting",
+        "leisure.photography"
+      ]
+    },
+    {
+      "id": "rest",
+      "domain": "activities",
+      "label": "Rest & Mindfulness",
+      "scope": "Restful experiences and deliberate recovery practices.",
+      "defaultCollection": "illustrated",
+      "motifIDs": [
+        "rest.meditation",
+        "rest.spa",
+        "rest.nap",
+        "rest.day-off",
+        "rest.digital-detox",
+        "rest.journaling",
+        "rest.breathing",
+        "rest.retreat",
+        "rest.slow-morning",
+        "rest.bath",
+        "rest.sauna",
+        "rest.quiet-time"
+      ]
+    },
+    {
+      "id": "spring",
+      "domain": "seasons",
+      "label": "Spring",
+      "scope": "Seasonal natural motifs associated with spring, not recurring events or activities.",
+      "defaultCollection": "illustrated",
+      "motifIDs": [
+        "spring.bud",
+        "spring.crocus",
+        "spring.tulip",
+        "spring.cherry-blossom",
+        "spring.daffodil",
+        "spring.spring-rain",
+        "spring.seedling",
+        "spring.nest",
+        "spring.ladybird",
+        "spring.butterfly",
+        "spring.spring-sunrise",
+        "spring.lily-of-the-valley"
+      ]
+    },
+    {
+      "id": "summer",
+      "domain": "seasons",
+      "label": "Summer",
+      "scope": "Seasonal summer imagery, not beach/travel appointments.",
+      "defaultCollection": "illustrated",
+      "motifIDs": [
+        "summer.summer-sun",
+        "summer.seashell",
+        "summer.sandcastle",
+        "summer.watermelon",
+        "summer.sunflower",
+        "summer.palm",
+        "summer.sunglasses",
+        "summer.sunhat",
+        "summer.beach-umbrella",
+        "summer.firefly",
+        "summer.summer-storm",
+        "summer.berries"
+      ]
+    },
+    {
+      "id": "autumn",
+      "domain": "seasons",
+      "label": "Autumn",
+      "scope": "Autumnal natural imagery and seasonal objects.",
+      "defaultCollection": "illustrated",
+      "motifIDs": [
+        "autumn.maple-leaf",
+        "autumn.acorn",
+        "autumn.chestnut",
+        "autumn.pumpkin",
+        "autumn.pinecone",
+        "autumn.mushrooms",
+        "autumn.harvest-basket",
+        "autumn.fog",
+        "autumn.ginkgo",
+        "autumn.orchard",
+        "autumn.scarf",
+        "autumn.rain-boots"
+      ]
+    },
+    {
+      "id": "winter",
+      "domain": "seasons",
+      "label": "Winter",
+      "scope": "Winter weather and seasonal comfort objects, separate from religious festivities.",
+      "defaultCollection": "illustrated",
+      "motifIDs": [
+        "winter.snowflake",
+        "winter.snowman",
+        "winter.icicle",
+        "winter.frost",
+        "winter.snowy-fir",
+        "winter.mittens",
+        "winter.winter-hat",
+        "winter.sled",
+        "winter.fireplace",
+        "winter.winter-lantern",
+        "winter.hot-water-bottle",
+        "winter.snow-globe"
+      ]
+    },
+    {
+      "id": "festivities",
+      "domain": "seasons",
+      "label": "Festive Traditions",
+      "scope": "Explicit author-selected cultural or religious observance, not inferred dates or identities.",
+      "defaultCollection": "illustrated",
+      "motifIDs": [
+        "festivities.new-year",
+        "festivities.lunar-new-year",
+        "festivities.easter",
+        "festivities.christmas",
+        "festivities.hanukkah",
+        "festivities.diwali",
+        "festivities.eid-al-fitr",
+        "festivities.eid-al-adha",
+        "festivities.halloween",
+        "festivities.thanksgiving",
+        "festivities.vesak",
+        "festivities.nowruz"
+      ]
+    },
+    {
+      "id": "celebrations",
+      "domain": "expression",
+      "label": "Personal Celebrations",
+      "scope": "Life events and celebratory occasions, not mere decoration or generic emotion.",
+      "defaultCollection": "playful-3d",
+      "motifIDs": [
+        "celebrations.birthday",
+        "celebrations.anniversary",
+        "celebrations.wedding",
+        "celebrations.engagement",
+        "celebrations.new-baby",
+        "celebrations.housewarming",
+        "celebrations.retirement",
+        "celebrations.promotion",
+        "celebrations.party",
+        "celebrations.congratulations",
+        "celebrations.personal-achievement",
+        "celebrations.farewell"
+      ]
+    },
+    {
+      "id": "emotions",
+      "domain": "expression",
+      "label": "Mood & Feelings",
+      "scope": "Illustrative self-selected emotional states, not diagnoses or inferred moods.",
+      "defaultCollection": "playful-3d",
+      "motifIDs": [
+        "emotions.joy",
+        "emotions.calm",
+        "emotions.pride",
+        "emotions.gratitude",
+        "emotions.affection",
+        "emotions.hope",
+        "emotions.excitement",
+        "emotions.surprise",
+        "emotions.tiredness",
+        "emotions.sadness",
+        "emotions.stress",
+        "emotions.reflection"
+      ]
+    },
+    {
+      "id": "little-joys",
+      "domain": "expression",
+      "label": "Little Joys",
+      "scope": "Non-event symbolic embellishments; no asserted emotional state.",
+      "defaultCollection": "playful-3d",
+      "motifIDs": [
+        "little-joys.heart",
+        "little-joys.star",
+        "little-joys.rainbow",
+        "little-joys.sparkles",
+        "little-joys.clover",
+        "little-joys.bow",
+        "little-joys.paper-plane",
+        "little-joys.cloud",
+        "little-joys.bubbles",
+        "little-joys.crescent",
+        "little-joys.horseshoe",
+        "little-joys.gem"
+      ]
+    },
+    {
+      "id": "animals",
+      "domain": "expression",
+      "label": "Animal Friends",
+      "scope": "Recognizable original animal artworks, not branded characters or literal pet commitments.",
+      "defaultCollection": "playful-3d",
+      "motifIDs": [
+        "animals.fox",
+        "animals.cat",
+        "animals.dog",
+        "animals.rabbit",
+        "animals.hedgehog",
+        "animals.owl",
+        "animals.bee",
+        "animals.squirrel",
+        "animals.dolphin",
+        "animals.deer",
+        "animals.bear",
+        "animals.penguin"
+      ]
+    },
+    {
+      "id": "stationery",
+      "domain": "expression",
+      "label": "Decorative Papeterie",
+      "scope": "Decorative layout accents, not event glyphs or interactive controls.",
+      "defaultCollection": "editorial",
+      "motifIDs": [
+        "stationery.washi",
+        "stationery.paperclip",
+        "stationery.pin",
+        "stationery.postage-stamp",
+        "stationery.tab",
+        "stationery.ribbon-tail",
+        "stationery.torn-paper",
+        "stationery.corner-flourish",
+        "stationery.botanical-sprig",
+        "stationery.ink-splash",
+        "stationery.bookmark",
+        "stationery.seal"
+      ]
+    }
+  ],
+  "motifs": [
+    {
+      "id": "meetings.one-to-one",
+      "primaryPack": "meetings",
+      "label": "One-to-one",
+      "visualBrief": "Two facing chairs and a small shared table",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "one to one",
+        "one-to-one"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "meetings.team-sync",
+      "primaryPack": "meetings",
+      "label": "Team sync",
+      "visualBrief": "Three notebooks arranged around a round table",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "team sync"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "meetings.workshop",
+      "primaryPack": "meetings",
+      "label": "Workshop",
+      "visualBrief": "A wall of colored sticky notes and workshop cards",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "workshop"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "meetings.board-meeting",
+      "primaryPack": "meetings",
+      "label": "Board meeting",
+      "visualBrief": "Executive conference table with a document at each seat",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "board meeting"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "meetings.all-hands",
+      "primaryPack": "meetings",
+      "label": "All-hands",
+      "visualBrief": "Small auditorium and lectern",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "all hands",
+        "all-hands"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "meetings.stand-up",
+      "primaryPack": "meetings",
+      "label": "Daily stand-up",
+      "visualBrief": "Three standing figures beside a compact task board",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "stand up",
+        "daily stand-up"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "meetings.panel",
+      "primaryPack": "meetings",
+      "label": "Panel discussion",
+      "visualBrief": "Three microphones on a long table",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "panel",
+        "panel discussion"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "meetings.presentation",
+      "primaryPack": "meetings",
+      "label": "Presentation",
+      "visualBrief": "Freestanding projection screen with a simple chart",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "presentation"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "meetings.conference",
+      "primaryPack": "meetings",
+      "label": "Conference",
+      "visualBrief": "Conference lanyard and program booklet",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "conference"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "meetings.roundtable",
+      "primaryPack": "meetings",
+      "label": "Roundtable",
+      "visualBrief": "Overhead circular table with equal places",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "roundtable"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "meetings.offsite",
+      "primaryPack": "meetings",
+      "label": "Offsite",
+      "visualBrief": "Retreat venue with a meeting notebook",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "offsite"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "meetings.retrospective",
+      "primaryPack": "meetings",
+      "label": "Retrospective",
+      "visualBrief": "Review board with three columns and a curved return arrow",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "retrospective"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "strategy.vision",
+      "primaryPack": "strategy",
+      "label": "Vision",
+      "visualBrief": "Telescope aimed toward a distant horizon",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "vision"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "strategy.goal-setting",
+      "primaryPack": "strategy",
+      "label": "Goal setting",
+      "visualBrief": "Target with a precisely placed arrow",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "goal setting"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "strategy.roadmap",
+      "primaryPack": "strategy",
+      "label": "Roadmap",
+      "visualBrief": "Folded route map with three waypoint markers",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "roadmap"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "strategy.prioritization",
+      "primaryPack": "strategy",
+      "label": "Prioritization",
+      "visualBrief": "Ranked stack of three differently sized cards",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "prioritization"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "strategy.decision",
+      "primaryPack": "strategy",
+      "label": "Decision",
+      "visualBrief": "Two branching routes with one selected",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "decision"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "strategy.scenario-planning",
+      "primaryPack": "strategy",
+      "label": "Scenario planning",
+      "visualBrief": "Three parallel miniature landscape panels",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "scenario planning"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "strategy.risk-review",
+      "primaryPack": "strategy",
+      "label": "Risk review",
+      "visualBrief": "Magnifying glass over a risk matrix",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "risk review"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "strategy.alignment",
+      "primaryPack": "strategy",
+      "label": "Strategic alignment",
+      "visualBrief": "Three arrowheads pointing in the same direction",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "alignment",
+        "strategic alignment"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "strategy.market-assessment",
+      "primaryPack": "strategy",
+      "label": "Market assessment",
+      "visualBrief": "Market landscape map with a magnifier",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "market assessment"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "strategy.competitive-review",
+      "primaryPack": "strategy",
+      "label": "Competitive review",
+      "visualBrief": "Two comparative bar groups on a report",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "competitive review"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "strategy.objective-review",
+      "primaryPack": "strategy",
+      "label": "Objective review",
+      "visualBrief": "Scorecard with target and progress marker",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "objective review"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "strategy.governance",
+      "primaryPack": "strategy",
+      "label": "Governance",
+      "visualBrief": "Classical institutional columns beside a policy folder",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "governance"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "delivery.kickoff",
+      "primaryPack": "delivery",
+      "label": "Project kickoff",
+      "visualBrief": "Open project folio with a starting flag",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "kickoff",
+        "project kickoff"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "delivery.milestone",
+      "primaryPack": "delivery",
+      "label": "Milestone",
+      "visualBrief": "One marked waypoint on a progress track",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "milestone"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "delivery.deadline",
+      "primaryPack": "delivery",
+      "label": "Deadline",
+      "visualBrief": "Calendar leaf beside a small clock",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "deadline"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "delivery.handover",
+      "primaryPack": "delivery",
+      "label": "Handover",
+      "visualBrief": "Two hands passing a closed project dossier",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "handover"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "delivery.release",
+      "primaryPack": "delivery",
+      "label": "Release",
+      "visualBrief": "A boxed product with an opening lid",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "release"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "delivery.quality-gate",
+      "primaryPack": "delivery",
+      "label": "Quality gate",
+      "visualBrief": "A checkpoint barrier with a verification seal",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "quality gate"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "delivery.blocked",
+      "primaryPack": "delivery",
+      "label": "Blocked",
+      "visualBrief": "An upright barrier across a project track",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "blocked"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "delivery.signoff",
+      "primaryPack": "delivery",
+      "label": "Sign-off",
+      "visualBrief": "Signed approval sheet with a seal, no legible text",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "signoff",
+        "sign-off"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "delivery.dependency",
+      "primaryPack": "delivery",
+      "label": "Dependency",
+      "visualBrief": "Two linked interlocking project blocks",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "dependency"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "delivery.sprint-start",
+      "primaryPack": "delivery",
+      "label": "Sprint start",
+      "visualBrief": "A small starting line and sprint board",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "sprint start"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "delivery.testing-complete",
+      "primaryPack": "delivery",
+      "label": "Testing complete",
+      "visualBrief": "Test checklist with all marks checked",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "testing complete"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "delivery.scope-change",
+      "primaryPack": "delivery",
+      "label": "Scope change",
+      "visualBrief": "Project frame with one newly outlined section",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "scope change"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "finance.budget",
+      "primaryPack": "finance",
+      "label": "Budget",
+      "visualBrief": "Ledger with planned allocation blocks",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "budget"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "finance.forecast",
+      "primaryPack": "finance",
+      "label": "Forecast",
+      "visualBrief": "A rising and falling dotted projection line",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "forecast"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "finance.invoice",
+      "primaryPack": "finance",
+      "label": "Invoice",
+      "visualBrief": "Itemized bill sheet with simple currency mark",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "invoice"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "finance.payroll",
+      "primaryPack": "finance",
+      "label": "Payroll",
+      "visualBrief": "A stack of wage envelopes",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "payroll"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "finance.expense",
+      "primaryPack": "finance",
+      "label": "Expense claim",
+      "visualBrief": "Receipts clipped to a claim sheet",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "expense",
+        "expense claim"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "finance.month-close",
+      "primaryPack": "finance",
+      "label": "Financial close",
+      "visualBrief": "Closed ledger with a calendar tab",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "month close",
+        "financial close"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "finance.audit",
+      "primaryPack": "finance",
+      "label": "Audit",
+      "visualBrief": "Magnifier examining a ledger entry",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "audit"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "finance.tax-filing",
+      "primaryPack": "finance",
+      "label": "Tax filing",
+      "visualBrief": "Formal tax document and submission envelope",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "tax filing"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "finance.procurement",
+      "primaryPack": "finance",
+      "label": "Procurement",
+      "visualBrief": "Purchase order beside a small carton",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "procurement"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "finance.payment",
+      "primaryPack": "finance",
+      "label": "Payment",
+      "visualBrief": "Two coins passing between accounts",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "payment"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "finance.fundraising",
+      "primaryPack": "finance",
+      "label": "Fundraising",
+      "visualBrief": "A growing set of capital blocks",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "fundraising"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "finance.financial-review",
+      "primaryPack": "finance",
+      "label": "Financial review",
+      "visualBrief": "Balance sheet and calculator",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "financial review"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "customers.prospecting",
+      "primaryPack": "customers",
+      "label": "Prospecting",
+      "visualBrief": "Magnifying glass locating a new contact card",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "prospecting"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "customers.discovery",
+      "primaryPack": "customers",
+      "label": "Customer discovery",
+      "visualBrief": "Two conversation cards and a listening notebook",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "discovery",
+        "customer discovery"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "customers.proposal",
+      "primaryPack": "customers",
+      "label": "Proposal",
+      "visualBrief": "Professionally bound proposal folder",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "proposal"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "customers.negotiation",
+      "primaryPack": "customers",
+      "label": "Negotiation",
+      "visualBrief": "Two sets of documents facing across a table",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "negotiation"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "customers.contract",
+      "primaryPack": "customers",
+      "label": "Contract signing",
+      "visualBrief": "Agreement sheet and fountain pen",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "contract",
+        "contract signing"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "customers.onboarding",
+      "primaryPack": "customers",
+      "label": "Customer onboarding",
+      "visualBrief": "Welcome folder with first-step markers",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "onboarding",
+        "customer onboarding"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "customers.demonstration",
+      "primaryPack": "customers",
+      "label": "Product demonstration",
+      "visualBrief": "Product display beside a small audience",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "demonstration",
+        "product demonstration"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "customers.service-review",
+      "primaryPack": "customers",
+      "label": "Service review",
+      "visualBrief": "Service scorecard with a customer card",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "service review"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "customers.renewal",
+      "primaryPack": "customers",
+      "label": "Renewal",
+      "visualBrief": "Agreement folder with a renewal loop",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "renewal"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "customers.support",
+      "primaryPack": "customers",
+      "label": "Customer support",
+      "visualBrief": "Headset beside a help ticket",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "support",
+        "customer support"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "customers.feedback",
+      "primaryPack": "customers",
+      "label": "Customer feedback",
+      "visualBrief": "Feedback card with a speech bubble",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "feedback",
+        "customer feedback"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "customers.partnership",
+      "primaryPack": "customers",
+      "label": "Partnership",
+      "visualBrief": "Two complementary interlocking blocks",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "partnership"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "productivity.task",
+      "primaryPack": "productivity",
+      "label": "Task",
+      "visualBrief": "Single unchecked task card",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "task"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "productivity.task-done",
+      "primaryPack": "productivity",
+      "label": "Task completed",
+      "visualBrief": "Single checked task card",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "task done",
+        "task completed"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "productivity.focus",
+      "primaryPack": "productivity",
+      "label": "Focus session",
+      "visualBrief": "Desk timer and one open notebook",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "focus",
+        "focus session"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "productivity.reminder",
+      "primaryPack": "productivity",
+      "label": "Reminder",
+      "visualBrief": "Small desk bell and blank note",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "reminder"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "productivity.daily-plan",
+      "primaryPack": "productivity",
+      "label": "Daily planning",
+      "visualBrief": "One-day planner page",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "daily plan",
+        "daily planning"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "productivity.weekly-plan",
+      "primaryPack": "productivity",
+      "label": "Weekly planning",
+      "visualBrief": "Seven-column planner strip",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "weekly plan",
+        "weekly planning"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "productivity.habit",
+      "primaryPack": "productivity",
+      "label": "Habit tracking",
+      "visualBrief": "Small habit grid with repeated checks",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "habit",
+        "habit tracking"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "productivity.note-taking",
+      "primaryPack": "productivity",
+      "label": "Note taking",
+      "visualBrief": "Open notebook with short abstract lines and pen",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "note taking"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "productivity.inbox-zero",
+      "primaryPack": "productivity",
+      "label": "Inbox cleared",
+      "visualBrief": "Empty in-tray with a check mark",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "inbox zero",
+        "inbox cleared"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "productivity.file-organizing",
+      "primaryPack": "productivity",
+      "label": "File organizing",
+      "visualBrief": "Orderly row of labeled but unreadable folders",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "file organizing"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "productivity.follow-up",
+      "primaryPack": "productivity",
+      "label": "Follow-up",
+      "visualBrief": "Returned envelope with a small curved arrow",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "follow up",
+        "follow-up"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "productivity.waiting",
+      "primaryPack": "productivity",
+      "label": "Waiting for response",
+      "visualBrief": "Hourglass beside an outgoing message card",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "waiting",
+        "waiting for response"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "learning.course",
+      "primaryPack": "learning",
+      "label": "Course",
+      "visualBrief": "Stack of course modules tied together",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "course"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "learning.lecture",
+      "primaryPack": "learning",
+      "label": "Lecture",
+      "visualBrief": "Chalkboard and teacher lectern",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "lecture"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "learning.exam",
+      "primaryPack": "learning",
+      "label": "Exam",
+      "visualBrief": "Timed answer sheet and pencil",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "exam"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "learning.study",
+      "primaryPack": "learning",
+      "label": "Study session",
+      "visualBrief": "Open textbook with highlighted passage",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "study",
+        "study session"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "learning.homework",
+      "primaryPack": "learning",
+      "label": "Homework",
+      "visualBrief": "Exercise book and pencil",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "homework"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "learning.language-practice",
+      "primaryPack": "learning",
+      "label": "Language practice",
+      "visualBrief": "Two abstract speech cards with contrasting glyph shapes",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "language practice"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "learning.certification",
+      "primaryPack": "learning",
+      "label": "Certification",
+      "visualBrief": "Professional certificate with seal",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "certification"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "learning.tutoring",
+      "primaryPack": "learning",
+      "label": "Tutoring",
+      "visualBrief": "Two small desks facing a workbook",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "tutoring"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "learning.skills-practice",
+      "primaryPack": "learning",
+      "label": "Skills practice",
+      "visualBrief": "A repeated practice exercise sheet",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "skills practice"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "learning.graduation",
+      "primaryPack": "learning",
+      "label": "Graduation",
+      "visualBrief": "Graduation cap and rolled diploma",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "graduation"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "learning.library",
+      "primaryPack": "learning",
+      "label": "Library visit",
+      "visualBrief": "Small library shelf and library card",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "library",
+        "library visit"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "learning.study-group",
+      "primaryPack": "learning",
+      "label": "Study group",
+      "visualBrief": "Three open books surrounding shared notes",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "study group"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "research.hypothesis",
+      "primaryPack": "research",
+      "label": "Hypothesis",
+      "visualBrief": "Question card beside a diagram of possible relations",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "hypothesis"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "research.experiment",
+      "primaryPack": "research",
+      "label": "Experiment",
+      "visualBrief": "Two labeled-but-unreadable laboratory vessels",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "experiment"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "research.data-collection",
+      "primaryPack": "research",
+      "label": "Data collection",
+      "visualBrief": "Clipboard with incoming observation marks",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "data collection"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "research.analysis",
+      "primaryPack": "research",
+      "label": "Analysis",
+      "visualBrief": "Magnifier over a small scatterplot",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "analysis"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "research.literature-review",
+      "primaryPack": "research",
+      "label": "Literature review",
+      "visualBrief": "Several scholarly papers and index tabs",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "literature review"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "research.peer-review",
+      "primaryPack": "research",
+      "label": "Peer review",
+      "visualBrief": "Manuscript with two colored review slips",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "peer review"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "research.lab-session",
+      "primaryPack": "research",
+      "label": "Laboratory session",
+      "visualBrief": "Microscope and sample slide",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "lab session",
+        "laboratory session"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "research.fieldwork",
+      "primaryPack": "research",
+      "label": "Fieldwork",
+      "visualBrief": "Field notebook and compass",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "fieldwork"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "research.survey",
+      "primaryPack": "research",
+      "label": "Survey",
+      "visualBrief": "Response sheet with checkboxes",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "survey"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "research.prototype-test",
+      "primaryPack": "research",
+      "label": "Prototype test",
+      "visualBrief": "Small test model on a measuring platform",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "prototype test"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "research.dataset",
+      "primaryPack": "research",
+      "label": "Dataset preparation",
+      "visualBrief": "Ordered grid of data cards",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "dataset",
+        "dataset preparation"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "research.publication",
+      "primaryPack": "research",
+      "label": "Publication",
+      "visualBrief": "Bound journal issue with a bookmark",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "publication"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "engineering.coding",
+      "primaryPack": "engineering",
+      "label": "Coding",
+      "visualBrief": "Laptop with abstract code lines",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "coding"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "engineering.build",
+      "primaryPack": "engineering",
+      "label": "Build",
+      "visualBrief": "Interlocking assembled components",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "build"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "engineering.debug",
+      "primaryPack": "engineering",
+      "label": "Debugging",
+      "visualBrief": "Magnifier over a circuit trace",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "debug",
+        "debugging"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "engineering.code-review",
+      "primaryPack": "engineering",
+      "label": "Code review",
+      "visualBrief": "Two code panes and a review mark",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "code review"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "engineering.deploy",
+      "primaryPack": "engineering",
+      "label": "Deployment",
+      "visualBrief": "Package moving into a server rack",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "deploy",
+        "deployment"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "engineering.maintenance",
+      "primaryPack": "engineering",
+      "label": "Maintenance",
+      "visualBrief": "Spanner beside a server module",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "maintenance"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "engineering.outage",
+      "primaryPack": "engineering",
+      "label": "Service outage",
+      "visualBrief": "Inactive server with an amber indicator",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "outage",
+        "service outage"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "engineering.incident-resolved",
+      "primaryPack": "engineering",
+      "label": "Incident resolved",
+      "visualBrief": "Restored server with a check",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "incident resolved"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "engineering.security-check",
+      "primaryPack": "engineering",
+      "label": "Security review",
+      "visualBrief": "Shield beside an inspection checklist",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "security check",
+        "security review"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "engineering.backup",
+      "primaryPack": "engineering",
+      "label": "Backup",
+      "visualBrief": "Two storage disks and a copy arrow",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "backup"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "engineering.architecture",
+      "primaryPack": "engineering",
+      "label": "Architecture design",
+      "visualBrief": "Layered system blueprint",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "architecture",
+        "architecture design"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "engineering.infrastructure",
+      "primaryPack": "engineering",
+      "label": "Infrastructure work",
+      "visualBrief": "Three linked server racks",
+      "defaultCollection": "business-studio",
+      "status": "planned",
+      "searchTerms": [
+        "infrastructure",
+        "infrastructure work"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "creative.brainstorm",
+      "primaryPack": "creative",
+      "label": "Brainstorming",
+      "visualBrief": "Cluster of idea cards around a lightbulb",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "brainstorm",
+        "brainstorming"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "creative.concept-sketch",
+      "primaryPack": "creative",
+      "label": "Concept sketch",
+      "visualBrief": "Drawing pad with rough geometric sketches",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "concept sketch"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "creative.design-review",
+      "primaryPack": "creative",
+      "label": "Design review",
+      "visualBrief": "Two layout boards with review notes",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "design review"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "creative.writing",
+      "primaryPack": "creative",
+      "label": "Writing",
+      "visualBrief": "Manuscript page and fountain pen",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "writing"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "creative.editing",
+      "primaryPack": "creative",
+      "label": "Editing",
+      "visualBrief": "Page with abstract red correction marks",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "editing"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "creative.illustration",
+      "primaryPack": "creative",
+      "label": "Illustration work",
+      "visualBrief": "Artist brush beside a small image panel",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "illustration",
+        "illustration work"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "creative.typography",
+      "primaryPack": "creative",
+      "label": "Typography study",
+      "visualBrief": "Letterform study sheets without legible words",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "typography",
+        "typography study"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "creative.composition",
+      "primaryPack": "creative",
+      "label": "Music composition",
+      "visualBrief": "Musical staff and pencil",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "composition",
+        "music composition"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "creative.recording",
+      "primaryPack": "creative",
+      "label": "Recording session",
+      "visualBrief": "Studio microphone and waveform strip",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "recording",
+        "recording session"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "creative.rehearsal",
+      "primaryPack": "creative",
+      "label": "Rehearsal",
+      "visualBrief": "Music stand and metronome",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "rehearsal"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "creative.prototyping",
+      "primaryPack": "creative",
+      "label": "Creative prototyping",
+      "visualBrief": "Paper mockup pieces on a cutting mat",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "prototyping",
+        "creative prototyping"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "creative.portfolio",
+      "primaryPack": "creative",
+      "label": "Portfolio preparation",
+      "visualBrief": "Portfolio case with a set of artworks",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "portfolio",
+        "portfolio preparation"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "home.laundry",
+      "primaryPack": "home",
+      "label": "Laundry",
+      "visualBrief": "Folded towels and laundry basket",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "laundry"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "home.cleaning",
+      "primaryPack": "home",
+      "label": "Cleaning",
+      "visualBrief": "Cleaning cloth and spray bottle",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "cleaning"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "home.repair",
+      "primaryPack": "home",
+      "label": "Home repair",
+      "visualBrief": "Screwdriver and small toolbox",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "repair",
+        "home repair"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "home.gardening",
+      "primaryPack": "home",
+      "label": "Gardening",
+      "visualBrief": "Garden trowel and soil bed",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "gardening"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "home.plant-watering",
+      "primaryPack": "home",
+      "label": "Plant watering",
+      "visualBrief": "Watering can beside a potted plant",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "plant watering"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "home.cooking",
+      "primaryPack": "home",
+      "label": "Home cooking",
+      "visualBrief": "Saucepan and wooden spoon",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "cooking",
+        "home cooking"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "home.moving",
+      "primaryPack": "home",
+      "label": "Moving home",
+      "visualBrief": "Stack of moving boxes",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "moving",
+        "moving home"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "home.decluttering",
+      "primaryPack": "home",
+      "label": "Decluttering",
+      "visualBrief": "Open sorting boxes with neatly arranged objects",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "decluttering"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "home.pet-care",
+      "primaryPack": "home",
+      "label": "Pet care",
+      "visualBrief": "Pet bowl and grooming brush",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "pet care"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "home.recycling",
+      "primaryPack": "home",
+      "label": "Recycling",
+      "visualBrief": "Paper and glass in separated bins",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "recycling"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "home.home-improvement",
+      "primaryPack": "home",
+      "label": "Home improvement",
+      "visualBrief": "Paint roller and sample card",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "home improvement"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "home.bed-linen",
+      "primaryPack": "home",
+      "label": "Fresh bed linen",
+      "visualBrief": "Folded linen and pillow",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "bed linen",
+        "fresh bed linen"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "errands.groceries",
+      "primaryPack": "errands",
+      "label": "Grocery shopping",
+      "visualBrief": "Canvas grocery bag filled with produce",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "groceries",
+        "grocery shopping"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "errands.pharmacy",
+      "primaryPack": "errands",
+      "label": "Pharmacy visit",
+      "visualBrief": "Small pharmacy paper bag and medicine box",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "pharmacy",
+        "pharmacy visit"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "errands.bank",
+      "primaryPack": "errands",
+      "label": "Bank visit",
+      "visualBrief": "Bank card and personal bank envelope",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "bank",
+        "bank visit"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "errands.appointment",
+      "primaryPack": "errands",
+      "label": "Personal appointment",
+      "visualBrief": "Appointment slip with a clock",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "appointment",
+        "personal appointment"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "errands.post-office",
+      "primaryPack": "errands",
+      "label": "Post office",
+      "visualBrief": "Letter and postal counter scale",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "post office"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "errands.parcel-pickup",
+      "primaryPack": "errands",
+      "label": "Parcel pickup",
+      "visualBrief": "Parcel with pickup tag",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "parcel pickup"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "errands.car-service",
+      "primaryPack": "errands",
+      "label": "Car service",
+      "visualBrief": "Car wheel beside a service wrench",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "car service"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "errands.fuel",
+      "primaryPack": "errands",
+      "label": "Refueling",
+      "visualBrief": "Fuel pump with no brand",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "fuel",
+        "refueling"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "errands.haircut",
+      "primaryPack": "errands",
+      "label": "Haircut",
+      "visualBrief": "Hairdressing scissors and comb",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "haircut"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "errands.shopping",
+      "primaryPack": "errands",
+      "label": "Shopping",
+      "visualBrief": "Two shopping bags with no logos",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "shopping"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "errands.paperwork",
+      "primaryPack": "errands",
+      "label": "Personal paperwork",
+      "visualBrief": "Identity-free document wallet and pen",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "paperwork",
+        "personal paperwork"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "errands.donation",
+      "primaryPack": "errands",
+      "label": "Donation drop-off",
+      "visualBrief": "Donation box containing folded goods",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "donation",
+        "donation drop-off"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "food.coffee",
+      "primaryPack": "food",
+      "label": "Coffee break",
+      "visualBrief": "Ceramic coffee cup and saucer",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "coffee",
+        "coffee break"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "food.tea",
+      "primaryPack": "food",
+      "label": "Tea",
+      "visualBrief": "Teapot and small cup",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "tea"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "food.breakfast",
+      "primaryPack": "food",
+      "label": "Breakfast",
+      "visualBrief": "Toast and breakfast bowl",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "breakfast"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "food.lunch",
+      "primaryPack": "food",
+      "label": "Lunch",
+      "visualBrief": "Simple lunch plate and fork",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "lunch"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "food.dinner",
+      "primaryPack": "food",
+      "label": "Dinner",
+      "visualBrief": "Evening dinner place setting",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "dinner"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "food.restaurant",
+      "primaryPack": "food",
+      "label": "Restaurant visit",
+      "visualBrief": "Restaurant cloche and place setting",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "restaurant",
+        "restaurant visit"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "food.picnic",
+      "primaryPack": "food",
+      "label": "Picnic",
+      "visualBrief": "Picnic hamper and folded blanket",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "picnic"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "food.baking",
+      "primaryPack": "food",
+      "label": "Baking",
+      "visualBrief": "Mixing bowl and whisk",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "baking"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "food.dessert",
+      "primaryPack": "food",
+      "label": "Dessert",
+      "visualBrief": "Small plated pastry",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "dessert"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "food.ice-cream",
+      "primaryPack": "food",
+      "label": "Ice cream",
+      "visualBrief": "Two-scoop ice cream cone",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "ice cream"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "food.smoothie",
+      "primaryPack": "food",
+      "label": "Smoothie",
+      "visualBrief": "Glass of fruit smoothie",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "smoothie"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "food.water",
+      "primaryPack": "food",
+      "label": "Water break",
+      "visualBrief": "Clear glass and water carafe",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "water",
+        "water break"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "people.family-time",
+      "primaryPack": "people",
+      "label": "Family time",
+      "visualBrief": "Group of different-sized mugs on a family table",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "family time"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "people.friends",
+      "primaryPack": "people",
+      "label": "Meet friends",
+      "visualBrief": "Two cups and an extra chair at a cafe table",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "friends",
+        "meet friends"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "people.date-night",
+      "primaryPack": "people",
+      "label": "Date night",
+      "visualBrief": "Two candlelit place settings",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "date night"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "people.catch-up",
+      "primaryPack": "people",
+      "label": "Catch-up call",
+      "visualBrief": "Telephone receiver and two speech bubbles",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "catch up",
+        "catch-up call"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "people.visit",
+      "primaryPack": "people",
+      "label": "Personal visit",
+      "visualBrief": "Doorway with a small welcome mat",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "visit",
+        "personal visit"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "people.playdate",
+      "primaryPack": "people",
+      "label": "Playdate",
+      "visualBrief": "Two toy blocks and a ball",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "playdate"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "people.school-pickup",
+      "primaryPack": "people",
+      "label": "School pickup",
+      "visualBrief": "School backpack beside a gate",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "school pickup"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "people.childcare",
+      "primaryPack": "people",
+      "label": "Childcare",
+      "visualBrief": "Small toy basket and changing bag",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "childcare"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "people.reunion",
+      "primaryPack": "people",
+      "label": "Reunion",
+      "visualBrief": "Several figures gathering around a long table",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "reunion"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "people.volunteering",
+      "primaryPack": "people",
+      "label": "Volunteering",
+      "visualBrief": "Hands sorting supplies for a shared cause",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "volunteering"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "people.community",
+      "primaryPack": "people",
+      "label": "Community gathering",
+      "visualBrief": "Several small houses around a gathering space",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "community",
+        "community gathering"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "people.guest",
+      "primaryPack": "people",
+      "label": "Hosting guests",
+      "visualBrief": "Guest room key and welcome flowers",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "guest",
+        "hosting guests"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "care.doctor",
+      "primaryPack": "care",
+      "label": "Doctor appointment",
+      "visualBrief": "Stethoscope and appointment card",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "doctor",
+        "doctor appointment"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "care.dentist",
+      "primaryPack": "care",
+      "label": "Dentist",
+      "visualBrief": "Tooth model and dental mirror",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "dentist"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "care.eye-exam",
+      "primaryPack": "care",
+      "label": "Eye examination",
+      "visualBrief": "Eye-test chart with abstract symbols and glasses",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "eye exam",
+        "eye examination"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "care.vaccination",
+      "primaryPack": "care",
+      "label": "Vaccination",
+      "visualBrief": "Bandage and vaccination record card",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "vaccination"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "care.therapy",
+      "primaryPack": "care",
+      "label": "Therapy session",
+      "visualBrief": "Two comfortable chairs in a quiet room",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "therapy",
+        "therapy session"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "care.medication",
+      "primaryPack": "care",
+      "label": "Medication reminder",
+      "visualBrief": "Closed medicine container and timer",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "medication",
+        "medication reminder"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "care.physiotherapy",
+      "primaryPack": "care",
+      "label": "Physiotherapy",
+      "visualBrief": "Resistance band and treatment bench",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "physiotherapy"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "care.health-screening",
+      "primaryPack": "care",
+      "label": "Health screening",
+      "visualBrief": "Clipboard and measuring cuff",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "health screening"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "care.blood-test",
+      "primaryPack": "care",
+      "label": "Blood test",
+      "visualBrief": "Laboratory sample tube and requisition",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "blood test"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "care.hearing-check",
+      "primaryPack": "care",
+      "label": "Hearing check",
+      "visualBrief": "Hearing-test headphones",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "hearing check"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "care.personal-care",
+      "primaryPack": "care",
+      "label": "Personal care",
+      "visualBrief": "Comb, towel and care bottle",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "personal care"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "care.optician",
+      "primaryPack": "care",
+      "label": "Optician visit",
+      "visualBrief": "Spectacle frames on a fitting tray",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "optician",
+        "optician visit"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "travel.flight",
+      "primaryPack": "travel",
+      "label": "Flight",
+      "visualBrief": "Passenger airplane",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "flight"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "travel.train",
+      "primaryPack": "travel",
+      "label": "Train journey",
+      "visualBrief": "Passenger train at a platform",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "train",
+        "train journey"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "travel.road-trip",
+      "primaryPack": "travel",
+      "label": "Road trip",
+      "visualBrief": "Small car on a winding road",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "road trip"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "travel.ferry",
+      "primaryPack": "travel",
+      "label": "Ferry",
+      "visualBrief": "Passenger ferry on calm water",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "ferry"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "travel.bus",
+      "primaryPack": "travel",
+      "label": "Bus journey",
+      "visualBrief": "Coach bus at a stop",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "bus",
+        "bus journey"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "travel.hotel",
+      "primaryPack": "travel",
+      "label": "Hotel stay",
+      "visualBrief": "Hotel room key and bedside lamp",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "hotel",
+        "hotel stay"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "travel.packing",
+      "primaryPack": "travel",
+      "label": "Packing",
+      "visualBrief": "Open suitcase with neatly packed clothes",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "packing"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "travel.passport",
+      "primaryPack": "travel",
+      "label": "Travel documents",
+      "visualBrief": "Generic passport-style booklet without emblem or text",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "passport",
+        "travel documents"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "travel.arrival",
+      "primaryPack": "travel",
+      "label": "Arrival",
+      "visualBrief": "Arrival gate and inward arrow",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "arrival"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "travel.departure",
+      "primaryPack": "travel",
+      "label": "Departure",
+      "visualBrief": "Departure gate and outward arrow",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "departure"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "travel.connection",
+      "primaryPack": "travel",
+      "label": "Travel connection",
+      "visualBrief": "Two connected transport route markers",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "connection",
+        "travel connection"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "travel.car-rental",
+      "primaryPack": "travel",
+      "label": "Car rental",
+      "visualBrief": "Car keys beside a rental folder",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "car rental"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "outdoors.hiking",
+      "primaryPack": "outdoors",
+      "label": "Hiking",
+      "visualBrief": "Hiking boots and trail marker",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "hiking"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "outdoors.camping",
+      "primaryPack": "outdoors",
+      "label": "Camping",
+      "visualBrief": "Tent and camping lantern",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "camping"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "outdoors.beach-day",
+      "primaryPack": "outdoors",
+      "label": "Beach day",
+      "visualBrief": "Beach towel and small beach bag",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "beach day"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "outdoors.park-visit",
+      "primaryPack": "outdoors",
+      "label": "Park visit",
+      "visualBrief": "Park bench and a path",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "park visit"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "outdoors.mountain-trip",
+      "primaryPack": "outdoors",
+      "label": "Mountain excursion",
+      "visualBrief": "Mountain ridgeline and trail viewpoint",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "mountain trip",
+        "mountain excursion"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "outdoors.fishing",
+      "primaryPack": "outdoors",
+      "label": "Fishing",
+      "visualBrief": "Fishing rod and float",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "fishing"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "outdoors.sailing",
+      "primaryPack": "outdoors",
+      "label": "Sailing",
+      "visualBrief": "Small sailing boat",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "sailing"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "outdoors.kayaking",
+      "primaryPack": "outdoors",
+      "label": "Kayaking",
+      "visualBrief": "Kayak and paddle",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "kayaking"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "outdoors.stargazing",
+      "primaryPack": "outdoors",
+      "label": "Stargazing",
+      "visualBrief": "Small telescope under a starry sky",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "stargazing"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "outdoors.birdwatching",
+      "primaryPack": "outdoors",
+      "label": "Birdwatching",
+      "visualBrief": "Binoculars and bird silhouette",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "birdwatching"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "outdoors.nature-walk",
+      "primaryPack": "outdoors",
+      "label": "Nature walk",
+      "visualBrief": "Woodland path and walking shoes",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "nature walk"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "outdoors.campfire",
+      "primaryPack": "outdoors",
+      "label": "Campfire",
+      "visualBrief": "Small contained outdoor campfire",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "campfire"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "fitness.running",
+      "primaryPack": "fitness",
+      "label": "Running",
+      "visualBrief": "Running shoes",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "running"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "fitness.cycling",
+      "primaryPack": "fitness",
+      "label": "Cycling",
+      "visualBrief": "Bicycle and helmet",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "cycling"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "fitness.swimming",
+      "primaryPack": "fitness",
+      "label": "Swimming",
+      "visualBrief": "Swim goggles and lane float",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "swimming"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "fitness.strength",
+      "primaryPack": "fitness",
+      "label": "Strength training",
+      "visualBrief": "Pair of dumbbells",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "strength",
+        "strength training"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "fitness.yoga",
+      "primaryPack": "fitness",
+      "label": "Yoga",
+      "visualBrief": "Yoga mat and calm pose silhouette",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "yoga"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "fitness.pilates",
+      "primaryPack": "fitness",
+      "label": "Pilates",
+      "visualBrief": "Pilates ring and mat",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "pilates"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "fitness.tennis",
+      "primaryPack": "fitness",
+      "label": "Tennis",
+      "visualBrief": "Tennis racket and ball",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "tennis"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "fitness.football",
+      "primaryPack": "fitness",
+      "label": "Football",
+      "visualBrief": "Football and goal net",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "football"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "fitness.basketball",
+      "primaryPack": "fitness",
+      "label": "Basketball",
+      "visualBrief": "Basketball and hoop",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "basketball"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "fitness.dance",
+      "primaryPack": "fitness",
+      "label": "Dance class",
+      "visualBrief": "Dance shoes and movement ribbons",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "dance",
+        "dance class"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "fitness.climbing",
+      "primaryPack": "fitness",
+      "label": "Climbing",
+      "visualBrief": "Climbing holds and climbing shoe",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "climbing"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "fitness.skating",
+      "primaryPack": "fitness",
+      "label": "Skating",
+      "visualBrief": "Pair of ice skates",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "skating"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "leisure.board-game",
+      "primaryPack": "leisure",
+      "label": "Board game",
+      "visualBrief": "Board, dice and playing pieces",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "board game"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "leisure.puzzle",
+      "primaryPack": "leisure",
+      "label": "Puzzle",
+      "visualBrief": "Several jigsaw pieces",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "puzzle"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "leisure.gaming",
+      "primaryPack": "leisure",
+      "label": "Gaming",
+      "visualBrief": "Generic game controller",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "gaming"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "leisure.movie-night",
+      "primaryPack": "leisure",
+      "label": "Movie night",
+      "visualBrief": "Popcorn tub and film ticket",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "movie night"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "leisure.concert",
+      "primaryPack": "leisure",
+      "label": "Concert",
+      "visualBrief": "Stage lights and concert ticket",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "concert"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "leisure.theatre",
+      "primaryPack": "leisure",
+      "label": "Theatre",
+      "visualBrief": "Theatre curtain and ticket",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "theatre"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "leisure.museum",
+      "primaryPack": "leisure",
+      "label": "Museum visit",
+      "visualBrief": "Museum gallery display",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "museum",
+        "museum visit"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "leisure.exhibition",
+      "primaryPack": "leisure",
+      "label": "Exhibition visit",
+      "visualBrief": "Two framed artworks on a gallery wall",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "exhibition",
+        "exhibition visit"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "leisure.reading",
+      "primaryPack": "leisure",
+      "label": "Reading for pleasure",
+      "visualBrief": "Novel and cozy armchair",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "reading",
+        "reading for pleasure"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "leisure.crafts",
+      "primaryPack": "leisure",
+      "label": "Craft session",
+      "visualBrief": "Scissors, glue and craft paper",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "crafts",
+        "craft session"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "leisure.knitting",
+      "primaryPack": "leisure",
+      "label": "Knitting",
+      "visualBrief": "Yarn and knitting needles",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "knitting"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "leisure.photography",
+      "primaryPack": "leisure",
+      "label": "Photography outing",
+      "visualBrief": "Camera and a scenic print",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "photography",
+        "photography outing"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "rest.meditation",
+      "primaryPack": "rest",
+      "label": "Meditation",
+      "visualBrief": "Meditation cushion and smooth stone",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "meditation"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "rest.spa",
+      "primaryPack": "rest",
+      "label": "Spa visit",
+      "visualBrief": "Rolled towels and spa stones",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "spa",
+        "spa visit"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "rest.nap",
+      "primaryPack": "rest",
+      "label": "Nap",
+      "visualBrief": "Small cushion with a sleeping moon motif",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "nap"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "rest.day-off",
+      "primaryPack": "rest",
+      "label": "Day off",
+      "visualBrief": "Hammock and blank day card",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "day off"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "rest.digital-detox",
+      "primaryPack": "rest",
+      "label": "Digital detox",
+      "visualBrief": "Phone turned face down beside a leaf",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "digital detox"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "rest.journaling",
+      "primaryPack": "rest",
+      "label": "Journaling",
+      "visualBrief": "Personal diary with a closed elastic strap",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "journaling"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "rest.breathing",
+      "primaryPack": "rest",
+      "label": "Breathing exercise",
+      "visualBrief": "Soft concentric breathing rings",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "breathing",
+        "breathing exercise"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "rest.retreat",
+      "primaryPack": "rest",
+      "label": "Quiet retreat",
+      "visualBrief": "Small cabin in peaceful surroundings",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "retreat",
+        "quiet retreat"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "rest.slow-morning",
+      "primaryPack": "rest",
+      "label": "Slow morning",
+      "visualBrief": "Sunlight on a windowsill and slippers",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "slow morning"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "rest.bath",
+      "primaryPack": "rest",
+      "label": "Bath",
+      "visualBrief": "Bathtub with foam",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "bath"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "rest.sauna",
+      "primaryPack": "rest",
+      "label": "Sauna",
+      "visualBrief": "Wooden sauna bucket and ladle",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "sauna"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "rest.quiet-time",
+      "primaryPack": "rest",
+      "label": "Quiet time",
+      "visualBrief": "Comfortable chair beside a reading lamp",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "quiet time"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "spring.bud",
+      "primaryPack": "spring",
+      "label": "New bud",
+      "visualBrief": "Small twig with swelling green buds",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "bud",
+        "new bud"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "spring.crocus",
+      "primaryPack": "spring",
+      "label": "Crocus",
+      "visualBrief": "Purple crocus flowers",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "crocus"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "spring.tulip",
+      "primaryPack": "spring",
+      "label": "Tulip",
+      "visualBrief": "Two colorful tulips",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "tulip"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "spring.cherry-blossom",
+      "primaryPack": "spring",
+      "label": "Cherry blossom",
+      "visualBrief": "Pink cherry blossom cluster",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "cherry blossom"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "spring.daffodil",
+      "primaryPack": "spring",
+      "label": "Daffodil",
+      "visualBrief": "Golden daffodil",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "daffodil"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "spring.spring-rain",
+      "primaryPack": "spring",
+      "label": "Spring rain",
+      "visualBrief": "Fine rain drops over new green leaves",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "spring rain"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "spring.seedling",
+      "primaryPack": "spring",
+      "label": "Seedling",
+      "visualBrief": "Young green seedling emerging from soil",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "seedling"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "spring.nest",
+      "primaryPack": "spring",
+      "label": "Bird nest",
+      "visualBrief": "Small nest with eggs",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "nest",
+        "bird nest"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "spring.ladybird",
+      "primaryPack": "spring",
+      "label": "Ladybird",
+      "visualBrief": "Red ladybird on a green leaf",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "ladybird"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "spring.butterfly",
+      "primaryPack": "spring",
+      "label": "Butterfly",
+      "visualBrief": "Delicate butterfly",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "butterfly"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "spring.spring-sunrise",
+      "primaryPack": "spring",
+      "label": "Spring sunrise",
+      "visualBrief": "Fresh pale sunrise above green fields",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "spring sunrise"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "spring.lily-of-the-valley",
+      "primaryPack": "spring",
+      "label": "Lily of the valley",
+      "visualBrief": "Tiny bell-shaped white flowers",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "lily of the valley"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "summer.summer-sun",
+      "primaryPack": "summer",
+      "label": "Summer sun",
+      "visualBrief": "Warm round golden sun",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "summer sun"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "summer.seashell",
+      "primaryPack": "summer",
+      "label": "Seashell",
+      "visualBrief": "Curved cream seashell",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "seashell"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "summer.sandcastle",
+      "primaryPack": "summer",
+      "label": "Sandcastle",
+      "visualBrief": "Small sandcastle with a plain flag shape",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "sandcastle"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "summer.watermelon",
+      "primaryPack": "summer",
+      "label": "Watermelon",
+      "visualBrief": "Fresh watermelon slice",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "watermelon"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "summer.sunflower",
+      "primaryPack": "summer",
+      "label": "Sunflower",
+      "visualBrief": "Bright sunflower",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "sunflower"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "summer.palm",
+      "primaryPack": "summer",
+      "label": "Palm tree",
+      "visualBrief": "Small curved palm tree",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "palm",
+        "palm tree"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "summer.sunglasses",
+      "primaryPack": "summer",
+      "label": "Sunglasses",
+      "visualBrief": "Colorful sunglasses",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "sunglasses"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "summer.sunhat",
+      "primaryPack": "summer",
+      "label": "Sunhat",
+      "visualBrief": "Straw sunhat",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "sunhat"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "summer.beach-umbrella",
+      "primaryPack": "summer",
+      "label": "Beach umbrella",
+      "visualBrief": "Striped beach umbrella",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "beach umbrella"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "summer.firefly",
+      "primaryPack": "summer",
+      "label": "Firefly",
+      "visualBrief": "Glowing firefly in twilight",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "firefly"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "summer.summer-storm",
+      "primaryPack": "summer",
+      "label": "Summer storm",
+      "visualBrief": "Summer storm cloud with rain",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "summer storm"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "summer.berries",
+      "primaryPack": "summer",
+      "label": "Summer berries",
+      "visualBrief": "Small group of ripe berries",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "berries",
+        "summer berries"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "autumn.maple-leaf",
+      "primaryPack": "autumn",
+      "label": "Maple leaf",
+      "visualBrief": "Orange maple leaf",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "maple leaf"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "autumn.acorn",
+      "primaryPack": "autumn",
+      "label": "Acorn",
+      "visualBrief": "Acorns with textured caps",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "acorn"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "autumn.chestnut",
+      "primaryPack": "autumn",
+      "label": "Chestnut",
+      "visualBrief": "Chestnut and spiky shell",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "chestnut"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "autumn.pumpkin",
+      "primaryPack": "autumn",
+      "label": "Harvest pumpkin",
+      "visualBrief": "Plain orange pumpkin with stem, not carved",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "pumpkin",
+        "harvest pumpkin"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "autumn.pinecone",
+      "primaryPack": "autumn",
+      "label": "Pinecone",
+      "visualBrief": "Brown pinecone",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "pinecone"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "autumn.mushrooms",
+      "primaryPack": "autumn",
+      "label": "Mushrooms",
+      "visualBrief": "Two woodland mushrooms",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "mushrooms"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "autumn.harvest-basket",
+      "primaryPack": "autumn",
+      "label": "Harvest basket",
+      "visualBrief": "Basket of autumn produce",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "harvest basket"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "autumn.fog",
+      "primaryPack": "autumn",
+      "label": "Autumn fog",
+      "visualBrief": "Misty hill and bare tree silhouette",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "fog",
+        "autumn fog"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "autumn.ginkgo",
+      "primaryPack": "autumn",
+      "label": "Ginkgo leaf",
+      "visualBrief": "Golden fan-shaped ginkgo leaf",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "ginkgo",
+        "ginkgo leaf"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "autumn.orchard",
+      "primaryPack": "autumn",
+      "label": "Apple orchard",
+      "visualBrief": "Small apple branch with ripe fruit",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "orchard",
+        "apple orchard"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "autumn.scarf",
+      "primaryPack": "autumn",
+      "label": "Autumn scarf",
+      "visualBrief": "Folded autumn-colored scarf",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "scarf",
+        "autumn scarf"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "autumn.rain-boots",
+      "primaryPack": "autumn",
+      "label": "Rain boots",
+      "visualBrief": "Pair of rain boots with puddle",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "rain boots"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "winter.snowflake",
+      "primaryPack": "winter",
+      "label": "Snowflake",
+      "visualBrief": "Geometric ice crystal",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "snowflake"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "winter.snowman",
+      "primaryPack": "winter",
+      "label": "Snowman",
+      "visualBrief": "Small cheerful snowman",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "snowman"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "winter.icicle",
+      "primaryPack": "winter",
+      "label": "Icicles",
+      "visualBrief": "Three sparkling icicles",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "icicle",
+        "icicles"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "winter.frost",
+      "primaryPack": "winter",
+      "label": "Frost",
+      "visualBrief": "Frost crystals on a bare twig",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "frost"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "winter.snowy-fir",
+      "primaryPack": "winter",
+      "label": "Snow-covered fir",
+      "visualBrief": "Fir tree laden with snow",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "snowy fir",
+        "snow-covered fir"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "winter.mittens",
+      "primaryPack": "winter",
+      "label": "Mittens",
+      "visualBrief": "Pair of knitted mittens",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "mittens"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "winter.winter-hat",
+      "primaryPack": "winter",
+      "label": "Winter hat",
+      "visualBrief": "Knitted hat with pompom",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "winter hat"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "winter.sled",
+      "primaryPack": "winter",
+      "label": "Sled",
+      "visualBrief": "Wooden winter sled",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "sled"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "winter.fireplace",
+      "primaryPack": "winter",
+      "label": "Fireplace",
+      "visualBrief": "Cozy small fireplace",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "fireplace"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "winter.winter-lantern",
+      "primaryPack": "winter",
+      "label": "Winter lantern",
+      "visualBrief": "Warm lantern in snow",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "winter lantern"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "winter.hot-water-bottle",
+      "primaryPack": "winter",
+      "label": "Hot-water bottle",
+      "visualBrief": "Knitted-covered hot-water bottle",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "hot water bottle",
+        "hot-water bottle"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "winter.snow-globe",
+      "primaryPack": "winter",
+      "label": "Snow globe",
+      "visualBrief": "Glass snow globe with a simple winter landscape",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "snow globe"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "festivities.new-year",
+      "primaryPack": "festivities",
+      "label": "New Year",
+      "visualBrief": "Fireworks and a clock without numerals",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "new year"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "festivities.lunar-new-year",
+      "primaryPack": "festivities",
+      "label": "Lunar New Year",
+      "visualBrief": "Red lantern and auspicious citrus, culturally respectful",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "lunar new year"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "festivities.easter",
+      "primaryPack": "festivities",
+      "label": "Easter",
+      "visualBrief": "Decorated eggs in a small basket",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "easter"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "festivities.christmas",
+      "primaryPack": "festivities",
+      "label": "Christmas",
+      "visualBrief": "Decorated evergreen tree",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "christmas"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "festivities.hanukkah",
+      "primaryPack": "festivities",
+      "label": "Hanukkah",
+      "visualBrief": "Nine-branched hanukkiah with appropriate candle arrangement",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "hanukkah"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "festivities.diwali",
+      "primaryPack": "festivities",
+      "label": "Diwali",
+      "visualBrief": "Small lit diya lamps",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "diwali"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "festivities.eid-al-fitr",
+      "primaryPack": "festivities",
+      "label": "Eid al-Fitr",
+      "visualBrief": "Festive lantern and sweets",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "eid al fitr",
+        "eid al-fitr"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "festivities.eid-al-adha",
+      "primaryPack": "festivities",
+      "label": "Eid al-Adha",
+      "visualBrief": "Gift of shared food on a festive tray",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "eid al adha",
+        "eid al-adha"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "festivities.halloween",
+      "primaryPack": "festivities",
+      "label": "Halloween",
+      "visualBrief": "Carved jack-o-lantern",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "halloween"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "festivities.thanksgiving",
+      "primaryPack": "festivities",
+      "label": "Thanksgiving",
+      "visualBrief": "Seasonal communal feast centerpiece",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "thanksgiving"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "festivities.vesak",
+      "primaryPack": "festivities",
+      "label": "Vesak",
+      "visualBrief": "Lotus and festival lantern",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "vesak"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "festivities.nowruz",
+      "primaryPack": "festivities",
+      "label": "Nowruz",
+      "visualBrief": "Carefully depicted haft-sin-inspired festive table",
+      "defaultCollection": "illustrated",
+      "status": "planned",
+      "searchTerms": [
+        "nowruz"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "celebrations.birthday",
+      "primaryPack": "celebrations",
+      "label": "Birthday",
+      "visualBrief": "Small birthday cake with candles",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "birthday"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "celebrations.anniversary",
+      "primaryPack": "celebrations",
+      "label": "Anniversary",
+      "visualBrief": "Two intertwined rings and a flower",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "anniversary"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "celebrations.wedding",
+      "primaryPack": "celebrations",
+      "label": "Wedding",
+      "visualBrief": "Wedding floral arch and rings",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "wedding"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "celebrations.engagement",
+      "primaryPack": "celebrations",
+      "label": "Engagement",
+      "visualBrief": "Open engagement ring box",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "engagement"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "celebrations.new-baby",
+      "primaryPack": "celebrations",
+      "label": "New baby",
+      "visualBrief": "Tiny baby booties",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "new baby"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "celebrations.housewarming",
+      "primaryPack": "celebrations",
+      "label": "Housewarming",
+      "visualBrief": "Small house and wrapped housewarming gift",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "housewarming"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "celebrations.retirement",
+      "primaryPack": "celebrations",
+      "label": "Retirement",
+      "visualBrief": "Leisure hat and celebratory card",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "retirement"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "celebrations.promotion",
+      "primaryPack": "celebrations",
+      "label": "Promotion",
+      "visualBrief": "Upward career step and congratulations card",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "promotion"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "celebrations.party",
+      "primaryPack": "celebrations",
+      "label": "Party",
+      "visualBrief": "Party hat and confetti",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "party"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "celebrations.congratulations",
+      "primaryPack": "celebrations",
+      "label": "Congratulations",
+      "visualBrief": "Open congratulatory card with a celebratory flourish",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "congratulations"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "celebrations.personal-achievement",
+      "primaryPack": "celebrations",
+      "label": "Personal achievement",
+      "visualBrief": "Small trophy on a pedestal",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "personal achievement"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "celebrations.farewell",
+      "primaryPack": "celebrations",
+      "label": "Farewell",
+      "visualBrief": "Farewell card and waving hand",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "farewell"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "emotions.joy",
+      "primaryPack": "emotions",
+      "label": "Joy",
+      "visualBrief": "Radiant smiling face in a small sunburst shape",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "joy"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "emotions.calm",
+      "primaryPack": "emotions",
+      "label": "Calm",
+      "visualBrief": "Peaceful face with soft ripples",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "calm"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "emotions.pride",
+      "primaryPack": "emotions",
+      "label": "Pride",
+      "visualBrief": "Content face with upright posture and subtle laurel",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "pride"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "emotions.gratitude",
+      "primaryPack": "emotions",
+      "label": "Gratitude",
+      "visualBrief": "Hands gently holding a small heart",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "gratitude"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "emotions.affection",
+      "primaryPack": "emotions",
+      "label": "Affection",
+      "visualBrief": "Two figures embracing",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "affection"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "emotions.hope",
+      "primaryPack": "emotions",
+      "label": "Hope",
+      "visualBrief": "Warm light at the end of a little pathway",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "hope"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "emotions.excitement",
+      "primaryPack": "emotions",
+      "label": "Excitement",
+      "visualBrief": "Wide-eyed cheerful expression with small motion marks",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "excitement"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "emotions.surprise",
+      "primaryPack": "emotions",
+      "label": "Surprise",
+      "visualBrief": "Delighted surprised face",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "surprise"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "emotions.tiredness",
+      "primaryPack": "emotions",
+      "label": "Tiredness",
+      "visualBrief": "Sleepy expression with drooping eyelids",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "tiredness"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "emotions.sadness",
+      "primaryPack": "emotions",
+      "label": "Sadness",
+      "visualBrief": "Quiet sad expression with a single tear",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "sadness"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "emotions.stress",
+      "primaryPack": "emotions",
+      "label": "Stress",
+      "visualBrief": "Overloaded figure with tangled thought lines",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "stress"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "emotions.reflection",
+      "primaryPack": "emotions",
+      "label": "Reflection",
+      "visualBrief": "Thoughtful figure resting chin on hand",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "reflection"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "little-joys.heart",
+      "primaryPack": "little-joys",
+      "label": "Heart",
+      "visualBrief": "Puffy red heart",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "heart"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "little-joys.star",
+      "primaryPack": "little-joys",
+      "label": "Star",
+      "visualBrief": "Golden five-point star",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "star"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "little-joys.rainbow",
+      "primaryPack": "little-joys",
+      "label": "Rainbow",
+      "visualBrief": "Small softly curved rainbow",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "rainbow"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "little-joys.sparkles",
+      "primaryPack": "little-joys",
+      "label": "Sparkles",
+      "visualBrief": "Cluster of three glowing starbursts",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "sparkles"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "little-joys.clover",
+      "primaryPack": "little-joys",
+      "label": "Four-leaf clover",
+      "visualBrief": "Bright green four-leaf clover",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "clover",
+        "four-leaf clover"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "little-joys.bow",
+      "primaryPack": "little-joys",
+      "label": "Bow",
+      "visualBrief": "Decorative tied ribbon bow",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "bow"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "little-joys.paper-plane",
+      "primaryPack": "little-joys",
+      "label": "Paper plane",
+      "visualBrief": "Folded paper airplane",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "paper plane"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "little-joys.cloud",
+      "primaryPack": "little-joys",
+      "label": "Cloud",
+      "visualBrief": "Soft little white cloud",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "cloud"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "little-joys.bubbles",
+      "primaryPack": "little-joys",
+      "label": "Bubbles",
+      "visualBrief": "Three iridescent soap bubbles",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "bubbles"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "little-joys.crescent",
+      "primaryPack": "little-joys",
+      "label": "Crescent moon",
+      "visualBrief": "Small golden crescent",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "crescent",
+        "crescent moon"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "little-joys.horseshoe",
+      "primaryPack": "little-joys",
+      "label": "Lucky horseshoe",
+      "visualBrief": "Polished lucky horseshoe",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "horseshoe",
+        "lucky horseshoe"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "little-joys.gem",
+      "primaryPack": "little-joys",
+      "label": "Gem",
+      "visualBrief": "Small faceted colorful gemstone",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "gem"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "animals.fox",
+      "primaryPack": "animals",
+      "label": "Fox",
+      "visualBrief": "Original small red fox, not a branded or existing character",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "fox"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "animals.cat",
+      "primaryPack": "animals",
+      "label": "Cat",
+      "visualBrief": "Small domestic cat",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "cat"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "animals.dog",
+      "primaryPack": "animals",
+      "label": "Dog",
+      "visualBrief": "Small friendly dog",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "dog"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "animals.rabbit",
+      "primaryPack": "animals",
+      "label": "Rabbit",
+      "visualBrief": "Rabbit with upright ears",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "rabbit"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "animals.hedgehog",
+      "primaryPack": "animals",
+      "label": "Hedgehog",
+      "visualBrief": "Round little hedgehog",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "hedgehog"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "animals.owl",
+      "primaryPack": "animals",
+      "label": "Owl",
+      "visualBrief": "Small owl on a twig",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "owl"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "animals.bee",
+      "primaryPack": "animals",
+      "label": "Bee",
+      "visualBrief": "Rounded honeybee",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "bee"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "animals.squirrel",
+      "primaryPack": "animals",
+      "label": "Squirrel",
+      "visualBrief": "Squirrel with curled tail",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "squirrel"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "animals.dolphin",
+      "primaryPack": "animals",
+      "label": "Dolphin",
+      "visualBrief": "Playful dolphin",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "dolphin"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "animals.deer",
+      "primaryPack": "animals",
+      "label": "Deer",
+      "visualBrief": "Gentle young deer",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "deer"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "animals.bear",
+      "primaryPack": "animals",
+      "label": "Bear",
+      "visualBrief": "Small brown bear",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "bear"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "animals.penguin",
+      "primaryPack": "animals",
+      "label": "Penguin",
+      "visualBrief": "Round little penguin",
+      "defaultCollection": "playful-3d",
+      "status": "planned",
+      "searchTerms": [
+        "penguin"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "stationery.washi",
+      "primaryPack": "stationery",
+      "label": "Washi tape",
+      "visualBrief": "Short patterned washi tape strip",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "washi",
+        "washi tape"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "stationery.paperclip",
+      "primaryPack": "stationery",
+      "label": "Paperclip",
+      "visualBrief": "Decorative brass paperclip",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "paperclip"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "stationery.pin",
+      "primaryPack": "stationery",
+      "label": "Pushpin",
+      "visualBrief": "Small colorful pushpin",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "pin",
+        "pushpin"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "stationery.postage-stamp",
+      "primaryPack": "stationery",
+      "label": "Postage stamp",
+      "visualBrief": "Fictional decorative postage stamp with no country or value",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "postage stamp"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "stationery.tab",
+      "primaryPack": "stationery",
+      "label": "Index tab",
+      "visualBrief": "Small pastel paper index tab",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "tab",
+        "index tab"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "stationery.ribbon-tail",
+      "primaryPack": "stationery",
+      "label": "Ribbon tail",
+      "visualBrief": "Decorative loose ribbon tail",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "ribbon tail"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "stationery.torn-paper",
+      "primaryPack": "stationery",
+      "label": "Torn paper",
+      "visualBrief": "Small torn-edge paper patch",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "torn paper"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "stationery.corner-flourish",
+      "primaryPack": "stationery",
+      "label": "Corner flourish",
+      "visualBrief": "Delicate ornamental corner",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "corner flourish"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "stationery.botanical-sprig",
+      "primaryPack": "stationery",
+      "label": "Botanical sprig",
+      "visualBrief": "Neutral leafy decorative sprig",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "botanical sprig"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "stationery.ink-splash",
+      "primaryPack": "stationery",
+      "label": "Ink splash",
+      "visualBrief": "Small decorative watercolor ink splash",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "ink splash"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "stationery.bookmark",
+      "primaryPack": "stationery",
+      "label": "Bookmark",
+      "visualBrief": "Decorative bookmark with tassel",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "bookmark"
+      ],
+      "assetIDs": []
+    },
+    {
+      "id": "stationery.seal",
+      "primaryPack": "stationery",
+      "label": "Wax seal",
+      "visualBrief": "Unlettered ornamental wax seal",
+      "defaultCollection": "editorial",
+      "status": "planned",
+      "searchTerms": [
+        "seal",
+        "wax seal"
+      ],
+      "assetIDs": []
+    }
+  ],
+  "collections": [
+    {
+      "id": "business-studio",
+      "label": "Business Studio",
+      "description": "Restrained premium miniature editorial object illustrations; sober, professional and legible, no cartoons or logo marks.",
+      "palette": "navy, slate, warm white, muted teal, restrained ochre accents",
+      "treatment": "flat or subtly dimensional cut-paper, fine contours, modest texture, no readable text",
+      "avoid": "faces except unavoidable human figures, oversized white outline, brand marks, exaggerated gradients, emoji imitation"
+    },
+    {
+      "id": "editorial",
+      "label": "Editorial",
+      "description": "Refined stationery illustrations with a calm warm-paper character.",
+      "palette": "warm cream, muted olive, terracotta, dusty blue, charcoal",
+      "treatment": "subtle paper texture, deliberate silhouettes, balanced cutout border",
+      "avoid": "busy backgrounds, illegible typography, excessive shading"
+    },
+    {
+      "id": "illustrated",
+      "label": "Illustrated",
+      "description": "Original hand-painted miniature gouache or watercolor illustrations.",
+      "palette": "harmonious natural colors, clear midtone contrast",
+      "treatment": "matte pigment texture, simplified recognizable silhouette, coherent cutout edge",
+      "avoid": "busy scenic backdrop, tiny detail needed for recognition"
+    },
+    {
+      "id": "playful-3d",
+      "label": "Playful 3D",
+      "description": "Original soft dimensional miniatures; cheerful but not a clone of any platform's emoji set.",
+      "palette": "balanced bright color, restrained shadows",
+      "treatment": "soft clay-like form, rounded shapes, isolated silhouette",
+      "avoid": "third-party characters, identifiable platform emoji styling, photographic background"
+    }
+  ],
+  "assets": []
+}
