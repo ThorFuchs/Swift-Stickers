@@ -22,7 +22,8 @@ and four collections, and the nine P01 *Executive Meetings* variants in two asse
 revision 1 from the design source and revision 2 with a fully opaque body. Identities, labels, search
 terms, digests and provenance come from
 [Swift-Graphics-Design at f37d137](https://github.com/ThorFuchs/Swift-Graphics-Design/blob/f37d13760d7980f4716add0dc89656b4e5244676/Design/Stickers/Production/R1/P01/manifest.json).
-`Tools/import_catalog.py` rebuilds it, and CI checks that it still matches that commit.
+`Tools/import_catalog.py` rebuilds it from unchanged copies of the two source files in
+`Tools/DesignSource`, and CI checks that it still matches them.
 
 **No variant is admitted.** All P01 variants are test data: rights, notice, labels and the
 artwork decision are pending, and the measured checks found open problems (see

@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     container:
-      # Official swift:6.4.2-noble image, as in Swift-ZIP and Swift-DocStudio.
+      # Official swift:6.4.2-noble image, as in Swift-ZIP.
       image: swift@sha256:23d9b28ad97fb1cf1999edc3a0cb265ee915ed42299a9344e7173d5a6d2b05f4
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -38,13 +38,9 @@ jobs:
           swift run --package-path Clients/ZlibNeighbor review-host
       - name: Host with ZIPDeflate and ProjectArchive (Swift-ZIP 0.1.0)
         run: Scripts/check-archive-host.sh 0.1.0 a09ae27b6ee2fdf6079ed7770bc1fbf6c9bdb32c
-      - name: Catalogue matches its pinned design source
+      - name: Catalogue matches its recorded design source
         run: |
-          git init -q "$RUNNER_TEMP/design"
-          git -C "$RUNNER_TEMP/design" remote add origin https://github.com/ThorFuchs/Swift-Graphics-Design
-          git -C "$RUNNER_TEMP/design" fetch -q --depth 1 --filter=blob:none origin f37d13760d7980f4716add0dc89656b4e5244676
-          python3 Tools/import_catalog.py --design "$RUNNER_TEMP/design" \
-            --commit f37d13760d7980f4716add0dc89656b4e5244676 --evidence Tools/p01-evidence.json --extra Tools/p01-r2.json \
+          python3 Tools/import_catalog.py --evidence Tools/p01-evidence.json --extra Tools/p01-r2.json \
             --output "$RUNNER_TEMP/catalog.json"
           # The checkout has no .git (git is installed after it), so compare the files directly.
           cmp Sources/StickerCatalog/Resources/catalog.json "$RUNNER_TEMP/catalog.json"

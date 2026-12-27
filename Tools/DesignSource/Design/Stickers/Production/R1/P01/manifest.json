@@ -1,0 +1,460 @@
+{
+  "manifestVersion": 1,
+  "pilotGroup": "P01",
+  "title": "Executive Meetings",
+  "status": "review-candidate",
+  "catalog": {
+    "revision": 1,
+    "repository": "ThorFuchs/Swift-Graphics-Design",
+    "commit": "2673514612842468de5bb1edf571052cf6980099",
+    "catalogGitBlob": "e929a9b4a18ad3e9dcfd3ecdd3d87728a6ed0ccb",
+    "productionPlanGitBlob": "6e924711f4711287349ef036344561fb90b78c8b"
+  },
+  "generation": {
+    "tool": "ChatGPT ImageGen",
+    "date": "2026-12-16",
+    "briefRevision": 2,
+    "promptFile": "source/generation-brief.md",
+    "initialStudySha256": "a5d6f35e3a01fd333447f095e14bc0494889d6a32b5e6e4e6f0a18ce620d8420",
+    "source": {
+      "file": "source/Executive-Meetings-source-sheet.png",
+      "sha256": "d8d3f5c1ac9ba7f060f2f59581c559139437aa827fbdb351560fcc3172879832",
+      "width": 1254,
+      "height": 1254
+    }
+  },
+  "packageCandidateBytes": 1410354,
+  "smallSizeEvidence": {
+    "file": "review/Executive-Meetings-size-proof.png",
+    "sha256": "939edb0ad87796339f44df2252bfe2cc8c9e187c982b19fa415be7d9c5c2b35c",
+    "sizesPx": [
+      24,
+      32,
+      48,
+      64,
+      128
+    ],
+    "backgrounds": [
+      "light calendar",
+      "dark calendar"
+    ]
+  },
+  "reviewerDecision": "pending",
+  "rightsNoticeReview": "pending",
+  "assets": [
+    {
+      "assetID": "meetings.one-to-one@business-studio@1",
+      "selector": {
+        "motif": "meetings.one-to-one",
+        "collection": "business-studio",
+        "revision": 1
+      },
+      "status": "review-candidate",
+      "accessibilityLabel": {
+        "locale": "en",
+        "text": "One-to-one"
+      },
+      "catalogVisualBrief": "Two facing chairs and a small shared table",
+      "row": 1,
+      "column": 1,
+      "sourceSheetBoundsPx": [
+        37,
+        159,
+        402,
+        368
+      ],
+      "sourceArtworkWidth": 365,
+      "sourceArtworkHeight": 209,
+      "packageCandidate": {
+        "file": "assets/business-studio/meetings/one-to-one.png",
+        "format": "PNG",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "sRGB",
+        "pixelFormat": "RGBA8",
+        "byteCount": 105592,
+        "sha256": "2fd3362a738257e30a53f5c231dae1171d52d39504e675927d627c9da1e958d9",
+        "alphaBoundsPx": [
+          43,
+          134,
+          469,
+          378
+        ],
+        "opticalBoundsPx": [
+          45,
+          135,
+          467,
+          376
+        ]
+      }
+    },
+    {
+      "assetID": "meetings.team-sync@business-studio@1",
+      "selector": {
+        "motif": "meetings.team-sync",
+        "collection": "business-studio",
+        "revision": 1
+      },
+      "status": "review-candidate",
+      "accessibilityLabel": {
+        "locale": "en",
+        "text": "Team sync"
+      },
+      "catalogVisualBrief": "Three notebooks arranged around a round table",
+      "row": 1,
+      "column": 2,
+      "sourceSheetBoundsPx": [
+        468,
+        98,
+        781,
+        406
+      ],
+      "sourceArtworkWidth": 313,
+      "sourceArtworkHeight": 308,
+      "packageCandidate": {
+        "file": "assets/business-studio/meetings/team-sync.png",
+        "format": "PNG",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "sRGB",
+        "pixelFormat": "RGBA8",
+        "byteCount": 186685,
+        "sha256": "0c435f9d84847746248ae93fe55bb1297de15a5ee4b4a9b9fdccdf82b7d0c86f",
+        "alphaBoundsPx": [
+          43,
+          46,
+          469,
+          465
+        ],
+        "opticalBoundsPx": [
+          46,
+          55,
+          467,
+          463
+        ]
+      }
+    },
+    {
+      "assetID": "meetings.workshop@business-studio@1",
+      "selector": {
+        "motif": "meetings.workshop",
+        "collection": "business-studio",
+        "revision": 1
+      },
+      "status": "review-candidate",
+      "accessibilityLabel": {
+        "locale": "en",
+        "text": "Workshop"
+      },
+      "catalogVisualBrief": "A wall of colored sticky notes and workshop cards",
+      "row": 1,
+      "column": 3,
+      "sourceSheetBoundsPx": [
+        884,
+        58,
+        1205,
+        411
+      ],
+      "sourceArtworkWidth": 321,
+      "sourceArtworkHeight": 353,
+      "packageCandidate": {
+        "file": "assets/business-studio/meetings/workshop.png",
+        "format": "PNG",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "sRGB",
+        "pixelFormat": "RGBA8",
+        "byteCount": 158586,
+        "sha256": "e9444dd40b98bfe2316df0a3e9154d9297419d5e0f35a815564f989df4c530c2",
+        "alphaBoundsPx": [
+          62,
+          43,
+          449,
+          469
+        ],
+        "opticalBoundsPx": [
+          64,
+          45,
+          447,
+          466
+        ]
+      }
+    },
+    {
+      "assetID": "meetings.board-meeting@business-studio@1",
+      "selector": {
+        "motif": "meetings.board-meeting",
+        "collection": "business-studio",
+        "revision": 1
+      },
+      "status": "review-candidate",
+      "accessibilityLabel": {
+        "locale": "en",
+        "text": "Board meeting"
+      },
+      "catalogVisualBrief": "Executive conference table with a document at each seat",
+      "row": 2,
+      "column": 1,
+      "sourceSheetBoundsPx": [
+        31,
+        492,
+        395,
+        781
+      ],
+      "sourceArtworkWidth": 364,
+      "sourceArtworkHeight": 289,
+      "packageCandidate": {
+        "file": "assets/business-studio/meetings/board-meeting.png",
+        "format": "PNG",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "sRGB",
+        "pixelFormat": "RGBA8",
+        "byteCount": 196104,
+        "sha256": "7378981495cdcf1e799912d037754d78567e3e3095a5cad9d1a0dd0d43be0063",
+        "alphaBoundsPx": [
+          43,
+          87,
+          469,
+          425
+        ],
+        "opticalBoundsPx": [
+          45,
+          90,
+          467,
+          424
+        ]
+      }
+    },
+    {
+      "assetID": "meetings.stand-up@business-studio@1",
+      "selector": {
+        "motif": "meetings.stand-up",
+        "collection": "business-studio",
+        "revision": 1
+      },
+      "status": "review-candidate",
+      "accessibilityLabel": {
+        "locale": "en",
+        "text": "Daily stand-up"
+      },
+      "catalogVisualBrief": "Three standing figures beside a compact task board",
+      "row": 2,
+      "column": 2,
+      "sourceSheetBoundsPx": [
+        442,
+        507,
+        812,
+        783
+      ],
+      "sourceArtworkWidth": 370,
+      "sourceArtworkHeight": 276,
+      "packageCandidate": {
+        "file": "assets/business-studio/meetings/stand-up.png",
+        "format": "PNG",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "sRGB",
+        "pixelFormat": "RGBA8",
+        "byteCount": 143885,
+        "sha256": "121e059a2adf7869ad5fea3a370588223f88d165dd52dd5219cf410ff114d036",
+        "alphaBoundsPx": [
+          43,
+          97,
+          469,
+          415
+        ],
+        "opticalBoundsPx": [
+          45,
+          98,
+          467,
+          413
+        ]
+      }
+    },
+    {
+      "assetID": "meetings.presentation@business-studio@1",
+      "selector": {
+        "motif": "meetings.presentation",
+        "collection": "business-studio",
+        "revision": 1
+      },
+      "status": "review-candidate",
+      "accessibilityLabel": {
+        "locale": "en",
+        "text": "Presentation"
+      },
+      "catalogVisualBrief": "Freestanding projection screen with a simple chart",
+      "row": 2,
+      "column": 3,
+      "sourceSheetBoundsPx": [
+        882,
+        447,
+        1192,
+        802
+      ],
+      "sourceArtworkWidth": 310,
+      "sourceArtworkHeight": 355,
+      "packageCandidate": {
+        "file": "assets/business-studio/meetings/presentation.png",
+        "format": "PNG",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "sRGB",
+        "pixelFormat": "RGBA8",
+        "byteCount": 131082,
+        "sha256": "385a318bdefb6b82dfb51de50d66801aa0a241fd7b33870e5dfa8ceb6d95862e",
+        "alphaBoundsPx": [
+          70,
+          43,
+          442,
+          469
+        ],
+        "opticalBoundsPx": [
+          72,
+          46,
+          440,
+          467
+        ]
+      }
+    },
+    {
+      "assetID": "meetings.conference@business-studio@1",
+      "selector": {
+        "motif": "meetings.conference",
+        "collection": "business-studio",
+        "revision": 1
+      },
+      "status": "review-candidate",
+      "accessibilityLabel": {
+        "locale": "en",
+        "text": "Conference"
+      },
+      "catalogVisualBrief": "Conference lanyard and program booklet",
+      "row": 3,
+      "column": 1,
+      "sourceSheetBoundsPx": [
+        57,
+        860,
+        368,
+        1229
+      ],
+      "sourceArtworkWidth": 311,
+      "sourceArtworkHeight": 369,
+      "packageCandidate": {
+        "file": "assets/business-studio/meetings/conference.png",
+        "format": "PNG",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "sRGB",
+        "pixelFormat": "RGBA8",
+        "byteCount": 157945,
+        "sha256": "3a8260f28af9232ef281ee893d8c92fdbc728b36f14bd5658f7be93ed1e84fc4",
+        "alphaBoundsPx": [
+          76,
+          43,
+          435,
+          469
+        ],
+        "opticalBoundsPx": [
+          79,
+          45,
+          433,
+          467
+        ]
+      }
+    },
+    {
+      "assetID": "meetings.offsite@business-studio@1",
+      "selector": {
+        "motif": "meetings.offsite",
+        "collection": "business-studio",
+        "revision": 1
+      },
+      "status": "review-candidate",
+      "accessibilityLabel": {
+        "locale": "en",
+        "text": "Offsite"
+      },
+      "catalogVisualBrief": "Retreat venue with a meeting notebook",
+      "row": 3,
+      "column": 2,
+      "sourceSheetBoundsPx": [
+        407,
+        907,
+        805,
+        1213
+      ],
+      "sourceArtworkWidth": 398,
+      "sourceArtworkHeight": 306,
+      "packageCandidate": {
+        "file": "assets/business-studio/meetings/offsite.png",
+        "format": "PNG",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "sRGB",
+        "pixelFormat": "RGBA8",
+        "byteCount": 156948,
+        "sha256": "0e328e62076ba2627f9b27005d8d38be6861757077a5197f586e68573f552427",
+        "alphaBoundsPx": [
+          43,
+          92,
+          469,
+          420
+        ],
+        "opticalBoundsPx": [
+          45,
+          94,
+          467,
+          418
+        ]
+      }
+    },
+    {
+      "assetID": "meetings.retrospective@business-studio@1",
+      "selector": {
+        "motif": "meetings.retrospective",
+        "collection": "business-studio",
+        "revision": 1
+      },
+      "status": "review-candidate",
+      "accessibilityLabel": {
+        "locale": "en",
+        "text": "Retrospective"
+      },
+      "catalogVisualBrief": "Review board with three columns and a curved return arrow",
+      "row": 3,
+      "column": 3,
+      "sourceSheetBoundsPx": [
+        852,
+        884,
+        1216,
+        1207
+      ],
+      "sourceArtworkWidth": 364,
+      "sourceArtworkHeight": 323,
+      "packageCandidate": {
+        "file": "assets/business-studio/meetings/retrospective.png",
+        "format": "PNG",
+        "width": 512,
+        "height": 512,
+        "colorSpace": "sRGB",
+        "pixelFormat": "RGBA8",
+        "byteCount": 173527,
+        "sha256": "35c577300c6fde1a4b1706133557c34749259922f8b8f485307c52ca1f4ee038",
+        "alphaBoundsPx": [
+          43,
+          67,
+          469,
+          445
+        ],
+        "opticalBoundsPx": [
+          45,
+          69,
+          467,
+          443
+        ]
+      }
+    }
+  ]
+}

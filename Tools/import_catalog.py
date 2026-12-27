@@ -1,26 +1,31 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0
-"""Builds Sources/StickerCatalog/Resources/catalog.json from a pinned Swift-Graphics-Design commit.
+"""Builds Sources/StickerCatalog/Resources/catalog.json from the recorded design source.
 
 Reads the GD-R4 motif plan (Design/Stickers/R1/catalog.json) and the P01 manifest
-(Design/Stickers/Production/R1/P01/manifest.json) with `git show`, so the working tree of the
-design checkout does not matter. Copies identities, labels, search terms and per-variant records.
-No image is copied. Every P01 variant stays test data.
+(Design/Stickers/Production/R1/P01/manifest.json) from Tools/DesignSource, unchanged copies from
+Swift-Graphics-Design at the pinned commit. Copies identities, labels, search terms and per-variant
+records. No image is copied. Every P01 variant stays test data.
 
-    python3 Tools/import_catalog.py --design ../Swift-Graphics-Design \
-        --commit f37d13760d7980f4716add0dc89656b4e5244676 --evidence Tools/p01-evidence.json \
-        --extra Tools/p01-r2.json
+    python3 Tools/import_catalog.py --evidence Tools/p01-evidence.json --extra Tools/p01-r2.json
 """
 import argparse
+import hashlib
 import json
 import pathlib
-import subprocess
 import sys
 
 REPOSITORY = "ThorFuchs/Swift-Graphics-Design"
+COMMIT = "f37d13760d7980f4716add0dc89656b4e5244676"
+SOURCE = pathlib.Path(__file__).resolve().parent / "DesignSource"
 PLAN = "Design/Stickers/R1/catalog.json"
 P01 = "Design/Stickers/Production/R1/P01/manifest.json"
 P01_DIR = "Design/Stickers/Production/R1/P01/"
+# The Git blob IDs of both files at COMMIT.
+BLOBS = {
+    PLAN: "e929a9b4a18ad3e9dcfd3ecdd3d87728a6ed0ccb",
+    P01: "a9b73de9b13584e3875ff634fdede8d8af6c731e",
+}
 
 # Known small-size weak spots from the P01 README. A reviewer must look at these parts.
 # The P01 README records that chairs and lanyard lose contrast on the dark surface at 24 px.
@@ -33,14 +38,17 @@ FOCUS = {
 }
 
 
-def git(design, *args):
-    return subprocess.run(["git", "-C", str(design), *args], check=True, capture_output=True, text=True).stdout
+def recorded(path):
+    """The file as it is at COMMIT; its Git blob ID proves it."""
+    data = (SOURCE / path).read_bytes()
+    blob = hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
+    if blob != BLOBS[path]:
+        sys.exit(f"{SOURCE / path} is not the file of {REPOSITORY} at {COMMIT[:7]}")
+    return json.loads(data)
 
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--design", required=True, type=pathlib.Path)
-    parser.add_argument("--commit", required=True)
     parser.add_argument("--evidence", type=pathlib.Path)
     parser.add_argument("--extra", type=pathlib.Path, action="append", default=[],
                         help="variant records written by `sticker-review repair-alpha`, appended as test data")
@@ -49,14 +57,12 @@ def main():
         default=pathlib.Path(__file__).resolve().parent.parent / "Sources/StickerCatalog/Resources/catalog.json",
     )
     args = parser.parse_args()
-    commit = git(args.design, "rev-parse", f"{args.commit}^{{commit}}").strip()
-    plan = json.loads(git(args.design, "show", f"{commit}:{PLAN}"))
-    p01 = json.loads(git(args.design, "show", f"{commit}:{P01}"))
+    plan = recorded(PLAN)
+    p01 = recorded(P01)
     evidence = json.loads(args.evidence.read_text()) if args.evidence else {}
 
     def source(path):
-        return {"repository": REPOSITORY, "commit": commit, "file": path,
-                "gitBlob": git(args.design, "rev-parse", f"{commit}:{path}").strip()}
+        return {"repository": REPOSITORY, "commit": COMMIT, "file": path, "gitBlob": BLOBS[path]}
 
     if p01["catalog"]["catalogGitBlob"] != source(PLAN)["gitBlob"]:
         sys.exit("P01 manifest names another motif plan than the one at this commit")
